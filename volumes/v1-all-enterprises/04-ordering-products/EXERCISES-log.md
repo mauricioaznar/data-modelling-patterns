@@ -1807,3 +1807,18 @@ Misunderstandings and reinforce attempts, oldest first.
 - (b) Not in the catalogue, a one-off ✓ (no product or feature row to point at); "if it
   happens often, add it to the catalogue" ✓, unprompted.
 - Row: the line holds 4.
+
+### 2026-12-01: warm-ups on cards 15 and 16 (Vinos Sierra, agreement 900; ungraded, rows stay 0)
+- Warm 1 (agreements): dates and exclusive thru ✓ cold; tree (program, section nested) ✓;
+  (c) ✓. Slips: Vinos Sierra as "Internal Org" (a Ch 2 role, not an agreement role: SUPPLIER);
+  the carrier typed DISTRIBUTOR (a new CARRIER role type was the point); only the product limit
+  built, Norte and Jalisco missed; product applicability assumed to take a category (my
+  question named no products: blame mostly mine).
+- Warm 2 (terms and pricing): terms on agreement vs item ✓, cap as QUANTITY_NOT_TO_EXCEED 6000
+  ✓. Slips, one pattern (the wrong level): the price component keyed to the agreement, not the
+  program; the view said to return price components, not items; priced_under read as the
+  component, not the program; (c) "only one agreement would apply" (backwards; several items
+  govern a line). Exclusivity's value given as a name (term_value is numeric; the who is the
+  role).
+- Candidate traps: card 15, a contract role copied from a label already on the list; card 16,
+  keys one level off (agreement for item, component for program, order for line).

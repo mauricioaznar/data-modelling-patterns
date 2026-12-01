@@ -1988,6 +1988,21 @@ the literal drawing.
     the price before discounts, and discounts are adjustments; both stay allowed and no check
     is added. A limit of Silverston's design, to revisit when the core app is built (TODO).
     Refactor: card 11's key states the convention.
+44. **4.15–4.16, a price built from two deals (warm-ups, 2026-12-01):** two agreements
+    govern one line for the same product, A with a base price of 70, B with a discount. The
+    pricing step (a business rule: lowest, most specific, a priority) picks or stacks them;
+    the view only lists the candidates. If they stack, `priced_under_agreement_item_id`
+    (point 41) holds one program and loses the other. Proposed: replace it with a junction
+    `order_item_price_component` (one row per component that built the unit price; the
+    program is a join away through `price_component.agreement_item_id`, null = list), and give
+    `order_adjustment` a nullable `price_component_id` (null = keyed by hand), each component
+    counted in one place only. Checks: the line's components add up to the unit price, each in
+    force on the order date, an adjustment's component of its kind; and optionally a flag for
+    two agreements offering one product to one party on one day. Under point 43's convention
+    (discounts are adjustments), the stacked case already splits: A's base on the line, B's
+    discount on the adjustment, so the adjustment column alone may be enough.
+    **Status (2026-12-01): open, Silverston's design kept for now** (the user's call); revisit
+    with the core app. **Cards:** card 16 if changed.
 
 ## Design decisions (book → SQL)
 

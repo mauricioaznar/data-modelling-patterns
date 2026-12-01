@@ -3,6 +3,22 @@
 One entry per working session, newest first. Each entry covers what was studied, what was built,
 and any decisions made.
 
+## 2026-12-01
+
+**Built**
+- Warm-ups on cards 15 and 16 (Vinos Sierra, agreement 900), ungraded, logged in the Ch 4
+  exercises log; tracker rows stay at 0. Candidate traps: a contract role copied from a label
+  already on the list (card 15); keys one level off: agreement for item, component for
+  program, order for line (card 16).
+
+**Decisions**
+- Ch 4 point 44 opened (a price built from two deals): a junction from the line to its price
+  components and a nullable component on the adjustment were proposed; Silverston's design kept
+  for now, to decide with point 43 at the core app.
+
+**Next**
+- The round that goes slowly on agreements, with the two candidate traps in mind.
+
 ## 2026-11-25
 
 **Built**
