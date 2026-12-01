@@ -6,9 +6,10 @@ and any decisions made.
 ## 2026-12-01
 
 **Built**
-- Warm-ups on cards 15 and 16 (Vinos Sierra, agreement 900), ungraded, logged in the Ch 4
+- Five warm-ups on cards 15 and 16 (Vinos Sierra, Tostadores Altura, Imprenta Lince,
+  Elevadores Cumbre), ungraded, logged in the Ch 4
   exercises log; tracker rows stay at 0. Candidate traps: a contract role copied from a label
-  already on the list (card 15); keys one level off: agreement for item, component for
+  already on the list, or a type named from our own seat (card 15); keys one level off: agreement for item, component for
   program, order for line (card 16).
 
 **Decisions**

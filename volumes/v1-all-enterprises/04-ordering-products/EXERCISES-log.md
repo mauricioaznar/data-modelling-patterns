@@ -1822,3 +1822,25 @@ Misunderstandings and reinforce attempts, oldest first.
   role).
 - Candidate traps: card 15, a contract role copied from a label already on the list; card 16,
   keys one level off (agreement for item, component for program, order for line).
+- Warm 3 (purchase side, addendum; Tostadores Altura, Cooperativa Sierra Azul): (b) addendum
+  on the item ✓, old component closed at the exclusive 2027-07-01 and a new one added ✓ (dates
+  of the addendum not given); (c) the supplier in the role on a purchase ✓, priced_under the
+  program ✓, 90 ✓ but read off "the addendum applies" instead of the component in force on the
+  order date. (a) us as "Internal Org" again (CUSTOMER), the certifier typed SUPPLIER (a new
+  CERTIFIER type): the contract-role slip three times in one session, card 15's lead trap.
+- Warm 4 (relationship, cap, late cancellation; Imprenta Lince, Editorial Faro): (a)
+  party_relationship_id and SUPPLIER/CUSTOMER ✓ (the role slip fixed); (b) the threshold as a
+  term, a running sum flagged ✓ (on the item, over the term's dates and the view's lines, not
+  said); (c) values stay and the stored-program check flags ✓; the end recorded "through an
+  addendum" (the view reads the agreement's thru date) and the fix "delete the order" (the
+  order happened: re-bill or write off). Missed: 3003 leaving the view also leaves the cap's sum.
+- Warm 5 (leftovers; Elevadores Cumbre, Grupo Torre): (a) from and exclusive thru ✓ cold, the
+  term outside the agreement's dates caught by its check ✓; the type called "buying" (we sell:
+  SALES under PRODUCT), the own-seat slip again. (b) section, exhibit, sub-agreement with 3.1
+  part of it ✓, the geo row unasked ✓, no roles or dates of its own ✓. (c) governs ✓, the path
+  from Monterrey to Nuevo León not given (postal_address_boundary, then
+  geographic_boundary_ancestor, any depth); the order date wasn't given (mine).
+- Warm-ups overall: solid cold on exclusive thru, the item tree, term placement, addenda
+  closing and opening components, the view's inputs, the stored program and its check. Watch:
+  naming from our own seat (internal org twice, "buying"); keys one level off (Warm 2 only,
+  right in 3–5); addendum read as what changes the data (it's the paper trail); "delete it".
