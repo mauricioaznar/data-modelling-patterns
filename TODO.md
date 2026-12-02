@@ -168,7 +168,7 @@ maintenance goes to the oldest 4s (11-10, 11-11).
 - [x] Q3 · Ch 4 · agreements: the agreement, its type and parties in roles (0) · first test; ask whether type names count before grading (Cafés Lumbre) · 0 → 3: dates, relationship, three role rows ✓ cold; no agreement type ✗; (b) more than two parties ✓
 - [x] Q4 · Ch 2 · communication event + roles (3) · retest: purpose row on a type, medium apart from roles, what differs by medium (Clínica Lirio) · stays 3: medium, roles, purpose row ✓ cold; no status ✗; (b) the new event row unsaid ~
 - [x] Q5 · Ch 2 · case and work effort (3) · retest: FK on the event to its case, the many-to-many junction and its why, the case status (Seguros Olmo) · stays 3: FK and junction ✓ cold; no rows written, the event's status for the case's ✗, the why one-sided ~
-- [ ] Q6 · Ch 4 · amount or percentage · maintenance (last 4 on 11-10) (Ferretería Lumbre, order 960)
+- [x] Q6 · Ch 4 · amount or percentage · maintenance (last 4 on 11-10) (Ferretería Lumbre, order 960) · holds 4: both rows, €11 and the why ✓ cold; "shipping and delivery" for SHIPPING_AND_HANDLING (a watch)
 - [ ] Q7 · Ch 3 · where stock is + lot · maintenance (last 4 on 11-11) (Vinos Roca, lot R-12)
 - [ ] Distinctions for the round (practice.md)
 - [x] The user's questions after Q1, to answer once the round is done (not before: they could spoil later questions): (1) what does a request item carry, beyond its link to a need? (2) the user's restatement: neither request type names a product, the difference is how we want the need solved (the approach); check it

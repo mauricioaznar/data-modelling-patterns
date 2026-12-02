@@ -1915,3 +1915,10 @@ Misunderstandings and reinforce attempts, oldest first.
   practice.md). "Signer" for SIGNATORY ~ (a near miss, not a different role); the grade
   stays 3, the missing type being the miss. Card 15's mantra gained the three lists (PEO,
   SC · EE · PD + Signatory, SPES).
+
+### 2026-12-02: round 2026-12-02 Q6, amount or percentage maintenance (Ferretería Lumbre; key above)
+- Cold. (a) The base worked out, 80 + 30 = 110 ✓; DISCOUNT on the order, percentage 10 ✓;
+  the delivery on the order, amount 6 ✓, typed "shipping and delivery" ~ (SHIPPING_AND_HANDLING;
+  adjustment types count, a near miss). (b) €11 ✓; why: no order of application is stored,
+  so each adjustment takes the value before any adjustment, the order's or the line's ✓ (so
+  the €6 isn't discounted). Holds 4, watch the type's name.
