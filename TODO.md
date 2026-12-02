@@ -164,13 +164,14 @@ trackers as usual, then tick here. Gaps: 11-22's misses plus one gentle agreemen
 maintenance goes to the oldest 4s (11-10, 11-11).
 
 - [x] Q1 · Ch 4 · requests: typed by what it asks (3) · retest: the type written, RFP vs RFQ the right way round (Hotel Mirador) · stays 3: RFP ✓, dates ✓, the why the right way round ✓ cold; RFQ not named in (b)
-- [ ] Q2 · Ch 4 · quotes (3) · retest: PROPOSAL, issuer and receiver as columns only, no invented type (Estudio Cobalto)
+- [x] Q2 · Ch 4 · quotes (3) · retest: PROPOSAL, issuer and receiver as columns only, no invented type (Estudio Cobalto) · 3 → 2: columns ✓, exclusive thru ✓, PREPARER ✓; PRODUCT_QUOTE for our plan ✗, "quote for information" again ✗; the quote item on a work effort ✓ (unasked)
 - [ ] Q3 · Ch 4 · agreements: the agreement, its type and parties in roles (0) · first test; ask whether type names count before grading (Cafés Lumbre)
 - [ ] Q4 · Ch 2 · communication event + roles (3) · retest: purpose row on a type, medium apart from roles, what differs by medium (Clínica Lirio)
 - [ ] Q5 · Ch 2 · case and work effort (3) · retest: FK on the event to its case, the many-to-many junction and its why, the case status (Seguros Olmo)
 - [ ] Q6 · Ch 4 · amount or percentage · maintenance (last 4 on 11-10) (Ferretería Lumbre, order 960)
 - [ ] Q7 · Ch 3 · where stock is + lot · maintenance (last 4 on 11-11) (Vinos Roca, lot R-12)
 - [ ] Distinctions for the round (practice.md)
+- [ ] The user's questions after Q1, to answer once the round is done (not before: they could spoil later questions): (1) what does a request item carry, beyond its link to a need? (2) the user's restatement: neither request type names a product, the difference is how we want the need solved (the approach); check it
 
 ## Question round 2026-11-22 (short)
 

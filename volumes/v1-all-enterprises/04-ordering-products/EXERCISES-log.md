@@ -1889,3 +1889,16 @@ Misunderstandings and reinforce attempts, oldest first.
   11-22 swap fixed). But "which type" left unanswered: RFQ never named ✗ (type names count
   for requests). "Prices on their product catalogue" ~: the RFQ's items describe what we
   want (no product), the laundry is a service. Stays 3, close; next retest is the name.
+
+### 2026-12-02: round 2026-12-02 Q2, the quote retest (Estudio Cobalto; key above)
+- Cold. (a) Issuer Estudio Cobalto and receiver Hotel Ola as columns, not repeated as roles ✓
+  (11-22's doubling fixed); issue date and valid from 2027-06-03 ✓; valid thru 2027-07-01
+  exclusive ✓; Nora PREPARER ✓. Type PRODUCT_QUOTE ✗: we came with our own plan (three
+  phases), so we chose what goes on the lines: PROPOSAL. Unasked: one quote item, €9,000,
+  pricing a work effort, tied to the request item ✓ (the arc's work-effort side, cold).
+  (b) "Quote for information" ✗, the same invented type as 11-22 (RFI is a request type;
+  the quote types are PROPOSAL and PRODUCT_QUOTE); the request read as "our catalogue
+  prices" ✗ (they asked which services we offer). The reply is no quote: it offers nothing at
+  a price and binds us to nothing; it's an e-mail, a communication event. 3 → 2.
+- Distinction candidate: D30 (request type or quote type) already covers it, so its Trap
+  gets "quote for information", twice.
