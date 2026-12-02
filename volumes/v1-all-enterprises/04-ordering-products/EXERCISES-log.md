@@ -1844,3 +1844,39 @@ Misunderstandings and reinforce attempts, oldest first.
   closing and opening components, the view's inputs, the stored program and its check. Watch:
   naming from our own seat (internal org twice, "buying"); keys one level off (Warm 2 only,
   right in 3–5); addendum read as what changes the data (it's the paper trail); "delete it".
+
+### 2026-12-02: question round, pending (wording in `docs/round-2026-12-02.md`; order in TODO)
+- **Q1 key (the request retest: the type written, RFP vs RFQ the right way round; Hotel
+  Mirador).** (a) `request`: **RFP**, request date 2027-01-04, response required
+  2027-01-25 (on the request), a description. The three agencies are responding parties,
+  welcome, not asked. (b) **RFQ**: we describe what we want (200 sheets washed a week) and ask
+  only its price; in an RFP we ask them for the approach (how they'd do it) and its price.
+  Not "who picks the product" (11-20, 11-21). Full: (c) one type per request, and the two
+  needs go to different parties, with different deadlines: two requests.
+- **Q2 key (the quote retest: two types, issuer and receiver as columns; Estudio Cobalto).**
+  (a) `quote`: **PROPOSAL**, issued by Estudio Cobalto, given to Hotel Ola (**two columns,
+  not role rows**), issue date 2027-06-03, valid from 2027-06-03, valid thru **2027-07-01**
+  (exclusive), a description; the €9,000 belongs on the items. `quote_role`: Nora
+  **PREPARER**. Issuer or receiver also written as roles ✗ (11-22's doubling). (b) No: a
+  quote is a firm offer with prices, valid between two dates. A list of services answers an
+  RFI; it offers nothing at a price. There is no "information" quote type (11-22's
+  invention). Full: (c) three `quote_item` rows, each pricing a work effort (the arc's other
+  side, no product), quantity 1, unit price 3000.
+- **Q3 key (agreements, first question: the agreement, its type, its parties in roles, the
+  relationship it formalizes; Cafés Lumbre).** (a) `agreement`: **SALES_AGREEMENT** (our
+  seat: we sell), agreement date 2027-01-15, from 2027-02-01, thru **2028-02-01**
+  (exclusive), `party_relationship_id` → the customer relationship Hotel Alba → us, a
+  description. `agreement_role`: us SUPPLIER, Hotel Alba CUSTOMER, Pilar SIGNATORY (no
+  dates). The relationship's two ends both play roles ✓. **Type names: ask the user before
+  grading them** (practice.md's default, still open for agreements). (b) An agreement can
+  have any number of parties (a three-way partnership, signatories, guarantors), and one
+  party can wear more than one hat; two columns hold exactly two. Full: (c) nothing ends:
+  the agreement must start while the relationship is current, but it may outlive it; it
+  runs to 2028-02-01.
+- **Q6 key (amount or percentage, maintenance; Ferretería Lumbre, order 960; last 4 on
+  11-10).** (a) `order_adjustment` on the order (no line): **DISCOUNT**, percentage 10, no
+  amount (a child type like a trade discount is fine); **SHIPPING_AND_HANDLING**, amount 6,
+  no percentage. (b) **€11**: the percentage is of the value before any adjustment,
+  80 + 10 × 3 = 110, so the delivery isn't discounted (not 10% of 116). Full: (c) DISCOUNT
+  amount 5 on the drill's line; the 10% stays €11 (still of the value before any
+  adjustment).

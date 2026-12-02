@@ -1329,3 +1329,13 @@ Scores: price components 2 → 3; feature prices stay at 2.
 - (b) Sur's 1.20 replaces the 1.50, the feature adds ✓; the sum written 3 ✗ (0.80 + 1.20 +
   2.00 = 4.00), arithmetic, not the model.
 - Row stays 4 (the concept cold; slips on the dates and the sum). Round closed.
+
+### 2026-12-02: question round, pending (wording in `docs/round-2026-12-02.md`; order in TODO)
+- **Q7 key (where stock is + lot, maintenance; Vinos Roca, lot R-12; last 4 on 11-11).**
+  (a) `lot`: creation date 2027-03-10, quantity 600, expiration 2030-03-10 (no product: the
+  items say what it holds). `inventory_item` ×2, both NON_SERIALIZED, the Crianza 2024, lot
+  R-12, status GOOD: 400 in **container P7** (no facility), 200 at the **Logroño store
+  facility** (no container). P7 is a `container` row located at the Haro facility. (b) The
+  pallet already sits in a facility; storing both repeats the place and lets them disagree
+  when the pallet moves (the exclusive arc, a check constraint). Full: (c) the P7 row
+  400 → 300 and the Logroño row 200 → 300, updated in place; no new rows.

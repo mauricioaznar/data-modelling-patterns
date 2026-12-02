@@ -913,3 +913,23 @@ Misunderstandings and reinforce attempts, oldest first.
 - Row: case and work effort 4 → 3 (maintenance slip; ~55%: the case, its roles and the
   effort through the junction cold; the event-to-case cardinality and the junction's why
   wrong). Back in the gap pool.
+
+### 2026-12-02: question round, pending (wording in `docs/round-2026-12-02.md`; order in TODO)
+- **Q4 key (the communication event retest: the purpose a row on a type, the medium apart
+  from the roles, what differs; Clínica Lirio).** (a) `communication_event`: started
+  2027-05-06 10:00, ended 10:10, medium **PHONE** (a column, `contact_mechanism_type_id`),
+  status EVENT_COMPLETED, the patient relationship as context (optional). Roles: Eva
+  **CALLER**, Jorge **CALLEE**. Purpose: a `communication_event_purpose` row pointing at a
+  purpose type (a reminder type; the name isn't graded, the shape is: no free text). A role
+  typed as the medium ✗ (11-22). (b) A new event row: its own start (no end needed), medium
+  EMAIL; the roles change with the medium: Eva SENDER, Jorge RECIPIENT; a new purpose row on
+  the new event, the same type. Same people, same context.
+- **Q5 key (the case retest: the event's FK to its case, the event-to-effort junction and
+  its why, the case status; Seguros Olmo).** (a) Both events carry
+  **`communication_case_id`** → the case (a column on the event, no junction). Case status
+  **CASE_OPEN** today. `communication_event_work_effort`: call → adjuster's visit, call →
+  plumber's report, e-mail → adjuster's visit (three rows). (b) An event belongs to one case
+  at most, so the FK sits on the event; events and efforts are **many to many** (one call
+  booked two jobs, the visit is fed by two events), so they need a junction. Full: (a) also
+  case roles: Iván OWNER, Panadería Trigo CUSTOMER; (c) the case's status becomes
+  CASE_CLOSED (no thru date); the payment's events, if any, join the case.
