@@ -8,8 +8,13 @@ and any decisions made.
 **Built**
 - Round 2026-12-02 (short) written: 5 gaps (request type, quote type, an agreement, the
   communication event, the case) and 2 maintenance (amount or percentage, where stock is).
-  Graded so far: Q1 requests stays 3 (RFQ unnamed), Q2 quotes 3 → 2 (our plan typed
-  PRODUCT_QUOTE, "quote for information" again), Q3 agreements 0 → 3 (no type).
+  Graded: Q1 requests stays 3 (RFQ unnamed), Q2 quotes 3 → 2 (our plan typed
+  PRODUCT_QUOTE, "quote for information" again), Q3 agreements 0 → 3 (no type), Q4
+  communication event stays 3 (no status), Q5 case stays 3 (no rows, the event's status
+  for the case's), Q6 amount or percentage holds 4, Q7 where stock is 4 → 3 (a row on both
+  pallet and place).
+- Card 4's mantra: one row per contact, one status with no history. Distinctions: no new
+  card; Traps added to D30, card 4 and card 7.
 - Card 15's mantra gained the three agreement lists with acronyms: types PEO, roles
   SC · EE · PD plus Signatory, items SPES; the key lists the role and item types. Anki
   export regenerated.
@@ -19,7 +24,9 @@ and any decisions made.
   (the user's call, in practice.md).
 
 **Next**
-- Q4–Q7 of the round, then distinctions (D30's Trap gets "quote for information").
+- The user re-imports the Anki export (cards 4, 7, 11's watch, 15, D30). Next round's gaps:
+  quotes (2), the request type by name, the event's status, the case's rows and the
+  junction's two sides, where stock is, the agreement type; then more agreements.
 
 ## 2026-12-01
 

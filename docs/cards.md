@@ -239,6 +239,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   out of a call.
 - **T:** case vs work effort: the case **groups past events**; the work effort is **future work
   they cause** (your open gap). Also `valid_contact_mechanism_role`: a rule stored as rows.
+  The event's status given when the case's was asked (the case has its own: CASE_OPEN); the
+  event-to-effort junction justified from one side only (it takes both: one call booked two
+  jobs, one job needed two events).
 - **D:** communication_event ← event_role → party; event → case; event ← event_work_effort →
   work_effort; event → party_relationship (optional).
 </details>
@@ -318,7 +321,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   warehouses, no lot to recall, no story of where the missing reams went.
 - **T:** good = catalogue description, inventory item = the physical thing. The variance
   *explains* a change to quantity_on_hand; it doesn't replace it (the book's convention, and
-  the qoh = balance check). Overlapping reorder scopes need a written convention.
+  the qoh = balance check). Overlapping reorder scopes need a written convention. A stock
+  row given both its pallet and the place: the pallet already sits in a facility, so it's
+  one or the other, and every row from a lot carries the lot.
 - **D:** product ← supplier_product → organization; good ← reorder_guideline → facility /
   boundary / organization; good ← inventory_item → facility | container, → lot, → status;
   inventory_item ← variance → reason.
@@ -2349,7 +2354,8 @@ options; one that misses a fact goes to its submodel card instead.
 - **Mnemonic:** Three ways to ask, two ways to offer; information gets no price.
 - **Trap:** RFQ described as "they choose the approach" and RFP as "we describe the
   approach" (2026-11-22, Q2); a "quote for information" as a third quote type (2026-11-22,
-  Q3); "the vendor picks the product" as what decides the request type (2026-11-20, 11-21).
+  Q3); "the vendor picks the product" as what decides the request type (2026-11-20, 11-21);
+  our own three-phase plan typed PRODUCT_QUOTE (it's a PROPOSAL: we chose the lines).
 
 ---
 

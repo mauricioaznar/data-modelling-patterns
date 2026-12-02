@@ -1339,3 +1339,11 @@ Scores: price components 2 → 3; feature prices stay at 2.
   pallet already sits in a facility; storing both repeats the place and lets them disagree
   when the pallet moves (the exclusive arc, a check constraint). Full: (c) the P7 row
   400 → 300 and the Logroño row 200 → 300, updated in place; no new rows.
+
+### 2026-12-02: round 2026-12-02 Q7, where stock is + lot maintenance (Vinos Roca; key above)
+- Cold. (a) The lot: R-12, created 2027-03-10, expires 2030-03-10, quantity 600, no product ✓.
+  Item 1: the Crianza 2024, 400, container P7, lot R-12 ✓. Item 2: 200 given container P7
+  **and** the Logroño store facility ✗ (the 200 sit on no pallet; and both at once breaks the
+  arc the user explained in (b)), no lot ✗ (the 200 are from R-12). Likely row 1 copied and
+  half edited, but the rows are the answer. Kind NON_SERIALIZED and status GOOD left off ~.
+  (b) The container already sits in a facility; both could disagree ✓. 4 → 3.
