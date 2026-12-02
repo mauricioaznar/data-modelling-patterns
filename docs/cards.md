@@ -551,7 +551,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   responding parties by a contact mechanism; its deadlined items carry needs, never a product. A quote runs issuer to
   receiver, dated, with terms on document or one item; its items price a product or work
   and answer request items. Parties take roles on both; the request's are an **OCA**
-  (Originator, Contact, Approver), the quote's a **PAC** (Preparer, Approver, Contact). An order line accepts a quote item:
+  (Originator, Contact, Approver), the quote's a **PAC** (Preparer, Approver, Contact). A
+  quote is a **Proposal** when the vendor chose the lines, a **Product quote** when the
+  customer did. An order line accepts a quote item:
   until then it's only an offer.
 
 <details><summary>Key</summary>
