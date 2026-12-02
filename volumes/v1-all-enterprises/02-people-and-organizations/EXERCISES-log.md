@@ -933,3 +933,11 @@ Misunderstandings and reinforce attempts, oldest first.
   booked two jobs, the visit is fed by two events), so they need a junction. Full: (a) also
   case roles: Iván OWNER, Panadería Trigo CUSTOMER; (c) the case's status becomes
   CASE_CLOSED (no thru date); the payment's events, if any, join the case.
+
+### 2026-12-02: round 2026-12-02 Q4, communication event retest (Clínica Lirio; key above)
+- Cold. (a) Started 2027-05-06 10:00, ended 10:10 ✓; medium PHONE on the event, apart from
+  the roles ✓ (11-22's medium-as-role fixed); Eva CALLER, Jorge CALLEE ✓; the purpose a row
+  typed "reminder" with a description ✓ (shape graded, not the name). No status ✗:
+  EVENT_COMPLETED ("the call is done"); 11-22 had it, 11-21 didn't. (b) Medium EMAIL ✓,
+  roles SENDER and RECIPIENT ✓; that the e-mail is a new event row (its own 7 May start, its
+  own status) with its own purpose row of the same type, unsaid ~. Stays 3.
