@@ -224,7 +224,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **Hook:** the meeting minutes
 - **Mantra:** An event goes via a medium, with parties in roles, for purposes; it belongs
   to one case and shares its work efforts. Event and case each keep their status in a
-  column of their own. The case's people are a **CROW**: Customer, Reporter, Owner, Watcher.
+  column of their own. Roles follow the medium: a call is Caller and Callee, an e-mail is
+  its **SRC** (Sender, Recipient, Cc), a meeting is **OA** (Organizer, Attendee). The
+  case's people are a **CROW**: Customer, Reporter, Owner, Watcher.
 
 <details><summary>Key</summary>
 
