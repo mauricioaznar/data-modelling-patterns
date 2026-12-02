@@ -107,9 +107,10 @@ of the chapter's `EXERCISES.md`.
   over PARTNERSHIP, DISTRIBUTION), the agreement role types (SUPPLIER, CUSTOMER, EMPLOYER,
   EMPLOYEE, PARTNER, DISTRIBUTOR, SIGNATORY) and the agreement item types (SECTION,
   PRICING_PROGRAM, EXHIBIT, SUB_AGREEMENT). A name that means something else is then a real mistake. Where the values
-  are only a lookup list, the shape is graded and the name is not: so far only the
+  are only a lookup list, the shape is graded and the name is not: so far the
   communication event purpose types (a purpose row pointing at a type passes, whatever it's
-  called). **For any other type, ask the user before grading the name**, and add the answer
+  called) and every status (the user's call, 2026-12-02: a status present, on the right
+  thing, as a row from the type list; a missing status fails, any sensible name passes). **For any other type, ask the user before grading the name**, and add the answer
   here. A shape error always fails: free text where a type row belongs, or one thing written
   as another (the medium as the role).
 - **Two versions of each question, short by default for now** (the user's call,
