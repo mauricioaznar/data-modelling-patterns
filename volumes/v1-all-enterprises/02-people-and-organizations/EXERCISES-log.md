@@ -941,3 +941,12 @@ Misunderstandings and reinforce attempts, oldest first.
   EVENT_COMPLETED ("the call is done"); 11-22 had it, 11-21 didn't. (b) Medium EMAIL ✓,
   roles SENDER and RECIPIENT ✓; that the e-mail is a new event row (its own 7 May start, its
   own status) with its own purpose row of the same type, unsaid ~. Stays 3.
+
+### 2026-12-02: round 2026-12-02 Q5, case and work effort retest (Seguros Olmo; key above)
+- Cold. (a) The case reached by a column on the event, one case at most ✓ (11-22's junction
+  fixed); efforts through a junction ✓. But written as rules, not the scenario's rows: both
+  events with the case's id, and three junction rows (call → visit, call → report, e-mail →
+  visit) ~. The case's status asked, the event's given ("a column on the event") ✗: the
+  case's is CASE_OPEN, a column on the case. (b) One case per event ✓; "a work effort is
+  shared" gives one side only: the call also booked two jobs. With only one side a column
+  would do; both sides make it many to many (11-22 gave the other side only) ~. Stays 3.
