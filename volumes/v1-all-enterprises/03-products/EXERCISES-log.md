@@ -1347,3 +1347,6 @@ Scores: price components 2 → 3; feature prices stay at 2.
   arc the user explained in (b)), no lot ✗ (the 200 are from R-12). Likely row 1 copied and
   half edited, but the rows are the answer. Kind NON_SERIALIZED and status GOOD left off ~.
   (b) The container already sits in a facility; both could disagree ✓. 4 → 3.
+- The user, after grading: row 2 was row 1 copied, the container left in by mistake.
+  Accepted as a slip, so no Trap on card 7 (slips get no card). The row still drops to 3:
+  practice.md's maintenance rule counts a slip.

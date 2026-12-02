@@ -321,9 +321,7 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   warehouses, no lot to recall, no story of where the missing reams went.
 - **T:** good = catalogue description, inventory item = the physical thing. The variance
   *explains* a change to quantity_on_hand; it doesn't replace it (the book's convention, and
-  the qoh = balance check). Overlapping reorder scopes need a written convention. A stock
-  row given both its pallet and the place: the pallet already sits in a facility, so it's
-  one or the other, and every row from a lot carries the lot.
+  the qoh = balance check). Overlapping reorder scopes need a written convention.
 - **D:** product ← supplier_product → organization; good ← reorder_guideline → facility /
   boundary / organization; good ← inventory_item → facility | container, → lot, → status;
   inventory_item ← variance → reason.
