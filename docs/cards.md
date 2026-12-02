@@ -582,17 +582,22 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   organization, product, place; addenda amend, never overwrite. Any number of parties take
   typed roles, so three partners fit where one relationship can't. Items are sections,
   pricing programs, exhibits or sub-agreements, and a clause with no applicability of a kind
-  has no limit there.
+  has no limit there. Every agreement is typed, **PEO**, from our seat: Product (Sales or
+  Purchase), Employment, Other (Partnership, Distribution). Roles come in the type's pairs,
+  **SC · EE · PD**, plus a Signatory: Supplier and Customer, Employer and Employee, Partner
+  and Distributor. Items are **SPES**: Section, Pricing program, Exhibit, Sub-agreement.
 
 <details><summary>Key</summary>
 
 - **S:** `agreement` + `agreement_type` (a hierarchy: PRODUCT over SALES and PURCHASE,
-  EMPLOYMENT, OTHER over partnership; signed on a date, in force from and thru) ·
+  EMPLOYMENT, OTHER over PARTNERSHIP and DISTRIBUTION; named from our seat: what we sign
+  as seller is our SALES_AGREEMENT; signed on a date, in force from and thru) ·
   `agreement.party_relationship_id` (optional: the relationship it formalizes; starts while
   it's current, may outlive it) ·
-  `agreement_role` + `agreement_role_type` (any number of parties in typed roles) ·
-  `agreement_item` + `agreement_item_type` (section, pricing program, exhibit,
-  sub-agreement; numbered; part of another item in the same agreement; a sub-agreement is an
+  `agreement_role` + `agreement_role_type` (any number of parties in typed roles:
+  SUPPLIER, CUSTOMER, EMPLOYER, EMPLOYEE, PARTNER, DISTRIBUTOR, SIGNATORY) ·
+  `agreement_item` + `agreement_item_type` (SECTION, PRICING_PROGRAM, EXHIBIT,
+  SUB_AGREEMENT; numbered; part of another item in the same agreement; a sub-agreement is an
   item, with no parties or dates of its own) · `agreement_organization_applicability`,
   `agreement_product_applicability`, `agreement_geographical_applicability` (what a clause
   is limited to; none of a kind = no limit) · `addendum` (on the agreement **or** one item;

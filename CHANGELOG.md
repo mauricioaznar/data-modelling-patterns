@@ -3,6 +3,24 @@
 One entry per working session, newest first. Each entry covers what was studied, what was built,
 and any decisions made.
 
+## 2026-12-02
+
+**Built**
+- Round 2026-12-02 (short) written: 5 gaps (request type, quote type, an agreement, the
+  communication event, the case) and 2 maintenance (amount or percentage, where stock is).
+  Graded so far: Q1 requests stays 3 (RFQ unnamed), Q2 quotes 3 → 2 (our plan typed
+  PRODUCT_QUOTE, "quote for information" again), Q3 agreements 0 → 3 (no type).
+- Card 15's mantra gained the three agreement lists with acronyms: types PEO, roles
+  SC · EE · PD plus Signatory, items SPES; the key lists the role and item types. Anki
+  export regenerated.
+
+**Decisions**
+- Agreement type, agreement role type and agreement item type names count when grading
+  (the user's call, in practice.md).
+
+**Next**
+- Q4–Q7 of the round, then distinctions (D30's Trap gets "quote for information").
+
 ## 2026-12-01
 
 **Built**

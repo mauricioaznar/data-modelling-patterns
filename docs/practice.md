@@ -102,7 +102,11 @@ of the chapter's `EXERCISES.md`.
   types (PLACED_BY, TAKEN_BY, BILL_TO, SALESPERSON, ENTERED_BY, APPROVER, REVIEWER), the
   order item role types (SHIP_TO, END_USER, INSTALLER) and the order contact mechanism
   purposes (ORDER_PLACING, ORDER_TAKING, BILLING, SHIPPING, DELIVERY_CONTACT), since the
-  purpose is where the bill and the goods go. A name that means something else is then a real mistake. Where the values
+  purpose is where the bill and the goods go. Agreements' three lists count too (the user's
+  call, 2026-12-02): the agreement types (SALES, PURCHASE under PRODUCT; EMPLOYMENT; OTHER
+  over PARTNERSHIP, DISTRIBUTION), the agreement role types (SUPPLIER, CUSTOMER, EMPLOYER,
+  EMPLOYEE, PARTNER, DISTRIBUTOR, SIGNATORY) and the agreement item types (SECTION,
+  PRICING_PROGRAM, EXHIBIT, SUB_AGREEMENT). A name that means something else is then a real mistake. Where the values
   are only a lookup list, the shape is graded and the name is not: so far only the
   communication event purpose types (a purpose row pointing at a type passes, whatever it's
   called). **For any other type, ask the user before grading the name**, and add the answer

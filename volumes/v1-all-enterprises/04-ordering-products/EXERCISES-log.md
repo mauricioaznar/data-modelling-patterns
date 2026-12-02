@@ -1911,4 +1911,7 @@ Misunderstandings and reinforce attempts, oldest first.
   and the scenario said "sales agreement"; no description (not graded). (b) "An agreement
   can have more than two parties" ✓, framed against the relationship (two ends) rather than
   against two columns ~; one party in several hats unsaid. 0 → 3.
-- Whether agreement type and agreement role type names count: asked the user 12-02.
+- Names count for agreement types, role types and item types (the user's call 12-02, in
+  practice.md). "Signer" for SIGNATORY ~ (a near miss, not a different role); the grade
+  stays 3, the missing type being the miss. Card 15's mantra gained the three lists (PEO,
+  SC · EE · PD + Signatory, SPES).
