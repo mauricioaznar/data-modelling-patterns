@@ -222,8 +222,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 ### Card 4 · V1 Ch 2 · Communication events and case (Figs 2.7, 2.12–2.13)
 - **Cue:** "Who talked to whom, how, about what, and what happened next?"
 - **Hook:** the meeting minutes
-- **Mantra:** An event goes via a medium, holds one status (no history), with parties in
-  roles, for purposes; it belongs to one case and shares its work efforts.
+- **Mantra:** An event goes via a medium, with parties in roles, for purposes; it belongs
+  to one case and shares its work efforts. Event and case each keep their status in a
+  column of their own.
 
 <details><summary>Key</summary>
 
