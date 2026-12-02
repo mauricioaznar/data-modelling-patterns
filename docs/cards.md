@@ -307,7 +307,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **Cue:** "Who can supply it, when do we reorder, and where is the physical stock?"
 - **Hook:** the warehouse floor
 - **Mantra:** Suppliers offer products, dated; guidelines, dated, say when to reorder a good, and where; items are the
-  physical stock in one place; variances explain the count.
+  physical stock in one place; variances explain the count. A lot is only a batch (made,
+  expires, how many); its items name the product.
 
 <details><summary>Key</summary>
 
