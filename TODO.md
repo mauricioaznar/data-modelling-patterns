@@ -163,7 +163,7 @@ pending": **don't open them before grading**. Read each answer back, grade, log 
 trackers as usual, then tick here. Gaps: 11-22's misses plus one gentle agreements question;
 maintenance goes to the oldest 4s (11-10, 11-11).
 
-- [ ] Q1 · Ch 4 · requests: typed by what it asks (3) · retest: the type written, RFP vs RFQ the right way round (Hotel Mirador)
+- [x] Q1 · Ch 4 · requests: typed by what it asks (3) · retest: the type written, RFP vs RFQ the right way round (Hotel Mirador) · stays 3: RFP ✓, dates ✓, the why the right way round ✓ cold; RFQ not named in (b)
 - [ ] Q2 · Ch 4 · quotes (3) · retest: PROPOSAL, issuer and receiver as columns only, no invented type (Estudio Cobalto)
 - [ ] Q3 · Ch 4 · agreements: the agreement, its type and parties in roles (0) · first test; ask whether type names count before grading (Cafés Lumbre)
 - [ ] Q4 · Ch 2 · communication event + roles (3) · retest: purpose row on a type, medium apart from roles, what differs by medium (Clínica Lirio)

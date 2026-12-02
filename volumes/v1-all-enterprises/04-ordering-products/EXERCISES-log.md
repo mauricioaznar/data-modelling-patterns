@@ -1880,3 +1880,12 @@ Misunderstandings and reinforce attempts, oldest first.
   80 + 10 × 3 = 110, so the delivery isn't discounted (not 10% of 116). Full: (c) DISCOUNT
   amount 5 on the drill's line; the 10% stays €11 (still of the value before any
   adjustment).
+
+### 2026-12-02: round 2026-12-02 Q1, requests retest (Hotel Mirador; key above)
+- Cold. (a) RFP ✓, request date 2027-01-04 and answers due 2027-01-25 on the request ✓, a
+  description ✓; three responding party rows, one per agency ✓ (unasked; mechanism and date
+  sent not given, fine). (b) The difference the right way round ✓: in an RFP we describe the
+  problem and they give the approach, in an RFQ we know what we want and ask prices (the
+  11-22 swap fixed). But "which type" left unanswered: RFQ never named ✗ (type names count
+  for requests). "Prices on their product catalogue" ~: the RFQ's items describe what we
+  want (no product), the laundry is a service. Stays 3, close; next retest is the name.
