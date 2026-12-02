@@ -13,7 +13,7 @@ and any decisions made.
   communication event stays 3 (no status), Q5 case stays 3 (no rows, the event's status
   for the case's), Q6 amount or percentage holds 4, Q7 where stock is 4 → 3 (a row on both
   pallet and place).
-- Card 4's mantra: one row per contact, one status with no history. Distinctions: no new
+- Card 4's mantra: one status with no history. Distinctions: no new
   card; Traps added to D30 and card 4 (Q7 a copy slip: no Trap).
 - Card 15's mantra gained the three agreement lists with acronyms: types PEO, roles
   SC · EE · PD plus Signatory, items SPES; the key lists the role and item types. Anki
