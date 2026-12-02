@@ -224,7 +224,7 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **Hook:** the meeting minutes
 - **Mantra:** An event goes via a medium, with parties in roles, for purposes; it belongs
   to one case and shares its work efforts. Event and case each keep their status in a
-  column of their own.
+  column of their own. The case's people are a **CROW**: Customer, Reporter, Owner, Watcher.
 
 <details><summary>Key</summary>
 
@@ -473,7 +473,10 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **Cue:** "Where does an order or a line stand, under which agreed terms, and which purchase will fill a sales line?"
 - **Hook:** a parcel tracker with fine print
 - **Mantra:** Status rows stack in time, terms carry typed numbers, on document or one item;
-  purchase lines fill sales lines.
+  purchase lines fill sales lines. Terms are **LIFTO**: Legal, Incentive, Financial,
+  Threshold, Other. Financial is a bank, **PNC**: Payment due days, Nonperformance penalty
+  %, Cancellation charge %. Legal is the **PNW**: Penalty-free cancel days, No exchange or
+  refund, Warranty months. Other: Delivery within days.
 
 <details><summary>Key</summary>
 
@@ -505,7 +508,7 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **Hook:** a shopping list in pencil
 - **Mantra:** A need answers the W's: whose, what, where, when born and due, why, how many,
   and the budget. It wants features, must or nice, not a product; people hold it through
-  dated roles, and it moves through dated statuses, each on its own need; order lines commit
+  dated roles, **ORA** (Owner, Requester, Approver), and it moves through dated statuses, each on its own need; order lines commit
   up to what's left.
 
 <details><summary>Key</summary>
@@ -544,7 +547,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **Mantra:** A request asks for information, a proposal or a quote by a deadline, sent to
   responding parties by a contact mechanism; its deadlined items carry needs, never a product. A quote runs issuer to
   receiver, dated, with terms on document or one item; its items price a product or work
-  and answer request items. Parties take roles on both. An order line accepts a quote item:
+  and answer request items. Parties take roles on both; the request's are an **OCA**
+  (Originator, Contact, Approver). An order line accepts a quote item:
   until then it's only an offer.
 
 <details><summary>Key</summary>
@@ -582,14 +586,11 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 ### Card 15 · V1 Ch 4 · Agreements (Figs 4.12–4.13)
 - **Cue:** "Which standing agreements do we have, with whom, and which of their clauses apply to this order line?"
 - **Hook:** a tabbed binder, addenda stapled at the back
-- **Mantra:** Agreements name parties by role, maybe a relationship; items nest, apply by
-  organization, product, place; addenda amend, never overwrite. Any number of parties take
-  typed roles, so three partners fit where one relationship can't. Items are sections,
-  pricing programs, exhibits or sub-agreements, and a clause with no applicability of a kind
-  has no limit there. Every agreement is typed, **PEO**, from our seat: Product (Sales or
-  Purchase), Employment, Other (Partnership, Distribution). Roles come in the type's pairs,
-  **SC · EE · PD**, plus a Signatory: Supplier and Customer, Employer and Employee, Partner
-  and Distributor. Items are **SPES**: Section, Pricing program, Exhibit, Sub-agreement.
+- **Mantra:** Agreements name parties by role, maybe a relationship; items nest and apply
+  by organization, product, place (none listed = no limit); addenda amend, never overwrite.
+  Types **PEO**, from our seat: Product (Sales or Purchase), Employment, Other
+  (Partnership, Distribution). Roles **SC · EE · PD** + Signatory. Items **SPES**: Section,
+  Pricing program, Exhibit, Sub-agreement.
 
 <details><summary>Key</summary>
 
