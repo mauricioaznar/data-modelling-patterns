@@ -1350,3 +1350,5 @@ Scores: price components 2 → 3; feature prices stay at 2.
 - The user, after grading: row 2 was row 1 copied, the container left in by mistake.
   Accepted as a slip, so no Trap on card 7 (slips get no card). The row still drops to 3:
   practice.md's maintenance rule counts a slip.
+- The missing lot on row 2 a slip too, the user said: both errors are copy slips, no
+  concept missed. Still 3 under the maintenance rule; expected back at 4 next round.
