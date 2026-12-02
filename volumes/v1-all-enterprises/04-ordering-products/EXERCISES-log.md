@@ -1902,3 +1902,13 @@ Misunderstandings and reinforce attempts, oldest first.
   a price and binds us to nothing; it's an e-mail, a communication event. 3 → 2.
 - Distinction candidate: D30 (request type or quote type) already covers it, so its Trap
   gets "quote for information", twice.
+
+### 2026-12-02: round 2026-12-02 Q3, agreements first test (Cafés Lumbre; key above)
+- Cold, first agreements question. (a) From 2027-02-01, thru 2028-02-01 (exclusive) ✓, the
+  signing date 2027-01-15 ✓, the customer relationship (Hotel Alba CUSTOMER → us INTERNAL
+  ORGANIZATION) as optional context ✓. Roles: us SUPPLIER ✓, Hotel Alba CUSTOMER ✓, Pilar
+  "signer" (SIGNATORY in our list) ✓. No agreement type ✗: SALES_AGREEMENT, from our seat,
+  and the scenario said "sales agreement"; no description (not graded). (b) "An agreement
+  can have more than two parties" ✓, framed against the relationship (two ends) rather than
+  against two columns ~; one party in several hats unsaid. 0 → 3.
+- Whether agreement type and agreement role type names count: asked the user 12-02.

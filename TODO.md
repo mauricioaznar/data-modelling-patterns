@@ -165,7 +165,7 @@ maintenance goes to the oldest 4s (11-10, 11-11).
 
 - [x] Q1 · Ch 4 · requests: typed by what it asks (3) · retest: the type written, RFP vs RFQ the right way round (Hotel Mirador) · stays 3: RFP ✓, dates ✓, the why the right way round ✓ cold; RFQ not named in (b)
 - [x] Q2 · Ch 4 · quotes (3) · retest: PROPOSAL, issuer and receiver as columns only, no invented type (Estudio Cobalto) · 3 → 2: columns ✓, exclusive thru ✓, PREPARER ✓; PRODUCT_QUOTE for our plan ✗, "quote for information" again ✗; the quote item on a work effort ✓ (unasked)
-- [ ] Q3 · Ch 4 · agreements: the agreement, its type and parties in roles (0) · first test; ask whether type names count before grading (Cafés Lumbre)
+- [x] Q3 · Ch 4 · agreements: the agreement, its type and parties in roles (0) · first test; ask whether type names count before grading (Cafés Lumbre) · 0 → 3: dates, relationship, three role rows ✓ cold; no agreement type ✗; (b) more than two parties ✓
 - [ ] Q4 · Ch 2 · communication event + roles (3) · retest: purpose row on a type, medium apart from roles, what differs by medium (Clínica Lirio)
 - [ ] Q5 · Ch 2 · case and work effort (3) · retest: FK on the event to its case, the many-to-many junction and its why, the case status (Seguros Olmo)
 - [ ] Q6 · Ch 4 · amount or percentage · maintenance (last 4 on 11-10) (Ferretería Lumbre, order 960)
