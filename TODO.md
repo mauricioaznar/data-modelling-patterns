@@ -171,7 +171,7 @@ maintenance goes to the oldest 4s (11-10, 11-11).
 - [ ] Q6 · Ch 4 · amount or percentage · maintenance (last 4 on 11-10) (Ferretería Lumbre, order 960)
 - [ ] Q7 · Ch 3 · where stock is + lot · maintenance (last 4 on 11-11) (Vinos Roca, lot R-12)
 - [ ] Distinctions for the round (practice.md)
-- [ ] The user's questions after Q1, to answer once the round is done (not before: they could spoil later questions): (1) what does a request item carry, beyond its link to a need? (2) the user's restatement: neither request type names a product, the difference is how we want the need solved (the approach); check it
+- [x] The user's questions after Q1, to answer once the round is done (not before: they could spoil later questions): (1) what does a request item carry, beyond its link to a need? (2) the user's restatement: neither request type names a product, the difference is how we want the need solved (the approach); check it
 
 ## Question round 2026-11-22 (short)
 
