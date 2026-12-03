@@ -6,10 +6,10 @@ go in the Ch 2 exercises log (`volumes/v1-all-enterprises/02-people-and-organiza
 as each warm-up finishes, so a half-done set picks up from the Status list.
 
 ## Status
-- [ ] Warm 1 · the map (Paquetería Colibrí)
-- [ ] Warm 2 · the floor plan (Hospital Ceiba)
-- [ ] Warm 3 · the two nestings, side by side (Colibrí and Ceiba again)
-- [ ] Warm 4 · both at once, from scratch (Festival Marea)
+- [x] Warm 1 · the map (Paquetería Colibrí)
+- [x] Warm 2 · the floor plan (Hospital Ceiba)
+- [x] Warm 3 · the two nestings, side by side (Colibrí and Ceiba again)
+- [x] Warm 4 · both at once, from scratch (Festival Marea)
 
 ## Warm 1 · the map (Paquetería Colibrí)
 Paquetería Colibrí, a parcel company, ships from a depot at Av. Juárez 120, postal code 44100,
@@ -18,7 +18,7 @@ which covers Jalisco and Colima.
 - (a) **Apply:** write the rows that store the address and say which areas it lies in.
 - (b) **Apply:** write the rows that put the areas inside each other.
 - (c) **Understand:** a report wants "every address in Occidente". Which tables does it
-  walk, and why does it find the depot even though no row links the depot to Occidente?
+  walk, and why does it find Av. Juárez 120 even though no row links that address to Occidente?
 
 ## Warm 2 · the floor plan (Hospital Ceiba)
 Hospital Ceiba has a campus at Calle Roble 8 with two buildings, Torre A and Torre B. Floor 3 of

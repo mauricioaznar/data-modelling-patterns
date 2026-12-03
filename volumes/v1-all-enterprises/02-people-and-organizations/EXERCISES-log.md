@@ -950,3 +950,44 @@ Misunderstandings and reinforce attempts, oldest first.
   case's is CASE_OPEN, a column on the case. (b) One case per event ✓; "a work effort is
   shared" gives one side only: the call also booked two jobs. With only one side a column
   would do; both sides make it many to many (11-22 gave the other side only) ~. Stays 3.
+
+### 2026-12-02: card 3 warm-ups (`docs/warmup-2026-12-02-card3.md`; ungraded, rows don't move)
+- Warm 1 (the map; Paquetería Colibrí), cold (card closed). (a) The address row and its links to Guadalajara,
+  Jalisco and Mexico ✓. The postal code put on the address ✗: 44100 is a POSTAL_CODE
+  boundary, linked like the city. The address keeps only the street part. (b) The
+  within rows right ✓ (Guadalajara in Jalisco, Jalisco in Mexico and in Occidente, Colima in
+  Occidente); 44100 in Guadalajara missing. (c) The idea ✓ (Occidente holds Jalisco, so
+  everything under Jalisco is found), but walked through "the facility association": it's
+  `geographic_boundary_association`, climbed at any depth by the `geographic_boundary_ancestor`
+  view, then `postal_address_boundary` to the address. Facility vs boundary: the card's split.
+- Warm 2 (the floor plan; Hospital Ceiba), cold. (a) The tree ✓ (campus, building, floor 3,
+  room 305, each with its one parent); Torre B written as a second Torre A (a slip). "Ancestor"
+  for the parent column: it holds the direct parent only. (b) Nube LESSEE of floor 3, from
+  2027-02-01 thru the exclusive 2029-02-01 ✓, MANAGER of room 305 ✓ (USER also fair). The
+  hospital's OWNER row given Nube's start date: its own start isn't stated, and it predates
+  the lease ~. (c) Room 305's phone through `facility_contact_mechanism` ✓. The address put in
+  a "postal-address-facility" table ✗: a postal address is a contact mechanism (Fig 2.10), so
+  the campus reaches it through the same `facility_contact_mechanism` as the phone.
+- Warm 3 (the two nestings), cold. (a) One column = one parent, the association gives many ✓;
+  the rows not written ~ (44100 within Guadalajara, 44100 within Zapopan: two association
+  rows). (b) One parent ✓, but "not necessarily physical, logically" ✗: it is physical
+  containment (room 305 sits in one floor, in one building); room 305 not used. (c) One case ✓
+  (a building facing four streets: several addresses, one column). The second missed: room
+  305's phone, a mechanism that isn't a postal address, has no place in an address column.
+- Warm 4 (both at once; Festival Marea), cold. (a) No drawing; the tables only implied by the
+  rows ~. (b) Mazatlán within Sinaloa ✓; the stages under the site ✓; the city OWNER and
+  Festival Marea LESSEE of the site ✓; the site's mailing address through
+  `facility_contact_mechanism` ✓ (Warm 2's miss fixed). Playa Azul made a boundary ✗: the
+  beach is the place, so it's the site facility (named "music festival": the festival is a
+  party, not a place). Nothing then ties the site to Mazatlán but its address, and
+  Av. del Mar 500 has no `postal_address_boundary` row ✗. The tent's parent Escenario Sol ✗:
+  "behind" isn't "inside", so its parent is the site. The satellite phone missing ✗. Sonido
+  Ola MANAGER where the text says uses (USER) ~; no dates on any role, though the lease and
+  the use are each March ~. (c) The nesting lost ✓ (stages and tent have no address); the
+  first fact lost, the beach being somewhere else than its mailing address, not named ~.
+- Warm-ups overall: cold and solid on the boundary climb, facility trees, owner and lessee
+  rows, and (by Warm 4) the address as a facility's contact mechanism. Watch: the postal
+  code put on the address; containment read as nearness or logic (Warm 3's "not physical",
+  Warm 4's tent behind the stage); a place made a boundary; facility roles undated; the
+  phone forgotten twice in four. Candidate traps for card 3: a place named as a boundary; a
+  parent by nearness, not containment.
