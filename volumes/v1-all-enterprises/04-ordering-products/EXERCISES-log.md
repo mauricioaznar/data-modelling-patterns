@@ -1967,3 +1967,13 @@ Misunderstandings and reinforce attempts, oldest first.
   a PROPOSAL we choose the lines). RFP and PROPOSAL for our own approach ✓. Quote row 2 → 3
   (12-02's PRODUCT_QUOTE-for-our-plan and "quote for information" both gone); request row
   stays 3.
+
+### 2026-12-03: round 2026-12-03 Q2, agreements retest (Hotel Brisa; key above)
+- Cold. (a) Type "product (purchase)": PURCHASE_AGREEMENT under PRODUCT ✓ (12-02's missing
+  type fixed, from our seat), agreement date 2027-03-20 ✓, from 2027-04-01 ✓, thru
+  2028-04-01 exclusive ✓, the supplier relationship Nube → us ✓. Roles: us CUSTOMER, Nube
+  SUPPLIER, Raúl SIGNATORY ✓ (names right). (b) In Nube's system: SALES ✓; the roles stay,
+  "we are still the customer and they the supplier" ✓ (the trap avoided); dates the same ✓.
+  Beyond the key: their relationship is a customer one (Brisa CUSTOMER → Nube) ✓, right:
+  the relationship type follows the seat as the agreement type does, the roles don't.
+  3 → 4.
