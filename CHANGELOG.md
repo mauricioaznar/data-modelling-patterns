@@ -21,7 +21,8 @@ and any decisions made.
 - Mantras tightened: card 14 drops "deadlined" and the separate proposal/product quote
   sentence (the quote comes "back as a proposal or a product quote"), roles as one OCA/PAC
   line, offer line reworded; card 15 puts roles after "by role" and SPES after the items;
-  card 16's hook loses the tally.
+  card 16's hook loses the tally. Card 13: "the W's" becomes "the big 7", the two dates
+  shrink to "whens".
 
 **Decisions**
 - Agreement type, agreement role type and agreement item type names count when grading

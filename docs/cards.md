@@ -509,7 +509,7 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 ### Card 13 · V1 Ch 4 · Requirements (Fig 4.9)
 - **Cue:** "What is needed, by whom, by when, and which order lines commit to filling it?"
 - **Hook:** a shopping list in pencil
-- **Mantra:** A need answers the W's: whose, what, where, when born and due, why, how many,
+- **Mantra:** A need answers the big 7: whose, what, where, whens, why, how many,
   and the budget. It wants features, must or nice, not a product; people hold it through
   dated roles, **ORA** (Owner, Requester, Approver), and it moves through dated statuses, each on its own need; order lines commit
   up to what's left.
