@@ -163,7 +163,7 @@ pending": **don't open them before grading**. Read each answer back, grade, log 
 trackers as usual, then tick here. Gaps: 12-02's misses; maintenance goes to the oldest 4s
 (11-11, 11-11).
 
-- [ ] Q1 · Ch 4 · quotes (2) · retest: PRODUCT_QUOTE for their product, the price on the item, the request type by name, PROPOSAL vs PRODUCT_QUOTE (Imprenta Sauce)
+- [x] Q1 · Ch 4 · quotes (2) · retest: PRODUCT_QUOTE for their product, the price on the item, the request type by name, PROPOSAL vs PRODUCT_QUOTE (Imprenta Sauce) · 2 → 3: the type right by meaning ("quote for product"), PROPOSAL ✓, dates ✓, PREPARER ✓, price on the item ✓; receiver written as us ✗ (slip); request typed "request for product" ✗ (RFQ, second miss), request row stays 3
 - [ ] Q2 · Ch 4 · agreements: the agreement, its type and parties in roles (3) · retest: the type from our seat, roles that don't swap with the seat (Hotel Brisa, Lavandería Nube)
 - [ ] Q3 · Ch 2 · communication event + roles (3) · retest: the status, FACE_TO_FACE roles, scheduled → completed on one row (Gimnasio Roble)
 - [ ] Q4 · Ch 2 · case and work effort (3) · retest: rows not rules, the case's own status, the junction from both sides (Inmobiliaria Faro)

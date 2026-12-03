@@ -1954,3 +1954,16 @@ Misunderstandings and reinforce attempts, oldest first.
   so the shipping link sits on the line (on the order only when all lines share it). Full:
   (c) on the order: the restaurant's e-mail **ORDER_PLACING**, our sales phone
   **ORDER_TAKING**.
+
+### 2026-12-03: round 2026-12-03 Q1, the quote retest (Imprenta Sauce; key above)
+- Cold. (a) Type "quote for product": PRODUCT_QUOTE by meaning ✓, not by name ~ (a near
+  miss, like "signer" for SIGNATORY). Issuer us ✓; receiver "Imprenta Sauce" ✗, that's us:
+  Librería Olmo (a slip, but the row is the answer). Valid from 2027-02-12 ✓, thru
+  2027-03-13 exclusive ✓; issue date left off ~. Unasked: a quote item with the price 0.80
+  and the request item it answers ✓ (the price off the quote row, cold); product "copy" for
+  the A5 print ~, quantity 500 missing ~. Lucía PREPARER ✓. (b) "Request for product" ✗:
+  the name is RFQ (request for quote), missed the second round running. "They chose the
+  lines" ~: the who-picks framing from 11-20 creeping back for requests (it fits quotes: in
+  a PROPOSAL we choose the lines). RFP and PROPOSAL for our own approach ✓. Quote row 2 → 3
+  (12-02's PRODUCT_QUOTE-for-our-plan and "quote for information" both gone); request row
+  stays 3.
