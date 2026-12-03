@@ -64,7 +64,8 @@ const html = (md) =>
     .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
     .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')
     .replace(/`([^`]+)`/g, '<code>$1</code>')
-    .replace(/\*([^*]+)\*/g, '<i>$1</i>');
+    .replace(/\*([^*]+)\*/g, '<i>$1</i>')
+    .replace(/\u0000/g, '<br><br>');
 
 // The Draw (D) field: one line per piece, split at "; " and at sentence ends, with a blank
 // line between pieces so the links don't run together (the user's call, 2026-11-18).
@@ -75,11 +76,15 @@ const drawLines = (h) => {
   return '<b>D:</b><br><br>' + pieces.map((p) => `&emsp;${p.replace(/;$/, '')}`).join('<br><br>');
 };
 
-// A "- **Label:** text" bullet, possibly wrapped over several lines.
+// A "- **Label:** text" bullet, possibly wrapped over several lines. A blank line followed by
+// an indented line is a paragraph break inside the bullet (kept as a marker, made <br><br>
+// by html()); a blank line followed by anything else ends it.
+const PARA = '\u0000';
 const field = (block, label) => {
-  const m = block.match(new RegExp(`- \\*\\*${label}:\\*\\* ([\\s\\S]*?)(?=\\n- \\*\\*|\\n\\n|$)`));
+  const m = block.match(new RegExp(`- \\*\\*${label}:\\*\\* ([\\s\\S]*?)(?=\\n- \\*\\*|\\n\\n(?![ \\t])|$)`));
   if (!m) return '';
   return m[1]
+    .replace(/\s*\n[ \t]*\n\s*/g, PARA)
     .replace(/\s*\n\s*/g, ' ')
     .replace(/\s*\*\(Claude's, at the user's request\)\*/, '')
     .replace(/^\*\(yours\)\*$/, '')

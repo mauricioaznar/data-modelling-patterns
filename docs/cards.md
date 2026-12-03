@@ -549,12 +549,13 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **Cue:** "Whom did we ask for information, proposals or prices, what did they quote, and which quote became an order?"
 - **Hook:** sealed bids on the table
 - **Mantra:** A request asks for information, a proposal or a quote by a deadline, sent to
-  responding parties by a contact mechanism; its items carry needs, never a product. A
-  quote runs issuer to receiver, as a **proposal** or a **product quote**, dated, with
-  terms on document or one item; its items price a product or work and answer request
-  items. Roles: an **OCA** on the request (Originator, Contact, Approver), a **PAC** on the
-  quote (Preparer, Approver, Contact). Until an order line accepts it, a quote item is only
-  an offer.
+  responding parties by a contact mechanism; its items carry needs, never a product.
+  Roles: **OCA** (Originator, Contact, Approver).
+
+  A quote runs issuer to receiver, dated, with terms on document or one item; its items
+  price a product or work and answer request items. A quote is a **Proposal** when the
+  vendor chose the lines, a **Product quote** when the customer did. An order line accepts
+  a quote item: until then it's only an offer. Roles: **PAC** (Preparer, Approver, Contact).
 
 <details><summary>Key</summary>
 
