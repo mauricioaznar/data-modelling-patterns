@@ -38,6 +38,11 @@ and any decisions made.
   rows never graded, at the user's request (Ch 4 agreement items and applicability,
   addenda, terms, pricing programs, agreement to order; card 3's facilities and geography).
   No gaps or maintenance this time.
+- Round 2026-12-03b Q1–Q3 graded: agreement items 0 → 3 and applicability 0 → 3 (the
+  exhibit nested under a section, no product applicability rows), addendum 0 → 2 (no arc, one
+  date, no draft; the agreement row copied), agreement terms 0 → 2 (the cap dated all year,
+  the rebate as a penalty, the no-compete left out). Card 15's mantra carries the arc, the two
+  dates, the draft and the old value in the text; card 12's lists every term type (PNW NET).
 - Round 2026-12-03 (short) written and graded: Q1 quotes 2 → 3 (PRODUCT_QUOTE and
   PROPOSAL right by meaning; the receiver written as us, "request for product" for RFQ, so
   the request row stays 3), Q2 agreements 3 → 4 (PURCHASE from our seat, roles that don't
