@@ -548,13 +548,12 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **Cue:** "Whom did we ask for information, proposals or prices, what did they quote, and which quote became an order?"
 - **Hook:** sealed bids on the table
 - **Mantra:** A request asks for information, a proposal or a quote by a deadline, sent to
-  responding parties by a contact mechanism; its deadlined items carry needs, never a product. A quote runs issuer to
-  receiver, dated, with terms on document or one item; its items price a product or work
-  and answer request items. Parties take roles on both; the request's are an **OCA**
-  (Originator, Contact, Approver), the quote's a **PAC** (Preparer, Approver, Contact). A
-  quote is a **Proposal** when the vendor chose the lines, a **Product quote** when the
-  customer did. An order line accepts a quote item:
-  until then it's only an offer.
+  responding parties by a contact mechanism; its items carry needs, never a product. A
+  quote runs issuer to receiver, back as a **proposal** or a **product quote**, dated, with
+  terms on document or one item; its items price a product or work and answer request
+  items. Roles: an **OCA** on the request (Originator, Contact, Approver), a **PAC** on the
+  quote (Preparer, Approver, Contact). Until an order line accepts it, a quote item is only
+  an offer.
 
 <details><summary>Key</summary>
 
@@ -591,11 +590,11 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 ### Card 15 · V1 Ch 4 · Agreements (Figs 4.12–4.13)
 - **Cue:** "Which standing agreements do we have, with whom, and which of their clauses apply to this order line?"
 - **Hook:** a tabbed binder, addenda stapled at the back
-- **Mantra:** Agreements name parties by role, maybe a relationship; items nest and apply
-  by organization, product, place (none listed = no limit); addenda amend, never overwrite.
-  Types **PEO**, from our seat: Product (Sales or Purchase), Employment, Other
-  (Partnership, Distribution). Roles **SC · EE · PD** + Signatory. Items **SPES**: Section,
-  Pricing program, Exhibit, Sub-agreement.
+- **Mantra:** Agreements name parties by role (**SC · EE · PD** + Signatory), maybe a
+  relationship; items nest and apply by organization, product, place (none listed = no
+  limit), as **SPES**: Section, Pricing program, Exhibit, Sub-agreement. Addenda amend,
+  never overwrite. Types **PEO**, from our seat: Product (Sales or Purchase), Employment,
+  Other (Partnership, Distribution).
 
 <details><summary>Key</summary>
 
@@ -630,7 +629,7 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 
 ### Card 16 · V1 Ch 4 · Agreement terms and pricing (Figs 4.14–4.16)
 - **Cue:** "Under which terms and at which prices did we agree, and which of them govern this order line?"
-- **Hook:** a price sheet against an order line; a tally clicks toward the cap
+- **Hook:** a price sheet against an order line
 - **Mantra:** Terms hang on the agreement or one item; agreed prices are price components on
   a pricing program. No key from the order: the rule finds the agreement, and the line keeps
   only the program that priced it.

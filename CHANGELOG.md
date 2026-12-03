@@ -18,6 +18,10 @@ and any decisions made.
 - Card 15's mantra gained the three agreement lists with acronyms: types PEO, roles
   SC · EE · PD plus Signatory, items SPES; the key lists the role and item types. Anki
   export regenerated.
+- Mantras tightened: card 14 drops "deadlined" and the separate proposal/product quote
+  sentence (the quote comes "back as a proposal or a product quote"), roles as one OCA/PAC
+  line, offer line reworded; card 15 puts roles after "by role" and SPES after the items;
+  card 16's hook loses the tally.
 
 **Decisions**
 - Agreement type, agreement role type and agreement item type names count when grading
