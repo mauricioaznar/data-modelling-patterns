@@ -1023,3 +1023,13 @@ Misunderstandings and reinforce attempts, oldest first.
   (b) said she booked it. Purpose a row on a type (review) ✓. (b) The status moved from
   booked to completed ✓ (one event, implied by "the status changed"); the end time filled
   on 8 Sep unsaid ~. 3 → 4, with a watch on who wears which role.
+
+### 2026-12-03: round 2026-12-03 Q4, case and work effort retest (Inmobiliaria Faro; key above)
+- Cold. (a) Rows, not rules ✓ (12-02's miss): the three events each with case id 1 ✓
+  (statuses and media right, unasked); `communication_event_work_effort`: call → repair,
+  call → painting, 15 Apr e-mail → painting ✓, the 12 Apr e-mail on no job ✓. Case row: its
+  own status, "incomplete" (open; status names aren't graded) ✓, start 12 Apr ✓.
+  (b) Both sides ✓ (12-02 gave one): an event can book several efforts and an effort can be
+  fed by several events, so a junction; an event sits in one case at most, so a column ✓.
+  Not tied back to this scenario's rows ~ (the call's two jobs, the painting's two events).
+  3 → 4.
