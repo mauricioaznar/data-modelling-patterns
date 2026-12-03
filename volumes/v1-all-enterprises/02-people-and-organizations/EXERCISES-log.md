@@ -991,3 +991,26 @@ Misunderstandings and reinforce attempts, oldest first.
   Warm 4's tent behind the stage); a place made a boundary; facility roles undated; the
   phone forgotten twice in four. Candidate traps for card 3: a place named as a boundary; a
   parent by nearness, not containment.
+
+### 2026-12-03: question round, pending (wording in `docs/round-2026-12-03.md`; order in TODO)
+- **Q3 key (the communication event retest: the status, the medium, roles by medium;
+  Gimnasio Roble).** (a) `communication_event`: started 2027-09-08 18:00, ended 18:20, medium
+  **FACE_TO_FACE** (a medium with no contact mechanism), status **EVENT_COMPLETED** (any
+  sensible name, but a status must be there), the member relationship as context
+  (optional). Roles: Marta **ORGANIZER**, Pablo **ATTENDEE** (CALLER/CALLEE ✗: roles follow
+  the medium). Purpose: a `communication_event_purpose` row on a type (training review; the
+  shape is graded, not the name). (b) The same row, booked: on 1 Sep its status was
+  **EVENT_SCHEDULED**, start 18:00 planned, no end; on 8 Sep the status became COMPLETED and
+  the end was filled. One event, not two: the booking isn't a second conversation. The
+  status a column on the event (card 4), not a dated status row.
+- **Q4 key (the case retest: rows not rules, the case's own status, the junction from
+  both sides; Inmobiliaria Faro).** (a) Three events, each with **`communication_case_id`**
+  → the leak case: the 12 Apr e-mail, the 13 Apr call, the 15 Apr e-mail. Case status
+  **CASE_OPEN** (a column on the case, not the event's status). `communication_event_work_effort`:
+  call → repair, call → painting, 15 Apr e-mail → painting (three rows); the 12 Apr e-mail
+  joins no job. (b) An event belongs to one case at most, so a column on the event will do.
+  Event to job is many to many, **both sides** from this scenario: the call booked two jobs,
+  and the painting is fed by two events; a column on either side would hold only one. Full:
+  (a) case roles: Luis OWNER, Ana CUSTOMER (or REPORTER); (c) a new PHONE event 22 Apr, case
+  id set, Ana CALLER, Luis CALLEE (or whoever answered), status COMPLETED; the case's status
+  becomes CASE_CLOSED; the painting's own status is the work effort's (Ch 6).

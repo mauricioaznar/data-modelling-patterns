@@ -1922,3 +1922,35 @@ Misunderstandings and reinforce attempts, oldest first.
   adjustment types count, a near miss). (b) €11 ✓; why: no order of application is stored,
   so each adjustment takes the value before any adjustment, the order's or the line's ✓ (so
   the €6 isn't discounted). Holds 4, watch the type's name.
+
+### 2026-12-03: question round, pending (wording in `docs/round-2026-12-03.md`; order in TODO)
+- **Q1 key (the quote retest at 2: PRODUCT_QUOTE this time, the price on the item, the
+  request type by name; Imprenta Sauce).** (a) `quote`: **PRODUCT_QUOTE** (they named the
+  product, we price it), issued by Imprenta Sauce, given to Librería Olmo (**two columns, not
+  role rows**), issue date 2027-02-12, valid from 2027-02-12, valid thru **2027-03-13**
+  (exclusive), a description. The €0.80 and the 500 belong on the item, not the quote (the
+  price on the quote row ~). `quote_role`: Lucía **PREPARER**. (b) Their request is an
+  **RFQ** (we know what we want, we ask its price). The other way: an **RFP** answered by a
+  **PROPOSAL** (they ask for our approach, our plan chooses what goes on the lines). An
+  invented type ("quote for information", 11-22 and 12-02) or a request type on the quote
+  ✗ (D30). Full: (c) one `quote_item`: product A5 print (the arc's product side, no work
+  effort), quantity 500, unit price 0.80, tied to the request item.
+- **Q2 key (the agreement type, from our seat; Hotel Brisa and Lavandería Nube).**
+  (a) `agreement`: **PURCHASE_AGREEMENT** (we buy the service), agreement date 2027-03-20,
+  from 2027-04-01, thru **2028-04-01** (exclusive), a description, optionally the
+  relationship. `agreement_role`: Lavandería Nube **SUPPLIER**, us **CUSTOMER**, Raúl
+  **SIGNATORY**. (b) In their system the type is **SALES_AGREEMENT** (they sell); the roles
+  stay the same (Nube still SUPPLIER, Brisa still CUSTOMER: a role says what the party is
+  in the deal, not whose seat), so do the dates. Raúl may be absent there or still
+  SIGNATORY for Brisa; their own signatory is theirs. Swapping the roles ✗. Full: (c) the
+  supplier relationship (Nube SUPPLIER → Brisa CUSTOMER), by the agreement's
+  `party_relationship_id` (one column, optional).
+- **Q7 key (contact mechanisms with a purpose, on the order and the line, maintenance;
+  Vivero Sauce, order 990; last 4 on 11-11).** (a) `order_contact_mechanism`: the Valencia
+  head office address, **BILLING**. `order_item_contact_mechanism`: line 1 → the Dénia
+  restaurant address **SHIPPING**; line 2 → the Jávea house address **SHIPPING**; line 2 →
+  Carla's mobile **DELIVERY_CONTACT**. Purpose names count. (b) The bill is one per order,
+  for the whole order; the goods of each line can go to a different place (here they do),
+  so the shipping link sits on the line (on the order only when all lines share it). Full:
+  (c) on the order: the restaurant's e-mail **ORDER_PLACING**, our sales phone
+  **ORDER_TAKING**.

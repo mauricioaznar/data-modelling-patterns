@@ -1352,3 +1352,24 @@ Scores: price components 2 → 3; feature prices stay at 2.
   practice.md's maintenance rule counts a slip.
 - The missing lot on row 2 a slip too, the user said: both errors are copy slips, no
   concept missed. Still 3 under the maintenance rule; expected back at 4 next round.
+
+### 2026-12-03: question round, pending (wording in `docs/round-2026-12-03.md`; order in TODO)
+- **Q5 key (where stock is + lot retest after 12-02's copy slips; Quesos Valle, lot Q-31).**
+  (a) `lot`: creation date 2027-02-02, quantity 120, expiration 2027-08-02 (no product).
+  `inventory_item` ×2, NON_SERIALIZED, the cured cheese, lot Q-31, status GOOD: 80 in
+  **container C4** (no facility), 40 at the **Burgos shop facility** (no container). C4 is
+  a `container` row located at the Burgos cold store facility. Both on one row ✗; the lot
+  missing on either ✗. (b) Only C4's row changes: its facility becomes the shop's back room
+  (a facility, maybe inside the shop). The 80 wheels' row points at the crate, not at a
+  place, so it follows the crate with no update: storing the place on the stock row too
+  would have to change in step, or disagree. Full: (c) the counter row 40 → 10, updated in
+  place (the sale itself is a shipment or an issuance, later chapters).
+- **Q6 key (feature + applicability, maintenance; Patinetes Volt, Volt 3; last 4 on
+  11-11).** (a) `product_feature_applicability`, all from 2027-01-01, open: motor
+  **REQUIRED**, bell **STANDARD**, phone holder **OPTIONAL**, black **SELECTABLE**, white
+  **SELECTABLE** (two rows, both colour features of one type). (b) Close the phone holder's
+  OPTIONAL row thru **2028-01-01** (exclusive) and add a STANDARD row from 2028-01-01. Not an
+  edit: applicability is dated, and orders and quotes from 2027 must still read it as
+  optional; editing rewrites history. Full: (c) motor, bell and black ship; no phone holder:
+  the applicability type says what comes when the order says nothing (STANDARD in, OPTIONAL
+  out, REQUIRED always).

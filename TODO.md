@@ -155,6 +155,24 @@ trackers as usual, then tick here.
 
 - [x] Next round (in round 2026-11-13, Q3): retest party role + role type (3) inside a relationship question: the dated `party_role` rows written beside the relationship rows, graded together, since each relationship points at them (the user's call, 2026-11-11)
 
+## Question round 2026-12-03 (short)
+
+All seven are in [docs/round-2026-12-03.md](docs/round-2026-12-03.md), short versions first,
+with no keys. The keys are in the Ch 2, Ch 3 and Ch 4 logs under "2026-12-03: question round,
+pending": **don't open them before grading**. Read each answer back, grade, log and update the
+trackers as usual, then tick here. Gaps: 12-02's misses; maintenance goes to the oldest 4s
+(11-11, 11-11).
+
+- [ ] Q1 · Ch 4 · quotes (2) · retest: PRODUCT_QUOTE for their product, the price on the item, the request type by name, PROPOSAL vs PRODUCT_QUOTE (Imprenta Sauce)
+- [ ] Q2 · Ch 4 · agreements: the agreement, its type and parties in roles (3) · retest: the type from our seat, roles that don't swap with the seat (Hotel Brisa, Lavandería Nube)
+- [ ] Q3 · Ch 2 · communication event + roles (3) · retest: the status, FACE_TO_FACE roles, scheduled → completed on one row (Gimnasio Roble)
+- [ ] Q4 · Ch 2 · case and work effort (3) · retest: rows not rules, the case's own status, the junction from both sides (Inmobiliaria Faro)
+- [ ] Q5 · Ch 3 · where stock is + lot (3) · retest after 12-02's copy slips: container XOR facility, the lot on both rows, moving the crate (Quesos Valle, lot Q-31)
+- [ ] Q6 · Ch 3 · feature + applicability · maintenance (last 4 on 11-11) (Patinetes Volt, Volt 3)
+- [ ] Q7 · Ch 4 · where: contact mechanisms with a purpose, on the order and the line · maintenance (last 4 on 11-11) (Vivero Sauce, order 990)
+- [ ] Distinctions for the round (practice.md)
+- [ ] Not tested this round: the request type alone (3; named inside Q1's b)
+
 ## Question round 2026-12-02 (short)
 
 All seven are in [docs/round-2026-12-02.md](docs/round-2026-12-02.md), short versions first,
