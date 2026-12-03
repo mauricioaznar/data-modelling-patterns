@@ -308,9 +308,10 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 ### Card 7 · V1 Ch 3 · Suppliers and inventory (Figs 3.5–3.6)
 - **Cue:** "Who can supply it, when do we reorder, and where is the physical stock?"
 - **Hook:** the warehouse floor
-- **Mantra:** Suppliers offer products, dated; guidelines, dated, say when to reorder a good, and where; items are the
-  physical stock, serialized or not, in a status, in one place; variances explain the count. A lot is only a batch (made,
-  expires, how many); its items name the product.
+- **Mantra:** Suppliers offer products, dated; guidelines say when to reorder a good, and where,
+  dated; items are the physical stock in one place, serialized or non-serialized, in a status;
+  variances explain the count. A lot is only a batch (made, expires, how many); its items name
+  the product.
 
 <details><summary>Key</summary>
 
