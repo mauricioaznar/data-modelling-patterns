@@ -552,10 +552,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   responding parties by a contact mechanism; its items carry needs, never a product.
   Roles: **OCA** (Originator, Contact, Approver).
 
-  A quote runs issuer to receiver, dated, with terms on document or one item; its items
-  price a product or work and answer request items. A quote is a **Proposal** when the
-  vendor chose the lines, a **Product quote** when the customer did. An order line accepts
-  a quote item: until then it's only an offer. Roles: **PAC** (Preparer, Approver, Contact).
+  A quote is a **Proposal** or a **Product quote**; it runs issuer to receiver, dated, with
+  terms on document or one item; its items price a product or work and answer request
+  items. An order line accepts a quote item: until then it's only an offer. Roles: **PAC** (Preparer, Approver, Contact).
 
 <details><summary>Key</summary>
 
