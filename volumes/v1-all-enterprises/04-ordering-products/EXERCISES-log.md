@@ -1977,3 +1977,14 @@ Misunderstandings and reinforce attempts, oldest first.
   Beyond the key: their relationship is a customer one (Brisa CUSTOMER → Nube) ✓, right:
   the relationship type follows the seat as the agreement type does, the roles don't.
   3 → 4.
+
+### 2026-12-03: round 2026-12-03 Q7, contact mechanisms on the order and the line maintenance (Vivero Sauce; key above)
+- Cold. (a) `order_contact_mechanism`: the Valencia head office, billing ✓ (typed an
+  e-mail address ~: "bill their head office" read as a mechanism of the user's choosing; the
+  link's purpose is what's tested). `order_item_contact_mechanism`: line 1 → Dénia SHIPPING,
+  line 2 → Jávea SHIPPING, line 2 → Carla's mobile DELIVERY_CONTACT ✓. Unasked: the order
+  typed purchase ✗ though the scenario said "sales order 990 from Restaurante Mar" (the
+  roles written sales-shaped: Mar placing, us taking, so a misread label); ship-to item roles
+  with no party ~; no prices (none given, fair). (b) The bill is one per order; each line
+  may ship to its own place; shipping on the order would send everything to one place ✓;
+  END_USER, INSTALLER and the delivery contact per line too ✓. Holds 4.
