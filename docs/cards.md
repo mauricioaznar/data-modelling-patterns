@@ -511,7 +511,7 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **Hook:** a shopping list in pencil
 - **Mantra:** A need answers the big 7: whose, what, where, whens, why, how many,
   and the budget. It wants features, must or nice, not a product; people hold it through
-  dated roles, **ORA** (Owner, Requester, Approver), and it moves through dated statuses, each on its own need; order lines commit
+  dated roles, **ORA** (Owner, Requester, Approver), and it moves through dated statuses; order lines commit
   up to what's left.
 
 <details><summary>Key</summary>
