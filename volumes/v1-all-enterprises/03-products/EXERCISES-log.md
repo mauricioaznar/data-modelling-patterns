@@ -1373,3 +1373,11 @@ Scores: price components 2 → 3; feature prices stay at 2.
   optional; editing rewrites history. Full: (c) motor, bell and black ship; no phone holder:
   the applicability type says what comes when the order says nothing (STANDARD in, OPTIONAL
   out, REQUIRED always).
+
+### 2026-12-03: round 2026-12-03 Q5, where stock is + lot retest (Quesos Valle; key above)
+- Cold. (a) Lot Q-31: created 2027-02-02, expires 2027-08-02, 120 ✓. Items: 80, lot Q-31,
+  container C4, facility null ✓; 40, lot Q-31, the Burgos shop counter as a facility (a
+  room), container null ✓. The 12-02 copy slips gone. Kind NON_SERIALIZED and status GOOD
+  left off ~ (as on 12-02). (b) Only C4's facility link changes ✓; a stock row points at
+  the crate or a place, not both, since the crate has its own facility and the two could
+  disagree ✓. 3 → 4.
