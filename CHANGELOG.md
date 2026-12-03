@@ -3,6 +3,34 @@
 One entry per working session, newest first. Each entry covers what was studied, what was built,
 and any decisions made.
 
+## 2026-12-03
+
+**Built**
+- Card refactoring. Card 13 drops "each on its own need" (roles and statuses are already
+  dated rows on the need). Card 15: hook "a tabbed binder"; mantra compressed to roles,
+  maybe a relationship, PEO; items nest, SPES, apply to product, organization, place (none
+  = no limit); addenda amend. Card 14: request and quote as two paragraphs, each closed by
+  its roles (OCA, PAC); "deadlined" its own beat; the quote paragraph opens with Proposal
+  or Product quote. Card 4: roles "the medium allows" inline (call's Caller and Callee,
+  e-mail's SRC, meeting's OA); a status column each.
+- The Anki export keeps a blank line inside a field as a paragraph break
+  (`scripts/cards.js`). Yesterday's card edits merged: card 13's "big 7" and card 16's hook
+  kept; today's cards 14 and 15 replace yesterday's rewrites.
+
+**Decisions**
+- A hook is at most one sentence; a mantra has no length limit but is as compressed as it
+  can be (written into the card rules in `docs/cards.md`).
+- Agreement role types are not tied to agreement types (no link in the model): the old
+  SC · EE · PD pairing was only a memory aid, so it left the mantra. Communication event
+  roles *are* tied to the medium (`valid_contact_mechanism_role`), so card 4 keeps that.
+- Quote items price a product or a work effort, never a feature.
+- Card 4's Key stays without the SRC and OA expansions.
+
+**Next**
+- About 30 later hooks (card 16 on, and most architecture cards) break the one-sentence
+  rule.
+- Re-import `docs/cards-anki.txt` in Anki.
+
 ## 2026-12-02
 
 **Built**
