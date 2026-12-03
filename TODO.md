@@ -173,7 +173,23 @@ trackers as usual, then tick here. Gaps: 12-02's misses; maintenance goes to the
 - [x] Distinctions for the round (practice.md) · no new card: D30's Trap ("request for product" for RFQ, the request typed by who chose the lines); the swapped organizer, the receiver written as us and the purchase label on a sales order are misreads, no card
 - [x] After the round (the user's call): card 7's mantra to carry the stock row's kind (serialized or not) and status (good…), left off on 12-02 and 12-03 · done: "physical stock, serialized or not, in a status, in one place"
 - [ ] Not tested this round: the request type alone (3; named inside Q1's b)
-- [ ] Extra (asked after the round, cold) · Ch 4 · agreement items (0) and applicability (0): numbered, typed, nested clauses; product and geographic limits, none = no limit (Aceites Olivar, agreement 410)
+
+## Question round 2026-12-03b (short, cold)
+
+The second round of the day, at the user's request: seven first tries on rows never graded,
+card 3 included, so no gaps or maintenance this time. All seven are in
+[docs/round-2026-12-03b.md](docs/round-2026-12-03b.md), with no keys. The keys are in the Ch 4
+(Q1–Q5) and Ch 2 (Q6–Q7) logs under "2026-12-03: second round, pending": **don't open them
+before grading**. Read each answer back, grade, log and update the trackers, then tick here.
+
+- [ ] Q1 · Ch 4 · agreement items (0) and applicability (0) · cold (Aceites Olivar, agreement 410)
+- [ ] Q2 · Ch 4 · addendum (0) · cold (Panadería Trigo, agreement 520)
+- [ ] Q3 · Ch 4 · agreement terms (0) · cold (Transportes Cierzo, agreement 630)
+- [ ] Q4 · Ch 4 · pricing programs (0) · cold (Lácteos Nevada, agreement 740)
+- [ ] Q5 · Ch 4 · agreement to order (0) · cold (Ferretería Roca, agreement 850)
+- [ ] Q6 · Ch 2 · card 3: facility vs postal address (1) · cold (Logística Cumbre)
+- [ ] Q7 · Ch 2 · card 3: geographic boundary (0) · cold (Seguros Brisa)
+- [ ] Distinctions for the round (practice.md)
 
 ## Question round 2026-12-02 (short)
 

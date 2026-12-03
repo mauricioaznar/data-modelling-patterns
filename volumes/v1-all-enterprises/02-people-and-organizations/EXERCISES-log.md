@@ -1033,3 +1033,31 @@ Misunderstandings and reinforce attempts, oldest first.
   fed by several events, so a junction; an event sits in one case at most, so a column ✓.
   Not tied back to this scenario's rows ~ (the call's two jobs, the painting's two events).
   3 → 4.
+
+### 2026-12-03: second round, pending (wording in `docs/round-2026-12-03b.md`; order in TODO; Q1–Q5 in the Ch 4 log)
+- **Q6 key (facility vs postal address, at 1; Logística Cumbre).** (a) `facility` rows: the
+  Monterrey centre (a site, no parent; WAREHOUSE or a new SITE type ~), Nave 1 and Nave 2
+  **BUILDING** part of the centre, C-1 **ROOM** part of **Nave 2** (one parent each, by
+  containment). `facility_role`: Logística Cumbre **OWNER** of the centre, from a date;
+  Frutas Norte **LESSEE** (renter) of **C-1**, from 2027-04-01, thru **2028-04-01**
+  (exclusive). (b) Two `postal_address` rows (Av. Industrial 400, Calle 5 No. 12), each a
+  `facility_contact_mechanism` row on the **centre**, dated; extension 204 a phone
+  `contact_mechanism` on **C-1** through `facility_contact_mechanism`. A column holds one
+  address, so the dock gate has nowhere to go, and C-1 has a phone but no address: places
+  and addresses are many to many. A purpose on `facility_contact_mechanism` isn't in the
+  model (mail vs dock in the text ~). Full: (c) containment, not size: a place sits in
+  the place it's physically inside.
+- **Q7 key (geographic boundary, at 0; Seguros Brisa).** (a) `postal_address` (Calle Real 10,
+  the street part only, a contact mechanism). `geographic_boundary` rows typed: 28230
+  **POSTAL_CODE**, Las Rozas and Majadahonda **CITY**, Comunidad de Madrid **STATE** (or
+  PROVINCE ~), Spain **COUNTRY**, Noroeste **SALES_TERRITORY**. `postal_address_boundary`:
+  the address → 28230 and → Las Rozas (→ Comunidad and Spain too ✓, direct links allowed).
+  `geographic_boundary_association` (within → in): 28230 → Las Rozas, 28230 → Majadahonda,
+  Las Rozas → Comunidad, Majadahonda → Comunidad, Comunidad → Spain, Las Rozas → Noroeste,
+  Majadahonda → Noroeste. City, code or country as columns on the address ✗. (b) It walks up
+  from the address's boundaries through the associations at any depth (the
+  `geographic_boundary_ancestor` view): Las Rozas → Noroeste. Because 28230 sits in two
+  towns, going up from the code alone says "Las Rozas or Majadahonda": the direct link to
+  Las Rozas is the only row that says which town. (Here both reach Noroeste, so the report
+  works either way; a per-town report wouldn't.) Full: (c) one parent column can't put
+  28230 in two towns, nor Las Rozas in both Comunidad de Madrid and Noroeste.

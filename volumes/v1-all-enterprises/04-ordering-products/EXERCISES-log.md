@@ -1989,8 +1989,8 @@ Misunderstandings and reinforce attempts, oldest first.
   may ship to its own place; shipping on the order would send everything to one place ✓;
   END_USER, INSTALLER and the delivery contact per line too ✓. Holds 4.
 
-### 2026-12-03: extra question, pending (wording in `docs/round-2026-12-03.md`, under "Extra question")
-- **Key (agreement items and applicability, cold, both at 0; Aceites Olivar, agreement 410).**
+### 2026-12-03: second round, pending (wording in `docs/round-2026-12-03b.md`; order in TODO)
+- **Q1 key (agreement items and applicability, cold, both at 0; Aceites Olivar, agreement 410).**
   (a) `agreement_item` rows, all with `agreement_id` 410, seq numbered **within the
   agreement** (plain integers, 1–5 in any order; "1.1" as a seq ~, the nesting belongs in
   `part_of_agreement_item_id`, not the number): "Prices" **SECTION**, no parent; the tins
@@ -2007,3 +2007,51 @@ Misunderstandings and reinforce attempts, oldest first.
   matches ✓, but the ship-to (Madrid) isn't inside Andalucía through the boundary hierarchy
   ✗; every kind of limit the item has must match. Order: agreement in force and party in a
   role, then each applicability kind the item has.
+- **Q2 key (addenda, cold, at 0; Panadería Trigo, agreement 520).** (a) Two `addendum`
+  rows. The price change: `agreement_item_id` = clause 3, `agreement_id` **null** (the arc:
+  one item), created 2027-05-10, effective **2027-06-01**, text "croissants €0.95". The
+  extension: `agreement_id` 520, item **null** (the whole agreement), created 2027-05-20,
+  effective **null** (a draft, not yet in force; point 27), text "extended to 30 Jun 2028".
+  The agreement's thru date left alone until the extension takes effect ✓; changing it now
+  ✗. A new `price_component` (€0.95 from 2027-06-01 on the program, the €0.90 one closed)
+  is a bonus ✓, not asked. (b) Rewriting the text loses what was signed and when it
+  changed: the addendum keeps both beside the text it changes, dated. The second row says
+  it's not in force: no effective date (and it changes the whole agreement, not a clause).
+  Full: (c) both FKs set breaks the arc (exactly one): one change is to the item, so name
+  only clause 3 (or two addenda if both really change).
+- **Q3 key (agreement terms, cold, at 0; Transportes Cierzo, agreement 630).** (a)
+  `agreement_term` rows: **PAYMENT_DUE_DAYS** on agreement 630, value 30, from 2027-01-01,
+  thru null or 2028-01-01; **YEAR_END_REBATE_PCT** on agreement 630, value 2, same dates;
+  **QUANTITY_NOT_TO_EXCEED** on **clause 2** (the item, not the agreement), value 400, from
+  2027-01-01, thru **2027-07-01** (exclusive); **NO_COMPETE_AFTER_END_DAYS** on agreement
+  630, value 90, from 2027-01-01, thru null (the 90 is the value, not dates past the end).
+  Own type names ~ if the meaning is right; one term row naming both agreement and item ✗.
+  (b) **Yes**: 150 + 150 + 150 = 450 > 400, all before 1 Jul: a threshold is cumulative over
+  its dates across every line the item governs, not per order (point 33). The **thru date**
+  (2027-07-01) stops the counting. Full: (c) financial (payment), incentive (rebate),
+  threshold (cap), legal (no compete); one shared `term_type` hierarchy, the five kinds at
+  its top, so an order's or quote's payment term and an agreement's are the same type and
+  can be compared.
+- **Q4 key (pricing programs, cold, at 0; Lácteos Nevada, agreement 740).** The pricing
+  clause is an `agreement_item` typed **PRICING_PROGRAM** (plus its `agreement_pricing_program`
+  row, the key-only subtype; ~ if missing). (a) `price_component`: **BASE_PRICE**, milk,
+  €1.20, `agreement_item_id` **null** (the list price), from a date; **BASE_PRICE**, milk,
+  €1.00, `agreement_item_id` = the program, dated with the school year; **DISCOUNT**,
+  yoghurts, **percent 5**, `agreement_item_id` = the program. A new price table, or prices
+  as columns on the item ✗. (b) The program FK: null = a list price for anyone, set = agreed
+  in that program, which reaches the school only through the agreement (in force, Pinar in
+  a role, the applicability). No table of its own because a price component already holds
+  everything a price needs (product, dates, amount or percent, region, quantity break): one
+  more column reuses it, and one pricing query reads both. Full: (c) €0.60 list (the base,
+  no program) less 5% (the program's discount) = €0.57 × 200 = **€114**.
+- **Q5 key (agreement to order, cold, at 0; Ferretería Roca, agreement 850).** (a) **1201
+  no**: placed 15 Feb, before the agreement is in force (1 Mar); **1202 yes**: in force,
+  Alba in the CUSTOMER role, product cement ✓, Huesca inside Aragón through the boundaries
+  ✓; **1203 no**: Madrid isn't inside Aragón (the geographic limit). (b) Through a view
+  (`order_item_agreement_item`): agreements in force on the order date with the order's
+  placing or bill-to party in a role (customer on a sale), each item whose limits all match
+  (none of a kind = no limit). The line still stores its own unit price (the snapshot of
+  what was charged, 4.2) and the program that priced it (`priced_under_agreement_item_id`).
+  Full: (c) the data-quality query comparing the line's price to the agreement price, or
+  the stored program to the view; keeping both is what lets a mismatch show at all: the
+  agreement says what it should be, the line what it was.

@@ -34,6 +34,10 @@ and any decisions made.
 ## 2026-12-03
 
 **Built**
+- Round 2026-12-03b (short, cold) written, to answer later today: seven first tries on
+  rows never graded, at the user's request (Ch 4 agreement items and applicability,
+  addenda, terms, pricing programs, agreement to order; card 3's facilities and geography).
+  No gaps or maintenance this time.
 - Round 2026-12-03 (short) written and graded: Q1 quotes 2 → 3 (PRODUCT_QUOTE and
   PROPOSAL right by meaning; the receiver written as us, "request for product" for RFQ, so
   the request row stays 3), Q2 agreements 3 → 4 (PURCHASE from our seat, roles that don't
