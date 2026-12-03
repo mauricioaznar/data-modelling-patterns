@@ -309,7 +309,7 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **Cue:** "Who can supply it, when do we reorder, and where is the physical stock?"
 - **Hook:** the warehouse floor
 - **Mantra:** Suppliers offer products, dated; guidelines, dated, say when to reorder a good, and where; items are the
-  physical stock in one place; variances explain the count. A lot is only a batch (made,
+  physical stock, serialized or not, in a status, in one place; variances explain the count. A lot is only a batch (made,
   expires, how many); its items name the product.
 
 <details><summary>Key</summary>
@@ -2357,7 +2357,7 @@ options; one that misses a fact goes to its submodel card instead.
 - **Trap:** RFQ described as "they choose the approach" and RFP as "we describe the
   approach" (2026-11-22, Q2); a "quote for information" as a third quote type (2026-11-22,
   Q3); "the vendor picks the product" as what decides the request type (2026-11-20, 11-21);
-  our own three-phase plan typed PRODUCT_QUOTE (it's a PROPOSAL: we chose the lines).
+  our own three-phase plan typed PRODUCT_QUOTE (it's a PROPOSAL: we chose the lines). A price question named "request for product" (it's an RFQ, a request for quote), and the request typed by who chose the lines (that test belongs to the quote).
 
 ---
 

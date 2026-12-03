@@ -31,6 +31,27 @@ and any decisions made.
   rule.
 - Re-import `docs/cards-anki.txt` in Anki.
 
+## 2026-12-03
+
+**Built**
+- Round 2026-12-03 (short) written and graded: Q1 quotes 2 → 3 (PRODUCT_QUOTE and
+  PROPOSAL right by meaning; the receiver written as us, "request for product" for RFQ, so
+  the request row stays 3), Q2 agreements 3 → 4 (PURCHASE from our seat, roles that don't
+  swap with the seat), Q3 communication event 3 → 4 (the status at last; organizer and
+  attendee swapped, blame shared), Q4 case and work effort 3 → 4 (rows, the case's own
+  status, both sides of the junction), Q5 where stock is 3 → 4, Q6 feature applicability
+  holds 4, Q7 order contact mechanisms hold 4 (a sales order labelled purchase, unasked).
+- Card 7's mantra carries the stock row's kind and status; D30's Trap gains "request for
+  product" and the request typed by who chose the lines. Anki export regenerated.
+
+**Decisions**
+- None new.
+
+**Next**
+- The user re-imports the Anki export (card 7, D30). Next round's gaps: the request type by
+  name (RFQ), the quote back to 4 (PRODUCT_QUOTE by name, the receiver), then agreement
+  items, applicability and addenda (all 0).
+
 ## 2026-12-02
 
 **Built**
