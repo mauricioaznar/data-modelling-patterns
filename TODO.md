@@ -168,7 +168,7 @@ trackers as usual, then tick here. Gaps: 12-02's misses; maintenance goes to the
 - [x] Q3 · Ch 2 · communication event + roles (3) · retest: the status, FACE_TO_FACE roles, scheduled → completed on one row (Gimnasio Roble) · 3 → 4: status ✓ at last, medium, ORGANIZER/ATTENDEE, purpose row ✓ cold; Marta and Pablo swapped ~ (blame shared)
 - [x] Q4 · Ch 2 · case and work effort (3) · retest: rows not rules, the case's own status, the junction from both sides (Inmobiliaria Faro) · 3 → 4: case id on all three events, three junction rows, the case open, both sides of the why ✓ cold
 - [x] Q5 · Ch 3 · where stock is + lot (3) · retest after 12-02's copy slips: container XOR facility, the lot on both rows, moving the crate (Quesos Valle, lot Q-31) · 3 → 4: XOR right on both rows, the lot on both, the crate move changes only C4 ✓ cold; kind and status left off ~
-- [ ] Q6 · Ch 3 · feature + applicability · maintenance (last 4 on 11-11) (Patinetes Volt, Volt 3)
+- [x] Q6 · Ch 3 · feature + applicability · maintenance (last 4 on 11-11) (Patinetes Volt, Volt 3) · holds 4: five types right, the dated swap, the why ✓ cold
 - [ ] Q7 · Ch 4 · where: contact mechanisms with a purpose, on the order and the line · maintenance (last 4 on 11-11) (Vivero Sauce, order 990)
 - [ ] Distinctions for the round (practice.md)
 - [ ] After the round (the user's call): card 7's mantra to carry the stock row's kind (serialized or not) and status (good…), left off on 12-02 and 12-03

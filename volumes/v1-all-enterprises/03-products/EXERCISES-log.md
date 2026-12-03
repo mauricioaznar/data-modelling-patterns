@@ -1381,3 +1381,10 @@ Scores: price components 2 → 3; feature prices stay at 2.
   left off ~ (as on 12-02). (b) Only C4's facility link changes ✓; a stock row points at
   the crate or a place, not both, since the crate has its own facility and the two could
   disagree ✓. 3 → 4.
+
+### 2026-12-03: round 2026-12-03 Q6, feature + applicability maintenance (Patinetes Volt; key above)
+- Cold. (a) Motor REQUIRED, bell STANDARD, phone holder OPTIONAL, black and white
+  SELECTABLE as two rows, all from 2027-01-01 ✓. (b) Folded into (a): the OPTIONAL row thru
+  2028-01-01 (exclusive) and a STANDARD row from 2028-01-01 ✓. Why not edit: orders taken in
+  2027 were made on the holder being optional, and that the rule changed is a business fact
+  worth keeping ✓. Holds 4.
