@@ -173,6 +173,7 @@ trackers as usual, then tick here. Gaps: 12-02's misses; maintenance goes to the
 - [x] Distinctions for the round (practice.md) · no new card: D30's Trap ("request for product" for RFQ, the request typed by who chose the lines); the swapped organizer, the receiver written as us and the purchase label on a sales order are misreads, no card
 - [x] After the round (the user's call): card 7's mantra to carry the stock row's kind (serialized or not) and status (good…), left off on 12-02 and 12-03 · done: "physical stock, serialized or not, in a status, in one place"
 - [ ] Not tested this round: the request type alone (3; named inside Q1's b)
+- [ ] Extra (asked after the round, cold) · Ch 4 · agreement items (0) and applicability (0): numbered, typed, nested clauses; product and geographic limits, none = no limit (Aceites Olivar, agreement 410)
 
 ## Question round 2026-12-02 (short)
 

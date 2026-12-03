@@ -1988,3 +1988,22 @@ Misunderstandings and reinforce attempts, oldest first.
   with no party ~; no prices (none given, fair). (b) The bill is one per order; each line
   may ship to its own place; shipping on the order would send everything to one place ✓;
   END_USER, INSTALLER and the delivery contact per line too ✓. Holds 4.
+
+### 2026-12-03: extra question, pending (wording in `docs/round-2026-12-03.md`, under "Extra question")
+- **Key (agreement items and applicability, cold, both at 0; Aceites Olivar, agreement 410).**
+  (a) `agreement_item` rows, all with `agreement_id` 410, seq numbered **within the
+  agreement** (plain integers, 1–5 in any order; "1.1" as a seq ~, the nesting belongs in
+  `part_of_agreement_item_id`, not the number): "Prices" **SECTION**, no parent; the tins
+  **PRICING_PROGRAM**, part of "Prices"; the bottles **PRICING_PROGRAM**, part of "Prices";
+  delivery **SECTION**, no parent; Exhibit A **EXHIBIT**, no parent, the PDF in
+  `agreement_image` (a file reference). The prices as a separate items table or as columns
+  on the item ✗ (the € figures come as Ch 3 price components pointing at the program, Fig
+  4.15, not asked here). (b) `agreement_product_applicability`: 1.1 → the 5-litre tin,
+  1.2 → the 1-litre bottle; `agreement_geographical_applicability`: 1.1 → the boundary
+  Andalucía. No organization applicability needed: Rama is already a party to the agreement
+  (its CUSTOMER role), and none of a kind = no limit. 1.2 with no geographic row = **no
+  limit of that kind**: it applies wherever the bottles ship (point 26); "applies nowhere" ✗.
+  Full: (c) **No**: agreement 410 is in force in June and Rama is in a role ✓, the product
+  matches ✓, but the ship-to (Madrid) isn't inside Andalucía through the boundary hierarchy
+  ✗; every kind of limit the item has must match. Order: agreement in force and party in a
+  role, then each applicability kind the item has.
