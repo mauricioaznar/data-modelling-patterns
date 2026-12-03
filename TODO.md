@@ -182,7 +182,7 @@ card 3 included, so no gaps or maintenance this time. All seven are in
 (Q1–Q5) and Ch 2 (Q6–Q7) logs under "2026-12-03: second round, pending": **don't open them
 before grading**. Read each answer back, grade, log and update the trackers, then tick here.
 
-- [ ] Q1 · Ch 4 · agreement items (0) and applicability (0) · cold (Aceites Olivar, agreement 410)
+- [x] Q1 · Ch 4 · agreement items (0) and applicability (0) · cold (Aceites Olivar, agreement 410) · both 0 → 3: the outline right but the exhibit nested under delivery; no product applicability rows; delivery typed payment due (unasked)
 - [ ] Q2 · Ch 4 · addendum (0) · cold (Panadería Trigo, agreement 520)
 - [ ] Q3 · Ch 4 · agreement terms (0) · cold (Transportes Cierzo, agreement 630)
 - [ ] Q4 · Ch 4 · pricing programs (0) · cold (Lácteos Nevada, agreement 740)

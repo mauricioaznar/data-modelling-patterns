@@ -2055,3 +2055,18 @@ Misunderstandings and reinforce attempts, oldest first.
   Full: (c) the data-quality query comparing the line's price to the agreement price, or
   the stored program to the view; keeping both is what lets a mismatch show at all: the
   agreement says what it should be, the line what it was.
+
+### 2026-12-03: round 2026-12-03b Q1, agreement items and applicability, cold (Aceites Olivar; key above)
+- (a) Corrected mid-answer to: #1 "Prices" SECTION, #2 tins and #3 bottles PRICING_PROGRAM
+  part of #1, #4 delivery SECTION ✓, seq 1–5 plain integers, nesting in the parent ✓; the
+  exhibit typed EXHIBIT with the PDF as its image ✓ but nested inside #4 ✗ (it sits at the
+  top: "Exhibit A" isn't 2.x; the paste flattened the indentation, so a small share of the
+  blame is the format's). Unasked, right: each program's price as a BASE_PRICE component
+  pointing at the program subtype row, the product on it, one-time. Unasked, wrong: the
+  48-hour delivery as a term "legal, payment due days 2" ✗ (DELIVERY_WITHIN_DAYS, under the
+  other-term kind; payment is a different term). Agreement items 0 → 3.
+- (b) Geographic applicability Andalucía moved onto the tins program ✓ (first on #1, fixed
+  unprompted). The kinds named generically (place, product, organization), but no
+  `agreement_product_applicability` rows written for 1.1 and 1.2 ~ (the product went on the
+  price component only; the item's coverage and the price's product are separate rows).
+  None of a kind = no limit, so 1.2 applies in every region ✓ cold. Applicability 0 → 3.
