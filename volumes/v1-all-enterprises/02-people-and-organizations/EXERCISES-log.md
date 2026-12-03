@@ -1014,3 +1014,12 @@ Misunderstandings and reinforce attempts, oldest first.
   (a) case roles: Luis OWNER, Ana CUSTOMER (or REPORTER); (c) a new PHONE event 22 Apr, case
   id set, Ana CALLER, Luis CALLEE (or whoever answered), status COMPLETED; the case's status
   becomes CASE_CLOSED; the painting's own status is the work effort's (Ch 6).
+
+### 2026-12-03: round 2026-12-03 Q3, communication event retest (Gimnasio Roble; key above)
+- Cold. (a) Started 2027-09-08 18:00, ended 18:20 ✓; medium FACE_TO_FACE ✓; status
+  completed ✓ (missing 11-21 and 12-02, now there unprompted). Roles ORGANIZER and ATTENDEE,
+  the in-person pair, not CALLER/CALLEE ✓; but Pablo ORGANIZER, Marta ATTENDEE ~: Marta
+  booked and runs the meeting. Blame about 60/40 the user's: (a) only said she "meets" him,
+  (b) said she booked it. Purpose a row on a type (review) ✓. (b) The status moved from
+  booked to completed ✓ (one event, implied by "the status changed"); the end time filled
+  on 8 Sep unsaid ~. 3 → 4, with a watch on who wears which role.

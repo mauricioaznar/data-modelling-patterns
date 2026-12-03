@@ -165,7 +165,7 @@ trackers as usual, then tick here. Gaps: 12-02's misses; maintenance goes to the
 
 - [x] Q1 · Ch 4 · quotes (2) · retest: PRODUCT_QUOTE for their product, the price on the item, the request type by name, PROPOSAL vs PRODUCT_QUOTE (Imprenta Sauce) · 2 → 3: the type right by meaning ("quote for product"), PROPOSAL ✓, dates ✓, PREPARER ✓, price on the item ✓; receiver written as us ✗ (slip); request typed "request for product" ✗ (RFQ, second miss), request row stays 3
 - [x] Q2 · Ch 4 · agreements: the agreement, its type and parties in roles (3) · retest: the type from our seat, roles that don't swap with the seat (Hotel Brisa, Lavandería Nube) · 3 → 4: PURCHASE from our seat, dates, relationship, the three roles ✓ cold; (b) SALES in their system, roles and dates unchanged, their relationship a customer one ✓
-- [ ] Q3 · Ch 2 · communication event + roles (3) · retest: the status, FACE_TO_FACE roles, scheduled → completed on one row (Gimnasio Roble)
+- [x] Q3 · Ch 2 · communication event + roles (3) · retest: the status, FACE_TO_FACE roles, scheduled → completed on one row (Gimnasio Roble) · 3 → 4: status ✓ at last, medium, ORGANIZER/ATTENDEE, purpose row ✓ cold; Marta and Pablo swapped ~ (blame shared)
 - [ ] Q4 · Ch 2 · case and work effort (3) · retest: rows not rules, the case's own status, the junction from both sides (Inmobiliaria Faro)
 - [ ] Q5 · Ch 3 · where stock is + lot (3) · retest after 12-02's copy slips: container XOR facility, the lot on both rows, moving the crate (Quesos Valle, lot Q-31)
 - [ ] Q6 · Ch 3 · feature + applicability · maintenance (last 4 on 11-11) (Patinetes Volt, Volt 3)
