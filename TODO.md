@@ -171,6 +171,7 @@ trackers as usual, then tick here. Gaps: 12-02's misses; maintenance goes to the
 - [ ] Q6 · Ch 3 · feature + applicability · maintenance (last 4 on 11-11) (Patinetes Volt, Volt 3)
 - [ ] Q7 · Ch 4 · where: contact mechanisms with a purpose, on the order and the line · maintenance (last 4 on 11-11) (Vivero Sauce, order 990)
 - [ ] Distinctions for the round (practice.md)
+- [ ] After the round (the user's call): card 7's mantra to carry the stock row's kind (serialized or not) and status (good…), left off on 12-02 and 12-03
 - [ ] Not tested this round: the request type alone (3; named inside Q1's b)
 
 ## Question round 2026-12-02 (short)
