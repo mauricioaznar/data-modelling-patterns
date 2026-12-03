@@ -223,11 +223,10 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 ### Card 4 · V1 Ch 2 · Communication events and case (Figs 2.7, 2.12–2.13)
 - **Cue:** "Who talked to whom, how, about what, and what happened next?"
 - **Hook:** the meeting minutes
-- **Mantra:** An event goes via a medium, with parties in roles, for purposes; it belongs
-  to one case and shares its work efforts. Event and case each keep their status in a
-  column of their own. Roles follow the medium: a call is Caller and Callee, an e-mail is
-  its **SRC** (Sender, Recipient, Cc), a meeting is **OA** (Organizer, Attendee). The
-  case's people are a **CROW**: Customer, Reporter, Owner, Watcher.
+- **Mantra:** An event happens via a medium, with parties in roles the medium allows (a
+  call's Caller and Callee, an e-mail's **SRC**, a meeting's **OA**), for purposes; it
+  belongs to one case and shares its work efforts. Event and case have a status column
+  each. The case's people are a **CROW**: Customer, Reporter, Owner, Watcher.
 
 <details><summary>Key</summary>
 
