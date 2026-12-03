@@ -23,6 +23,8 @@ and any decisions made.
   line, offer line reworded; card 15 puts roles after "by role" and SPES after the items;
   card 16's hook loses the tally. Card 13: "the W's" becomes "the big 7", the two dates
   shrink to "whens".
+- Card 3 warm-ups written (`docs/warmup-2026-12-02-card3.md`): four ungraded warm-ups on
+  the map and the floor plan, with a Status list so an unfinished set picks up later.
 
 **Decisions**
 - Agreement type, agreement role type and agreement item type names count when grading
