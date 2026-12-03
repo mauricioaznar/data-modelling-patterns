@@ -2083,3 +2083,8 @@ Misunderstandings and reinforce attempts, oldest first.
   price row, not the draft addendum: the wording was ambiguous with price rows in the
   answer (blame about 60/40, mine). The draft (no effective date = not yet in force) and
   whole agreement vs one clause not given ✗. Addendum 0 → 2.
+- Discussion: where the agreement's old thru date goes once the extension is in force. The
+  book's way kept (the user's call): the agreement row is updated, the old value lives in
+  the addendum's text; dated rows (price components) need no such trick. The user's lesson:
+  "the previous value is kept as text when no new row is possible", and the copy of the
+  agreement hung from missing it. The arc, the two dates and the draft are separate misses.
