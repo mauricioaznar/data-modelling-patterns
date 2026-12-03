@@ -183,7 +183,7 @@ card 3 included, so no gaps or maintenance this time. All seven are in
 before grading**. Read each answer back, grade, log and update the trackers, then tick here.
 
 - [x] Q1 · Ch 4 · agreement items (0) and applicability (0) · cold (Aceites Olivar, agreement 410) · both 0 → 3: the outline right but the exhibit nested under delivery; no product applicability rows; delivery typed payment due (unasked)
-- [ ] Q2 · Ch 4 · addendum (0) · cold (Panadería Trigo, agreement 520)
+- [x] Q2 · Ch 4 · addendum (0) · cold (Panadería Trigo, agreement 520) · 0 → 2: rows and the why ✓; no arc, no effective dates, no draft; the agreement row copied for an extension not yet agreed
 - [ ] Q3 · Ch 4 · agreement terms (0) · cold (Transportes Cierzo, agreement 630)
 - [ ] Q4 · Ch 4 · pricing programs (0) · cold (Lácteos Nevada, agreement 740)
 - [ ] Q5 · Ch 4 · agreement to order (0) · cold (Ferretería Roca, agreement 850)

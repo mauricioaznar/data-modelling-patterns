@@ -2070,3 +2070,16 @@ Misunderstandings and reinforce attempts, oldest first.
   `agreement_product_applicability` rows written for 1.1 and 1.2 ~ (the product went on the
   price component only; the item's coverage and the price's product are separate rows).
   None of a kind = no limit, so 1.2 applies in every region ✓ cold. Applicability 0 → 3.
+
+### 2026-12-03: round 2026-12-03b Q2, addenda, cold (Panadería Trigo; key above)
+- (a) Two `addendum` rows ✓ with their text. #1 created "1 Jun" ✗ (that's the effective
+  date; created 10 May) and no effective date column at all on either row ✗. Neither row
+  says what it changes: no clause 3 on #1, no agreement 520 on #2 (the arc) ✗. Unasked,
+  right: the €0.90 component closed, a new €0.95 one from 2027-06-01 ✓. Unasked, wrong: the
+  extension applied now, by copying agreement 520 into a new row and repointing its items
+  and terms ✗✗ (Hotel Lago hasn't agreed, so nothing is in force; and the addendum is the
+  history, so the agreement keeps its identity).
+- (b) "Overwriting loses history" ✓ (said of the price row). "Your second row" read as the
+  price row, not the draft addendum: the wording was ambiguous with price rows in the
+  answer (blame about 60/40, mine). The draft (no effective date = not yet in force) and
+  whole agreement vs one clause not given ✗. Addendum 0 → 2.
