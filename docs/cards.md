@@ -548,7 +548,7 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 ### Card 14 · V1 Ch 4 · Requests and quotes (Figs 4.10–4.11)
 - **Cue:** "Whom did we ask for information, proposals or prices, what did they quote, and which quote became an order?"
 - **Hook:** sealed bids on the table
-- **Mantra:** A request asks for information, a proposal or a quote by a deadline, sent to
+- **Mantra:** A request asks for information, a proposal or a quote; deadlined; sent to
   responding parties by a contact mechanism; its items carry needs, never a product.
   Roles: **OCA** (Originator, Contact, Approver).
 
