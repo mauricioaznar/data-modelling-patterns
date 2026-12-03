@@ -24,7 +24,9 @@ and any decisions made.
   card 16's hook loses the tally. Card 13: "the W's" becomes "the big 7", the two dates
   shrink to "whens".
 - Card 3 warm-ups written (`docs/warmup-2026-12-02-card3.md`): four ungraded warm-ups on
-  the map and the floor plan, with a Status list so an unfinished set picks up later.
+  the map and the floor plan, with a Status list so an unfinished set picks up later. All
+  four done cold and logged in the Ch 2 exercises log. Candidate traps for card 3: a place
+  named as a boundary; a parent by nearness, not containment.
 
 **Decisions**
 - Agreement type, agreement role type and agreement item type names count when grading
