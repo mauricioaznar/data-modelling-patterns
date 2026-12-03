@@ -479,8 +479,10 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **Mantra:** Status rows stack in time, terms carry typed numbers, on document or one item;
   purchase lines fill sales lines. Terms are **LIFTO**: Legal, Incentive, Financial,
   Threshold, Other. Financial is a bank, **PNC**: Payment due days, Nonperformance penalty
-  %, Cancellation charge %. Legal is the **PNW**: Penalty-free cancel days, No exchange or
-  refund, Warranty months. Other: Delivery within days.
+  %, Cancellation charge %. Legal is the **PNW NET**: Penalty-free cancel days, No exchange
+  or refund, Warranty months; No compete after end days, Exclusive supplier, Termination
+  notice days. Incentive: Year-end rebate %. Threshold: Quantity or Dollars not to exceed.
+  Other: Delivery within days, Central contact required.
 
 <details><summary>Key</summary>
 
