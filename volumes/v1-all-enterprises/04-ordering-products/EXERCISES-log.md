@@ -2088,3 +2088,15 @@ Misunderstandings and reinforce attempts, oldest first.
   the addendum's text; dated rows (price components) need no such trick. The user's lesson:
   "the previous value is kept as text when no new row is possible", and the copy of the
   agreement hung from missing it. The arc, the two dates and the draft are separate misses.
+
+### 2026-12-03: round 2026-12-03b Q3, agreement terms, cold (Transportes Cierzo; key above)
+- (a) Payment due 30 days, financial, on the agreement, its dates ✓. The 2% rebate typed
+  NONPERFORMANCE_PENALTY_PCT, financial ✗ (an incentive, YEAR_END_REBATE_PCT: the
+  penalty is what we'd pay for failing). The cap "threshold" on clause 2, value 400 ✓
+  (QUANTITY_NOT_TO_EXCEED unnamed ~), but dated the whole year, thru 2028-01-01 ✗ (thru
+  2027-07-01: the term's own dates, inside the agreement's). The no-compete left out ("I
+  don't have that one") ✗: term types are a lookup list, so a new LEGAL_TERM row
+  (NO_COMPETE_AFTER_END_DAYS, 90 on the agreement) is the answer.
+- (b) Broken ✓, at the third order, counted across orders ✓ (300 then 450; "500" a sum slip).
+  "The term value holds the threshold" for which column says when it stops counting ✗ (the
+  thru date), consistent with (a)'s whole-year dates. Agreement terms 0 → 2.
