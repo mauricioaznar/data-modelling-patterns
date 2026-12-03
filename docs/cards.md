@@ -42,9 +42,10 @@ usual deck. No bullet means OLTP. Search `tag:dm::olap` to drill only the star s
 
 Each submodel gets a **card** with three layers, from smallest to biggest:
 
-1. **Hook**: two to four words or an image. Just enough to start the mantra.
-2. **Mantra**: as long as the submodel needs, no word limit (the user's call, 2026-11-18): a
-   short one can leave concepts out. It names the **spine** entities in the
+1. **Hook**: one sentence at most, ideally two to four words or an image (the user's call,
+   2026-12-03). Just enough to start the mantra.
+2. **Mantra**: as long as the submodel needs, no word limit (the user's call, 2026-11-18), but
+   as compressed as it can be (2026-12-03): a short one can leave concepts out. It names the **spine** entities in the
    order they connect, with one verb per link, and ends with the **twist** (the thing the
    naive model gets wrong).
 3. **Explosion**: what the mantra must unpack into, in one fixed shape (below). This is the
@@ -589,12 +590,10 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 
 ### Card 15 · V1 Ch 4 · Agreements (Figs 4.12–4.13)
 - **Cue:** "Which standing agreements do we have, with whom, and which of their clauses apply to this order line?"
-- **Hook:** a tabbed binder, addenda stapled at the back
-- **Mantra:** Agreements name parties by role (**SC · EE · PD** + Signatory), maybe a
-  relationship; items nest and apply by organization, product, place (none listed = no
-  limit), as **SPES**: Section, Pricing program, Exhibit, Sub-agreement. Addenda amend,
-  never overwrite. Types **PEO**, from our seat: Product (Sales or Purchase), Employment,
-  Other (Partnership, Distribution).
+- **Hook:** a tabbed binder
+- **Mantra:** Agreements name parties by role, maybe a relationship, and are typed **PEO**;
+  items nest, are **SPES**, and apply to product, organization, place (none = no limit);
+  addenda amend, never overwrite.
 
 <details><summary>Key</summary>
 
