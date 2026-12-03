@@ -593,7 +593,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **Hook:** a tabbed binder
 - **Mantra:** Agreements name parties by role, maybe a relationship, and are typed **PEO**;
   items nest, are **SPES**, and apply to product, organization, place (none = no limit);
-  addenda amend, never overwrite.
+  addenda amend a clause **or** the whole, written then effective (none = draft), the old
+  value in their text.
 
 <details><summary>Key</summary>
 
@@ -609,7 +610,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   item, with no parties or dates of its own) · `agreement_organization_applicability`,
   `agreement_product_applicability`, `agreement_geographical_applicability` (what a clause
   is limited to; none of a kind = no limit) · `addendum` (on the agreement **or** one item;
-  created and effective dates; no effective date = a draft, not yet in force).
+  created and effective dates; no effective date = a draft, not yet in force; once in force,
+  the agreement row is updated and the old value lives in the addendum's text).
 - **W:** contracts as files in a folder, or contract columns on the customer: one contract
   per customer, two parties at most, no clause-level scope, and changes typed over what was
   signed.
