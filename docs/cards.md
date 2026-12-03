@@ -549,7 +549,7 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **Hook:** sealed bids on the table
 - **Mantra:** A request asks for information, a proposal or a quote by a deadline, sent to
   responding parties by a contact mechanism; its items carry needs, never a product. A
-  quote runs issuer to receiver, back as a **proposal** or a **product quote**, dated, with
+  quote runs issuer to receiver, as a **proposal** or a **product quote**, dated, with
   terms on document or one item; its items price a product or work and answer request
   items. Roles: an **OCA** on the request (Originator, Contact, Approver), a **PAC** on the
   quote (Preparer, Approver, Contact). Until an order line accepts it, a quote item is only
