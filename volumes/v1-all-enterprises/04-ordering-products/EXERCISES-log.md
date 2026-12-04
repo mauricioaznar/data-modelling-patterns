@@ -2120,8 +2120,8 @@ Misunderstandings and reinforce attempts, oldest first.
 - (a) The checks named in order (dates, the customer's role, product applicability, the
   region) ✓, but no verdict per order: "the dates pass" for all three ✗ (1201 was placed
   15 Feb, before the agreement starts on 1 Mar); the region left open ("lazy"): Zaragoza
-  and Huesca in Aragón, Madrid not. The user is from Mexico, so Spanish geography takes a
-  share of the blame (about 30% mine); the dates miss is the user's.
+  and Huesca in Aragón, Madrid not. Knowing Spain's regions isn't graded (the user's
+  point, agreed): the method for the region was right; the dates miss is the user's.
 - (b) The view, the order date inside the agreement's dates, the party in a role on the
   agreement and the order, each applicability kind set or no limit ✓ cold; the line stores
   the program that priced it, no agreement key on the order ✓. The line's own unit price
