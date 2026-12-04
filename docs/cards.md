@@ -335,8 +335,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 ### Card 8 · V1 Ch 3 · Pricing and costing (Figs 3.7–3.8)
 - **Cue:** "What do we charge, under which conditions, and what does it cost us?"
 - **Hook:** the price recipe
-- **Mantra:** Price components are conditional rules: the most specific base wins, and each
-  base says its charge: once, every or per use; matching discounts and surcharges stack on it
+- **Mantra:** Price components are conditional rules on **CROPS** (Category, Region,
+  Organization, Party type, Sale type), quantity and order value, empty = any: the most
+  specific base wins, and each base says its charge: once, every or per use; matching discounts and surcharges stack on it
   per unit; cost hangs on what the customer picks (a product or a feature), split into the
   components we spend (materials, labour, other), narrowed by place or org.
 
