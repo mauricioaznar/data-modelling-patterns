@@ -189,7 +189,7 @@ before grading**. Read each answer back, grade, log and update the trackers, the
 - [x] Q5 · Ch 4 · agreement to order (0) · cold (Ferretería Roca, agreement 850) · 0 → 3: the view and the stored program ✓; 1201 placed before the agreement missed, no verdicts
 - [x] Q6 · Ch 2 · card 3: facility vs postal address (1) · cold (Logística Cumbre) · 1 → 3: containment and the contact links ✓; roles without facility or dates; the why half-made
 - [x] Q7 · Ch 2 · card 3: geographic boundary (0) · cold (Seguros Brisa) · 0 → 3: many parents and the recursive walk ✓; the address linked to the code only, the why missed
-- [ ] Distinctions for the round (practice.md)
+- [x] Distinctions for the round (practice.md) · D31 (the clause's reach or the price's condition); the rest to the Traps of cards 3, 15 and 16
 
 ## Question round 2026-12-02 (short)
 

@@ -210,8 +210,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **T:** facilities nest by **containment** (room in floor in building), not by size; a
   warehouse's two addresses is a facility ↔ mechanism question, not a legal boundary (your
   first answers to item 49). Don't swap the two nestings: boundaries are many-to-many (a postal
-  code crosses city lines), facilities have one parent. Geography is still unpractised; expect
-  this card to be shaky.
+  code crosses city lines), facilities have one parent. Yours: the address linked to its postal code
+  only, though the code crosses two towns (only a direct link to the town says which); and
+  facility roles written without their facility or their dates.
 - **D:** contact_mechanism ← postal_address (shared key); postal_address ←
   postal_address_boundary → geographic_boundary → type; geographic_boundary_association →
   geographic_boundary twice (from within, to in); facility → facility (part of), → type; party ←
@@ -622,7 +623,10 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   signed.
 - **T:** *(the naive-model trap until practice gives yours)* keeping only the party
   relationship: Table 4.16's three partners fit no single relationship. And editing a
-  clause's text in place instead of adding an addendum.
+  clause's text in place instead of adding an addendum. Yours: the extension applied by
+  copying the agreement row and repointing its clauses (the addendum keeps the history, and
+  the row is updated once it's in force); addenda naming neither the clause nor the
+  agreement, with one date for two; the exhibit nested under the section above it.
 - **D:** agreement → agreement_type (→ parent type); agreement → party_relationship
   (optional, Ch 2) → party_role ×2 → party; agreement ← agreement_role → party, →
   agreement_role_type; agreement ← agreement_item → agreement_item_type, → agreement_item
@@ -655,6 +659,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **T:** *(the naive-model trap until practice gives yours)* storing `agreement_id` on the
   order: several items govern one line at once (a price program here, an exclusivity there),
   and a typed key goes stale or is keyed wrong. And recording a cap that no query adds up.
+  Yours: a half-year cap dated with the whole agreement; a rebate typed as a
+  non-performance penalty; an order placed before the agreement started counted as governed.
 - **D:** agreement_term → term_type (→ its kind), → agreement | agreement_item (arc);
   agreement_item ← agreement_pricing_program ← price_component (Ch 3's conditions: region,
   quantity break), its product inside the program's applicability; order_item ⇢
@@ -2366,6 +2372,26 @@ options; one that misses a fact goes to its submodel card instead.
   approach" (2026-11-22, Q2); a "quote for information" as a third quote type (2026-11-22,
   Q3); "the vendor picks the product" as what decides the request type (2026-11-20, 11-21);
   our own three-phase plan typed PRODUCT_QUOTE (it's a PROPOSAL: we chose the lines). A price question named "request for product" (it's an RFQ, a request for quote), and the request typed by who chose the lines (that test belongs to the quote).
+
+### Distinction D31 · The clause's reach or the price's condition? (V1 Ch 4)
+- **Cue:** "Clause 1.1: tins at €30, deliveries in Andalucía only. Another clause: 5% off
+  all yoghurts. Which row says what the clause covers, and which says what the price is
+  for?"
+- **Test:** Does it limit the whole clause (which order lines it governs at all), or one
+  price inside it?
+- **Answer:**
+  - The tins in Andalucía: applicability rows on the clause (product → the tin,
+    geographic → Andalucía), and the €30 base component names the tin too.
+  - 5% off yoghurts: one discount component, percent 5, with the yoghurt category as its
+    condition. The clause needs no product rows (none = no limit): product applicability
+    names products, never a category.
+- **Sides:** Applicability (product, organization, region) is the clause's reach: the view
+  matches it before any price is read. A price component's product and conditions (CROPS,
+  quantity, order value; empty = any) say when that one price applies. A check catches a
+  component priced for a product its clause doesn't cover.
+- **Mnemonic:** The clause says how far it reaches; the price says what it's for.
+- **Trap:** the tins' and bottles' products put only on the price components, with no
+  product applicability rows (2026-12-03b, Q1).
 
 ---
 

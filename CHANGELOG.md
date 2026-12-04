@@ -3,6 +3,30 @@
 One entry per working session, newest first. Each entry covers what was studied, what was built,
 and any decisions made.
 
+## 2026-12-04
+
+**Built**
+- Round 2026-12-03b finished (Q4–Q7): pricing programs 0 → 3 (the 5% written as 1, a copy
+  slip; how only the school reaches the price given after the feedback), agreement to order
+  0 → 3 (order 1201 placed before the agreement, no verdicts), facility vs postal address
+  1 → 3 (role rows without their facility or dates), geographic boundary 0 → 3 (the address
+  linked to its postal code only). The round in all: seven rows moved, none at 4.
+- Cards: card 8's mantra names the price conditions (CROPS, quantity, order value, empty =
+  any) and splits price and cost into two paragraphs; the round's mistakes in the Traps of
+  cards 3, 15 and 16; distinction D31 (the clause's reach or the price's condition).
+  Anki export regenerated.
+
+**Decisions**
+- The addendum keeps the old value in its text; the agreement row is updated once the
+  addendum is in force (the book's way, kept).
+- A price discount for a category is one component with the category as its condition; a
+  clause has no category applicability, so it lists products or none (no limit).
+- Card 3's mantra stays as it is; no "dated" added to mantras.
+
+**Next**
+- Re-import the Anki export (cards 3, 8, 12, 15, 16 and D31).
+- Next round's gaps: the addendum and agreement terms (2), then the 3s from this round.
+
 ## 2026-12-03
 
 **Built**
