@@ -1061,3 +1061,18 @@ Misunderstandings and reinforce attempts, oldest first.
   Las Rozas is the only row that says which town. (Here both reach Noroeste, so the report
   works either way; a per-town report wouldn't.) Full: (c) one parent column can't put
   28230 in two towns, nor Las Rozas in both Comunidad de Madrid and Noroeste.
+
+### 2026-12-04: round 2026-12-03b Q6, facility vs postal address (Logística Cumbre; key above)
+- (a) Facilities: the centre, Nave 1 and Nave 2 inside it, C-1 inside Nave 2 ✓ cold, by
+  containment (the old "nesting by size" trap gone); "ancestor" for the parent ~; no facility
+  types (BUILDING, ROOM) ~. Roles: Cumbre owner, Frutas Norte lessee ("renter", the word
+  forgotten ~), but neither says which facility (the centre, C-1) and no dates on the lease
+  ✗ (from 2027-04-01, thru 2028-04-01, exclusive; asked for).
+- (b) Two postal addresses ("calle 15" for 5, slip) and the phone, each on its facility
+  through `facility_contact_mechanism` ✓: the centre twice, C-1 once. Purposes added
+  (shipping, entrance, calling) ~: the link has no purpose in the model, and the mail
+  address isn't shipping. No dates on the links ~. Why no column: "an address isn't a
+  place" and "one address on several facilities" ✓ in part; the scenario's own case missed:
+  the site has two addresses (one column holds one) and C-1 has a phone but no address ~;
+  the "mechanisms hanging from the address" argument muddled. Facility vs postal address
+  1 → 3.
