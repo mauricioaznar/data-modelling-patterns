@@ -212,7 +212,10 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   first answers to item 49). Don't swap the two nestings: boundaries are many-to-many (a postal
   code crosses city lines), facilities have one parent. Yours: the address linked to its postal code
   only, though the code crosses two towns (only a direct link to the town says which); and
-  facility roles written without their facility or their dates.
+  facility roles written without their facility or their dates. The rule: link the address
+  to each area the climb up can't tell apart (as many links as needed, not as many as
+  possible); above that, every level has one answer, and areas like a territory are found by
+  the climb. Linking every area (code, town, state, country) is also fine.
 - **D:** contact_mechanism ← postal_address (shared key); postal_address ←
   postal_address_boundary → geographic_boundary → type; geographic_boundary_association →
   geographic_boundary twice (from within, to in); facility → facility (part of), → type; party ←
