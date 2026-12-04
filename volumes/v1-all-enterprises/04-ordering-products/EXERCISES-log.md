@@ -2100,3 +2100,14 @@ Misunderstandings and reinforce attempts, oldest first.
 - (b) Broken ✓, at the third order, counted across orders ✓ (300 then 450; "500" a sum slip).
   "The term value holds the threshold" for which column says when it stops counting ✗ (the
   thru date), consistent with (a)'s whole-year dates. Agreement terms 0 → 2.
+
+### 2026-12-04: round 2026-12-03b Q4, pricing programs, cold (Lácteos Nevada; key above)
+- (a) The €1.20 a BASE_PRICE with no program, the list price ✓ (no from date: one is
+  required ~). The €1.00 a BASE_PRICE linked to the program ✓. The yoghurt DISCOUNT linked
+  to the program ✓, but its value written "1" ✗ (5, in the percent column: "5% off our list
+  price"). The school year dated as calendar 2027 ~ (no exact dates given: blame mostly
+  mine). The program's item row not written ~ (not asked).
+- (b) The link to the pricing program tells them apart; no link = a list price ✓ cold. How
+  the program reaches only the school (agreement in force, Pinar in a role, the
+  applicability) not said ~. No table of its own: reuse the price component instead of
+  duplicating it ✓. Pricing programs 0 → 3.
