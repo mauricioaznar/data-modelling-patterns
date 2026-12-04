@@ -2111,3 +2111,7 @@ Misunderstandings and reinforce attempts, oldest first.
   the program reaches only the school (agreement in force, Pinar in a role, the
   applicability) not said ~. No table of its own: reuse the price component instead of
   duplicating it ✓. Pricing programs 0 → 3.
+- After the grade: the "1" for 5% was a copy-paste slip from row #2 (the user's word,
+  credible: the row copies #2's shape), so not counted as a miss. Asked to explain (b), the
+  user gave the path: the rule finds the agreement by its dates, the party's role and the
+  product ✓, but after the feedback, so the score stays 3 (a cold 4 needs it unprompted).
