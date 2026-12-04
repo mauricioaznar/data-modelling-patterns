@@ -337,9 +337,11 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **Hook:** the price recipe
 - **Mantra:** Price components are conditional rules on **CROPS** (Category, Region,
   Organization, Party type, Sale type), quantity and order value, empty = any: the most
-  specific base wins, and each base says its charge: once, every or per use; matching discounts and surcharges stack on it
-  per unit; cost hangs on what the customer picks (a product or a feature), split into the
-  components we spend (materials, labour, other), narrowed by place or org.
+  specific base wins, and each base says its charge: once, every or per use; matching
+  discounts and surcharges stack on it per unit.
+
+  Cost hangs on what the customer picks (a product or a feature), split into the components
+  we spend (materials, labour, other), narrowed by place or org.
 
 <details><summary>Key</summary>
 
