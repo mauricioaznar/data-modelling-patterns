@@ -2115,3 +2115,14 @@ Misunderstandings and reinforce attempts, oldest first.
   credible: the row copies #2's shape), so not counted as a miss. Asked to explain (b), the
   user gave the path: the rule finds the agreement by its dates, the party's role and the
   product ✓, but after the feedback, so the score stays 3 (a cold 4 needs it unprompted).
+
+### 2026-12-04: round 2026-12-03b Q5, agreement to order, cold (Ferretería Roca; key above)
+- (a) The checks named in order (dates, the customer's role, product applicability, the
+  region) ✓, but no verdict per order: "the dates pass" for all three ✗ (1201 was placed
+  15 Feb, before the agreement starts on 1 Mar); the region left open ("lazy"): Zaragoza
+  and Huesca in Aragón, Madrid not. The user is from Mexico, so Spanish geography takes a
+  share of the blame (about 30% mine); the dates miss is the user's.
+- (b) The view, the order date inside the agreement's dates, the party in a role on the
+  agreement and the order, each applicability kind set or no limit ✓ cold; the line stores
+  the program that priced it, no agreement key on the order ✓. The line's own unit price
+  (the snapshot of what was charged) not named ~. Agreement to order 0 → 3.

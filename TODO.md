@@ -186,7 +186,7 @@ before grading**. Read each answer back, grade, log and update the trackers, the
 - [x] Q2 · Ch 4 · addendum (0) · cold (Panadería Trigo, agreement 520) · 0 → 2: rows and the why ✓; no arc, no effective dates, no draft; the agreement row copied for an extension not yet agreed
 - [x] Q3 · Ch 4 · agreement terms (0) · cold (Transportes Cierzo, agreement 630) · 0 → 2: payment and the cumulative cap ✓; the cap dated all year, rebate as a penalty, no-compete left out
 - [x] Q4 · Ch 4 · pricing programs (0) · cold (Lácteos Nevada, agreement 740) · 0 → 3: the program link, null = list, reuse ✓; how only the school gets it not said (the 5% as 1 a copy slip)
-- [ ] Q5 · Ch 4 · agreement to order (0) · cold (Ferretería Roca, agreement 850)
+- [x] Q5 · Ch 4 · agreement to order (0) · cold (Ferretería Roca, agreement 850) · 0 → 3: the view and the stored program ✓; 1201 placed before the agreement missed, no verdicts
 - [ ] Q6 · Ch 2 · card 3: facility vs postal address (1) · cold (Logística Cumbre)
 - [ ] Q7 · Ch 2 · card 3: geographic boundary (0) · cold (Seguros Brisa)
 - [ ] Distinctions for the round (practice.md)
