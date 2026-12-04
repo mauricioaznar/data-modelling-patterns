@@ -1076,3 +1076,14 @@ Misunderstandings and reinforce attempts, oldest first.
   the site has two addresses (one column holds one) and C-1 has a phone but no address ~;
   the "mechanisms hanging from the address" argument muddled. Facility vs postal address
   1 → 3.
+
+### 2026-12-04: round 2026-12-03b Q7, geographic boundary, cold (Seguros Brisa; key above)
+- (a) The address row, the boundaries typed (postal code, town, state, country, territory ✓;
+  town for CITY, territory for SALES_TERRITORY ~). Associations: 28230 in Las Rozas **and**
+  Majadahonda ✓, Las Rozas in Madrid and in Noroeste, Majadahonda in Noroeste, Madrid in
+  Spain ✓ cold: many parents used right ("28220" for 28230, slip; Majadahonda in Comunidad
+  de Madrid missing ~). The address linked to 28230 only ✗: no direct link to Las Rozas.
+- (b) A recursive view walks the associations at any depth, from the territory down to the
+  addresses ✓ cold. Why link the address to Las Rozas too: not answered ✗ (28230 sits in
+  two towns, so going up from the code says "Las Rozas or Majadahonda"; only the direct
+  link says which), consistent with (a). Geographic boundary 0 → 3.

@@ -188,7 +188,7 @@ before grading**. Read each answer back, grade, log and update the trackers, the
 - [x] Q4 · Ch 4 · pricing programs (0) · cold (Lácteos Nevada, agreement 740) · 0 → 3: the program link, null = list, reuse ✓; how only the school gets it not said (the 5% as 1 a copy slip)
 - [x] Q5 · Ch 4 · agreement to order (0) · cold (Ferretería Roca, agreement 850) · 0 → 3: the view and the stored program ✓; 1201 placed before the agreement missed, no verdicts
 - [x] Q6 · Ch 2 · card 3: facility vs postal address (1) · cold (Logística Cumbre) · 1 → 3: containment and the contact links ✓; roles without facility or dates; the why half-made
-- [ ] Q7 · Ch 2 · card 3: geographic boundary (0) · cold (Seguros Brisa)
+- [x] Q7 · Ch 2 · card 3: geographic boundary (0) · cold (Seguros Brisa) · 0 → 3: many parents and the recursive walk ✓; the address linked to the code only, the why missed
 - [ ] Distinctions for the round (practice.md)
 
 ## Question round 2026-12-02 (short)
