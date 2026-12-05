@@ -9,9 +9,11 @@ and any decisions made.
 - Ch 5 overview started with card 17 (shipments, items and status). Reading doc "Ch 5
   Shipments walk-through · card 17" (https://claude.ai/artifact/WMusWkSUbhMNbTUMeUeCGz): the
   problem, the tables, shipment 9000 through the seed's rows, the ten bad rows, points 1–10
-  with a dropdown call each, did-it-click and type-name questions.
+  with a dropdown call each, did-it-click and type-name questions. Its PDF for offline
+  reading: `docs/reading/v1-ch05-card17-shipments-items-status.pdf` (8 pages, A4).
 - Skill `/reading-doc`: builds that kind of doc for any card; `/overview` runs it before a
-  submodel's points (new §0b), and CLAUDE.md says so.
+  submodel's points (new §0b), and CLAUDE.md says so. The skill also exports the doc as a
+  PDF into `docs/reading/` (the user's call: Markdown reads badly on their devices).
 
 **Decisions**
 - A reading doc opens each submodel's overview (the user's call): the user tunes in to the
