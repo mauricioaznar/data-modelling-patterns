@@ -15,6 +15,10 @@ fixes come from what the question rounds expose.
 - `npm run check -- vN/NN` shows no ✗, every figure is classified, and every submodel row
   and the `A` row have `Doc draft` ticked. If not, finish `/figures` first and say so.
 
+## 0b. Reading doc (per submodel, the user's call, 2026-12-05)
+- Before a submodel's points, run `/reading-doc` for its card: the user reads it, picks a
+  call per point and comments, then §1 starts from those calls.
+
 ## 1. Points to discuss, one at a time
 - Read the "Points to discuss after the overview" lists in NOTES.md. Take one point per
   message: explain the reading and its alternative, ask one question, wait for the answer.

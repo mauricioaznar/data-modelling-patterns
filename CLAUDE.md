@@ -68,6 +68,9 @@ the user, tease with nicknames, so the sessions stay fun.
   words. `book-refs/` is gitignored and must stay that way.
 
 ### The overview (after the chapter's last figure)
+- **A reading doc opens each submodel's overview** (the user's call, 2026-12-05):
+  **`/reading-doc`** builds a Claude Doc for the card (problem, tables, worked example, bad
+  rows, the points with a call per point), so the user tunes in and brings their own calls.
 - One pass over the whole chapter, before practice, in this order (the user's call,
   2026-10-29): the "Points to discuss" first, with Claude teaching whatever concept a point
   needs; then feedback on the doc entry drafts; then the refactor of NOTES, SQL, doc and
