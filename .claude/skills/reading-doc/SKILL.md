@@ -1,6 +1,6 @@
 ---
 name: reading-doc
-description: Builds a phone-readable Claude Doc for one submodel (one card) at the start of its overview, so the user tunes in to the chapter before the points are discussed. Problem, tables, a worked example on the seed's real rows, the bad rows the checks catch, the points to review with a dropdown per point, and what to send back. Use at the start of each submodel's overview, or whenever the user asks for a reading doc or walk-through doc for a card.
+description: Builds a phone-readable Claude Doc for one submodel (one card) at the start of its overview, so the user tunes in to the chapter before the points are discussed. Problem, tables, a worked example on the seed's real rows, the bad rows the checks catch, the points to review with a dropdown per point, and what to send back; then exports it as a PDF in docs/reading/ for offline reading. Use at the start of each submodel's overview, or whenever the user asks for a reading doc or walk-through doc for a card.
 argument-hint: card N (or vN/NN submodel N)
 ---
 
@@ -54,7 +54,20 @@ doc (https://claude.ai/artifact/WMusWkSUbhMNbTUMeUeCGz).
 - Short sentences, specifics (ids, quantities, dates), tables over prose.
 - Record the doc's link in CHANGELOG (**Built**) and in TODO's chapter line.
 
-## 4. After the user sends it back
+## 4. The PDF for offline reading (the user's call, 2026-12-05)
+- Once every section is filled, export the tab: docs connector `export` with
+  `format: "pdf"`, `paper: "a4"`. The result is too big for context and gets saved to a
+  tool-results file: decode its `data.bytes_b64` with node into
+  `docs/reading/vN-chNN-cardN-<slug>.pdf` (e.g. `v1-ch05-card17-shipments-items-status.pdf`).
+- Look at it before sending: open the file in the browser pane
+  (`file:///E:/projects/design-modelling-patterns/docs/reading/<name>.pdf`), screenshot the
+  first page and the points table.
+- Send it with `SendUserFile` (display `attach`) and commit it with the doc's CHANGELOG line.
+- In the PDF the dropdowns print as empty boxes: the user marks their calls on paper or
+  in the doc, whichever is to hand.
+- Re-export when the doc changes before the user has read it.
+
+## 5. After the user sends it back
 - Read the doc's dropdowns and comments (`read` the table, `query` the comments).
 - Then `/overview` §1 goes on as usual, one point per message, starting from the user's calls:
   a "Keep" with no comment can be confirmed briefly, a "Change" or "Not sure" gets the full
