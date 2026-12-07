@@ -184,7 +184,7 @@ grading**. Read each answer back, grade, log and update the trackers, then tick 
 oldest 4s (11-11, 11-11). Asked in the user’s order: Q3, Q4, Q5, Q1, Q2, Q6, Q7.
 
 - [x] Q1 · Ch 2 · role vs classification (3) · retest: classification points to no one, a role faces another party (Imprenta Nube, Papelería Sol) · stays 3: the sort ✓ cold, the rules that hang on a role ✓; roles called "party type" ✗, no rows ✗, the test tied to us ~
-- [ ] Q2 · Ch 4 · one order for both directions (3) · retest: the doubled children, the order kind on the supertype (Ferretería Alba)
+- [x] Q2 · Ch 4 · one order for both directions (3) · retest: the doubled children, the order kind on the supertype (Ferretería Alba) · 3 → 4: the doubled links and doubled changes, the order kind ✓ cold
 - [x] Q3 · Ch 4 · addendum (2) · retest: the arc, created vs effective, no effective date = a draft, the agreement row untouched (Cafés Molino, agreement 310) · stays 2: dates, draft, old value, (b) ✓ cold; neither row names clause 2 or agreement 310 ✗ (second time)
 - [x] Q4 · Ch 4 · agreement terms (2) · retest: the cap’s own dates, rebate an incentive, a missing type a new lookup row (Envases Lumen, agreement 470) · 2 → 3: the three 12-03b misses fixed cold, (b) ✓; no row says what it sits on ✗, audit under FINANCIAL ~, cap thru year slip. Card 16: add "no type fits → a new term_type row" to the key with the distinctions
 - [x] Q5 · Ch 4 · quotes (3) · retest: PRODUCT_QUOTE by name, the receiver the other party, quantity on the item, PROPOSAL vs PRODUCT_QUOTE (Muebles Roble, Hostal Brisa) · stays 3: PRODUCT_QUOTE, issuer and receiver, (b) ✓ cold; one item, no quantity ✗ (second time), the tables missing, thru not exclusive ~

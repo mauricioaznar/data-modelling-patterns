@@ -2216,3 +2216,12 @@ Misunderstandings and reinforce attempts, oldest first.
 - (b) PROPOSAL; they describe the need, we choose the approach and the lines (product or
   work); a product quote when they name the products ✓ cold.
 - Quotes stay 3: the type and the receiver fixed, the item still without its quantity.
+
+### 2026-12-07: round 2026-12-07 Q2, one order for both directions retest (Ferretería Alba; key above)
+- (a) Everything that links to an order (adjustments, quotes, requirements…) needs its
+  link twice ✓; a change to one mechanism made on both ✓. Agreements listed among them ~
+  (no key joins an order to an agreement: the view would need both tables, same cost).
+- (b) order, order_item, statuses, terms, item terms once; sale or purchase on the order
+  kind ✓ cold (the 10-24 miss fixed). Subtypes unnamed, fine: none have attributes in 4.2
+  (the key over-asked; fixed).
+- 3 → 4.
