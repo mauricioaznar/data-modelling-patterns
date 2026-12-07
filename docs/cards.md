@@ -587,7 +587,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   date: those are responding parties on the request, and every supplier gets the same
   items. A valid thru stored inclusive. Also: reaching the quoted product through request
   item → requirement → product: the supplier may quote something else (Table 4.15's black
-  pens for a blue need, recycled paper).
+  pens for a blue need, recycled paper). A quote item without its quantity: the price list
+  isn't an offer until it says how many.
 - **D:** request ← request_item ← requirement_request → requirement; request ←
   responding_party → party, → contact_mechanism; request ← request_role → party; quote →
   party ×2 (issued by, given to); quote ← quote_item → product | work_effort (arc);
@@ -630,7 +631,7 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   clause's text in place instead of adding an addendum. Yours: the extension applied by
   copying the agreement row and repointing its clauses (the addendum keeps the history, and
   the row is updated once it's in force); addenda naming neither the clause nor the
-  agreement, with one date for two; the exhibit nested under the section above it.
+  agreement, with one date for two (twice: the foreign key goes on every addendum); the exhibit nested under the section above it.
 - **D:** agreement → agreement_type (→ parent type); agreement → party_relationship
   (optional, Ch 2) → party_role ×2 → party; agreement ← agreement_role → party, →
   agreement_role_type; agreement ← agreement_item → agreement_item_type, → agreement_item
@@ -652,7 +653,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 
 - **S:** `agreement_term` (on the agreement **or** one item; a value, from and thru dates
   inside the agreement's) · `term_type` (a hierarchy: LEGAL, FINANCIAL, INCENTIVE, THRESHOLD,
-  OTHER at the top; shared with order and quote terms) · `agreement_pricing_program` (a
+  OTHER at the top; shared with order and quote terms; when no type fits, add one under its
+  kind) · `agreement_pricing_program` (a
   subtype table of `agreement_item`) · `price_component.agreement_item_id` (null = a list
   price) · the view `order_item_agreement_item` (which items govern a line, sales or purchase)
   · `order_item.priced_under_agreement_item_id` (the program that priced the line that day, a
@@ -664,7 +666,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   order: several items govern one line at once (a price program here, an exclusivity there),
   and a typed key goes stale or is keyed wrong. And recording a cap that no query adds up.
   Yours: a half-year cap dated with the whole agreement; a rebate typed as a
-  non-performance penalty; an order placed before the agreement started counted as governed.
+  non-performance penalty; an order placed before the agreement started counted as governed;
+  terms written without what they sit on (the cap belongs on its clause); a term left out
+  because no type fitted.
 - **D:** agreement_term → term_type (→ its kind), → agreement | agreement_item (arc);
   agreement_item ← agreement_pricing_program ← price_component (Ch 3's conditions: region,
   quantity break), its product inside the program's applicability; order_item ⇢
@@ -2076,7 +2080,9 @@ options; one that misses a fact goes to its submodel card instead.
   (`party_classification`: a Club member, MINORITY_OWNED). A role is a part it plays toward
   another party (`party_role`: CUSTOMER, SUPPLIER). Ch 3's price conditions use the type.
 - **Mnemonic:** A type is what you are; a role is what you are to someone.
-- **Trap:** the Club price condition written as the CUSTOMER role (2026-11-01).
+- **Trap:** the Club price condition written as the CUSTOMER role (2026-11-01). The roles
+  sorted right, then labelled "party type": `party_type` is the classification list, roles
+  come from `role_type`.
 
 ### Distinction D15 · Facility, boundary or internal organization? (V1 Ch 3)
 - **Cue:** "Reorder rules for the cartridge: the Valencia shop; every shop in Murcia; our

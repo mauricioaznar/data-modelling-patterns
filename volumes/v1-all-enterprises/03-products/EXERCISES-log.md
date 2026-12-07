@@ -1425,3 +1425,8 @@ Scores: price components 2 → 3; feature prices stay at 2.
 - Names: asked (practice.md), the user: they count, but card 6 taught "needing or
   clashing", so the slip is the card’s; hold 4 this time. Card 6 now names DEPENDENCY and
   INCOMPATIBILITY; practice.md lists the two as graded. Holds 4.
+
+### 2026-12-07: round 2026-12-07 Q7, base prices maintenance (Patines Sur; key above)
+- (a) Bahía 100, Lucía 110, Norte 105 ✓ cold (asked where Andalucía is first: geography,
+  given). (b) The most specific base wins, only one picked ✓; the why (each base is a full
+  price for its context, so a sum is meaningless) unsaid ~. Holds 4.

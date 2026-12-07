@@ -10,13 +10,22 @@ and any decisions made.
   order for both directions, addendum, agreement terms, quotes) and two maintenance (feature
   interaction, base prices compete). Wording in `docs/round-2026-12-07.md`, keys in the
   Ch 2, Ch 3 and Ch 4 logs, order in TODO.
+- Round graded the same day (asked Q3, Q4, Q5, Q1, Q2, Q6, Q7): one order for both
+  directions 3 → 4, agreement terms 2 → 3; addendum stays 2 (the target missed again),
+  quotes stay 3 (no quantity), role vs classification stays 3 (no rows, roles labelled
+  party type); feature interaction and base prices hold 4.
+- Cards: 6 and 9 name their type rows (DEPENDENCY, INCOMPATIBILITY; OBSOLESCENCE…); Traps
+  on cards 14, 15, 16 and D14; card 16's key says to add a type when none fits. Anki export
+  regenerated.
 
 **Decisions**
 - Two Ch 2 and Ch 4 rows that had sat at 3 since October (role vs classification, one order
   for both directions) brought back into the gap pool alongside 12-03b’s misses.
+- The feature interaction type names are graded from now on (the user's call); this
+  round's "clashing" held at 4 because card 6 taught the synonym.
 
 **Next**
-- Grade the round as the answers come back, one question at a time; distinctions after.
+- Next round: the addendum's target, quote item quantities, role and classification rows.
 
 ## 2026-12-04
 
