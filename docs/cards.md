@@ -373,16 +373,16 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 </details>
 
 ### Card 9 · V1 Ch 3 · Product associations and parts (Figs 3.9–3.10)
-- **Cue:** "Which products go with, replace, clash with or are built from which others?"
+- **Cue:** "Which products go with, stand in for, supersede, can't go with or are built from which others?"
 - **Hook:** the product tree family
-- **Mantra:** A typed, dated link joins two products: component (package or assembly),
-  substitute, successor, complement, clash. Components explode level by level. Each good is bought in, built in or sent out.
+- **Mantra:** A typed, dated link joins two products: COMPONENT (package or assembly),
+  SUBSTITUTE, OBSOLESCENCE (superseded by), COMPLEMENT, INCOMPATIBILITY. Components explode level by level. Each good is bought in, built in or sent out.
 
 <details><summary>Key</summary>
 
 - **S:** `product_association` (from product → to product, dated, with a reason; what "from"
-  and "to" mean depends on the type) · `product_association_type` (component, substitute,
-  obsolescence, complement, incompatibility; component is 3.9b's marketing package and
+  and "to" mean depends on the type) · `product_association_type` (COMPONENT, SUBSTITUTE,
+  OBSOLESCENCE, COMPLEMENT, INCOMPATIBILITY; component is 3.9b's marketing package and
   3.10a's product component, one link for a kit and a BOM alike) · `quantity_used` and
   `instruction` for components, `quantity` for substitutes · `good.good_kind`: raw material (bought
   input), subassembly (built input), finished good (sold as it comes). The kind is one
