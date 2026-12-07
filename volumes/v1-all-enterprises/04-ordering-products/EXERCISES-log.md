@@ -2206,3 +2206,13 @@ Misunderstandings and reinforce attempts, oldest first.
 - The user: the audit was unfair, no card covers it. Answered: the test was making a new
   type when none fits (passed); card 16 lacks that line, to add with the round’s
   distinctions. Agreement terms 2 → 3.
+
+### 2026-12-07: round 2026-12-07 Q5, quotes retest (Muebles Roble; key above)
+- (a) PRODUCT_QUOTE ✓ by name, issued by us, given to Hostal Brisa ✓ (the 12-03 receiver
+  slip fixed), valid from 2027-02-03 ✓ (written "3feb37", a typo), thru 2027-03-03 for an
+  inclusive 3 Mar ~ (2027-03-04 exclusive). One item: Nogal chair at €300 (the tables’
+  price) answering request item 1 ✓ for the link; the table item missing, no quantity on
+  either ✗ (quantity missed on 12-03 too).
+- (b) PROPOSAL; they describe the need, we choose the approach and the lines (product or
+  work); a product quote when they name the products ✓ cold.
+- Quotes stay 3: the type and the receiver fixed, the item still without its quantity.
