@@ -1414,3 +1414,14 @@ Scores: price components 2 → 3; feature prices stay at 2.
   everyone and only wins when nothing narrower does. A tie between equally specific rows is
   a data problem (not in this scenario). Full: (c) 12 × (100 + 8) = **€1,296**: the feature
   price adds on top of the chosen base.
+
+### 2026-12-07: round 2026-12-07 Q6, feature interaction maintenance (Bicis Ribera; key above)
+- (a) DEPENDENCY 750 Wh battery → reinforced frame on the E2, direction noted ✓; battery
+  vs child seat on the E2, either order ✓, typed "clashing" (INCOMPATIBILITY, third time);
+  DEPENDENCY dynamo light → hub dynamo, product null ✓.
+- (b) Rows: no programmer, a screen updates them, faster; likened to identification codes
+  as rows ✓. "The rules carry effectivity dates" ✗: product_feature_interaction has none.
+  Null product = every product, scoped only when needed ✓.
+- Names: asked (practice.md), the user: they count, but card 6 taught "needing or
+  clashing", so the slip is the card’s; hold 4 this time. Card 6 now names DEPENDENCY and
+  INCOMPATIBILITY; practice.md lists the two as graded. Holds 4.

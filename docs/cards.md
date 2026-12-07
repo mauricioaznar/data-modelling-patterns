@@ -280,20 +280,21 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 </details>
 
 ### Card 6 · V1 Ch 3 · Product features (Fig 3.4)
-- **Cue:** "What options does a product come in, which are standard, and which clash?"
+- **Cue:** "What options does a product come in, which are standard, and which can't go together?"
 - **Hook:** build-your-own bike
 - **Mantra:** Features come as a BBQ DiSCo SHOw (brand, billing, quality; dimension, size,
   colour; software, hardware, other) and attach to products as required, standard, optional
-  or selectable; features constrain features, needing or clashing, sometimes only inside one
-  product.
+  or selectable; features constrain features, by DEPENDENCY or INCOMPATIBILITY, sometimes only
+  inside one product.
 
 <details><summary>Key</summary>
 
 - **S:** `product_feature`, typed by `product_feature_type`, the nine subtypes as rows
   (BRAND, BILLING, PRODUCT_QUALITY; DIMENSION, SIZE, COLOR; SOFTWARE, HARDWARE, OTHER: a
   BBQ DiSCo SHOw; dimensions carry a unit of measure) · `product_feature_applicability` (this feature on this product is required,
-  standard, optional or selectable) · `product_feature_interaction` (feature A needs feature B,
-  or A and B can't go together, optionally only within one product) · `unit_of_measure` with
+  standard, optional or selectable) · `product_feature_interaction` (DEPENDENCY: feature A needs
+  feature B; INCOMPATIBILITY: A and B can't go together, one row either way; optionally only
+  within one product) · `unit_of_measure` with
   conversions. The product's unit says how it's counted (EACH); a dimension says what's inside
   (250 SHEET).
 - **W:** a column per option on the product, or a separate product row for every combination
