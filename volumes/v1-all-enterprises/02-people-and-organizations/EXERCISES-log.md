@@ -1109,3 +1109,15 @@ Misunderstandings and reinforce attempts, oldest first.
   `party_relationship` (DISTRIBUTION_CHANNEL type) from 2027-09-01 between the two role
   rows; the relationship is the row that points at another party (Galicia, if kept, a
   geographic note or a later concern, not a role).
+
+### 2026-12-07: round 2026-12-07 Q1, role vs classification retest (Imprenta Nube; key above)
+- (a) Sorted right: woman-owned and small business classifications, supplier and
+  distributor the other kind ✓ cold. The other kind called "party type": in the model
+  `party_type` is the classification list and `role_type` the roles ✗ (said the opposite
+  of what was meant). No rows written (party, type, dates; the dates were given) ✗.
+- (b) Test: "independent of our business or given with respect to what we do" ~, close to
+  the key (a role faces another party) but tied to us, not to any counterparty; the
+  relationship ends (from and to are role rows) not named. What breaks: rules hang on the
+  role (supplier, sales orders), so moving SUPPLIER to a classification breaks them ✓; the
+  woman-owned-as-role half muddled ~.
+- Stays 3.
