@@ -174,6 +174,24 @@ trackers as usual, then tick here. Gaps: 12-02's misses; maintenance goes to the
 - [x] After the round (the user's call): card 7's mantra to carry the stock row's kind (serialized or not) and status (good…), left off on 12-02 and 12-03 · done: "physical stock, serialized or not, in a status, in one place"
 - [ ] Not tested this round: the request type alone (3; named inside Q1's b)
 
+## Question round 2026-12-07 (short)
+
+Scope cards 1–16 (the user’s call). All seven are in [docs/round-2026-12-07.md](docs/round-2026-12-07.md),
+short versions first, with no keys. The keys are in the Ch 2 (Q1), Ch 4 (Q2–Q5) and Ch 3
+(Q6–Q7) logs under "2026-12-07: question round, pending": **don’t open them before
+grading**. Read each answer back, grade, log and update the trackers, then tick here. Gaps:
+12-03b’s two rows at 2, the quote type, two rows at 3 since October; maintenance goes to the
+oldest 4s (11-11, 11-11).
+
+- [ ] Q1 · Ch 2 · role vs classification (3) · retest: classification points to no one, a role faces another party (Imprenta Nube, Papelería Sol)
+- [ ] Q2 · Ch 4 · one order for both directions (3) · retest: the doubled children, the order kind on the supertype (Ferretería Alba)
+- [ ] Q3 · Ch 4 · addendum (2) · retest: the arc, created vs effective, no effective date = a draft, the agreement row untouched (Cafés Molino, agreement 310)
+- [ ] Q4 · Ch 4 · agreement terms (2) · retest: the cap’s own dates, rebate an incentive, a missing type a new lookup row (Envases Lumen, agreement 470)
+- [ ] Q5 · Ch 4 · quotes (3) · retest: PRODUCT_QUOTE by name, the receiver the other party, quantity on the item, PROPOSAL vs PRODUCT_QUOTE (Muebles Roble, Hostal Brisa)
+- [ ] Q6 · Ch 3 · feature interaction · maintenance (last 4 on 11-11) (Bicis Ribera, E2)
+- [ ] Q7 · Ch 3 · base prices compete, most specific wins · maintenance (last 4 on 11-11) (Patines Sur, Rueda 80)
+- [ ] Distinctions for the round (practice.md)
+
 ## Question round 2026-12-03b (short, cold)
 
 The second round of the day, at the user's request: seven first tries on rows never graded,

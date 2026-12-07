@@ -3,6 +3,21 @@
 One entry per working session, newest first. Each entry covers what was studied, what was built,
 and any decisions made.
 
+## 2026-12-07
+
+**Built**
+- Round 2026-12-07 written (short, scope cards 1–16): five gaps (role vs classification, one
+  order for both directions, addendum, agreement terms, quotes) and two maintenance (feature
+  interaction, base prices compete). Wording in `docs/round-2026-12-07.md`, keys in the
+  Ch 2, Ch 3 and Ch 4 logs, order in TODO.
+
+**Decisions**
+- Two Ch 2 and Ch 4 rows that had sat at 3 since October (role vs classification, one order
+  for both directions) brought back into the gap pool alongside 12-03b’s misses.
+
+**Next**
+- Grade the round as the answers come back, one question at a time; distinctions after.
+
 ## 2026-12-04
 
 **Built**
