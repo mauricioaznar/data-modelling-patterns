@@ -2194,3 +2194,15 @@ Misunderstandings and reinforce attempts, oldest first.
 - (b) 31 Dec 2027 because no one signed ✓ cold; unprompted: the change applies to the
   clause only once its effective date comes ✓. The copy-the-agreement ✗✗ of 12-03b gone.
 - Addendum stays 2: effectivity and drafts now cold, the arc still missing.
+
+### 2026-12-07: round 2026-12-07 Q4, agreement terms retest (Envases Lumen; key above)
+- (a) Rebate: YEAR_END_REBATE_PCT under INCENTIVE, 3, 2027-01-01 thru 2028-01-01 ✓. Cap:
+  QUANTITY_NOT_TO_EXCEED under THRESHOLD, 50,000, from 2027-01-01, thru written 2028-04-01
+  (a slip for 2027-04-01: (b) reads the quarter right) ~. Audit: a new type, "annual
+  audit", value null (the type says it all) ✓, filed under FINANCIAL ~ (no money in an
+  audit right: LEGAL or OTHER), thru null ~. None of the three says what it sits on: the
+  cap belongs on clause 1, the other two on agreement 470 ✗ (asked for in the question).
+- (b) Not broken: April falls outside the cap’s 1 Jan–31 Mar ✓ cold.
+- The user: the audit was unfair, no card covers it. Answered: the test was making a new
+  type when none fits (passed); card 16 lacks that line, to add with the round’s
+  distinctions. Agreement terms 2 → 3.
