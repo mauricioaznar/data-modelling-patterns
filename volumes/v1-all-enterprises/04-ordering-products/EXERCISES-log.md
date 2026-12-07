@@ -2143,7 +2143,8 @@ Misunderstandings and reinforce attempts, oldest first.
   check on the kind or a data-quality query.
 - **Q3 key (addendum, at 2; Cafés Molino, agreement 310).** (a) Two `addendum` rows. The
   delivery change: `agreement_item_id` = clause 2, `agreement_id` **null** (the arc: one
-  item), created **2027-03-14**, effective **2027-04-01**, text "delivery within 3 days".
+  item), created **2027-03-14**, effective **2027-04-01**, text holding the **old value** ("delivery within 5 days"; the 12-04 decision: the old value lives in the
+  addendum, the item updated once in force; the new value passes too).
   The early end: `agreement_id` 310, item **null** (the whole agreement), created
   **2027-09-02**, effective **null** (a draft: Brasa hasn't signed; point 27), text "ends
   30 Sep 2027". Both FKs set "to be safe" ✗; created and effective swapped or merged ✗
@@ -2183,3 +2184,13 @@ Misunderstandings and reinforce attempts, oldest first.
   chairs at €80 with `quote_item_id` → the chair item, accepted within the validity
   (20 Feb ✓); the line keeps its own quantity (18, not 20) and its own unit price (the
   snapshot), which may differ from the quote's.
+
+### 2026-12-07: round 2026-12-07 Q3, addendum retest (Cafés Molino; key above)
+- (a) Two rows: created 2027-03-14, effective 2027-04-01 ✓; created 2027-09-02, effective
+  null because unsigned ✓ (a draft, cold). Text as the old value ("delivery within 5 days",
+  "thru 31 Dec 27") ✓, the 12-04 decision; the key had said the new value, my slip, fixed.
+  Neither row names what it modifies: no `agreement_item_id` (clause 2) on #1, no
+  `agreement_id` (310) on #2 ✗, the arc missed a second time (12-03b too).
+- (b) 31 Dec 2027 because no one signed ✓ cold; unprompted: the change applies to the
+  clause only once its effective date comes ✓. The copy-the-agreement ✗✗ of 12-03b gone.
+- Addendum stays 2: effectivity and drafts now cold, the arc still missing.

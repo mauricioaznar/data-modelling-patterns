@@ -181,11 +181,11 @@ short versions first, with no keys. The keys are in the Ch 2 (Q1), Ch 4 (Q2–Q5
 (Q6–Q7) logs under "2026-12-07: question round, pending": **don’t open them before
 grading**. Read each answer back, grade, log and update the trackers, then tick here. Gaps:
 12-03b’s two rows at 2, the quote type, two rows at 3 since October; maintenance goes to the
-oldest 4s (11-11, 11-11).
+oldest 4s (11-11, 11-11). Asked in the user’s order: Q3, Q4, Q5, Q1, Q2, Q6, Q7.
 
 - [ ] Q1 · Ch 2 · role vs classification (3) · retest: classification points to no one, a role faces another party (Imprenta Nube, Papelería Sol)
 - [ ] Q2 · Ch 4 · one order for both directions (3) · retest: the doubled children, the order kind on the supertype (Ferretería Alba)
-- [ ] Q3 · Ch 4 · addendum (2) · retest: the arc, created vs effective, no effective date = a draft, the agreement row untouched (Cafés Molino, agreement 310)
+- [x] Q3 · Ch 4 · addendum (2) · retest: the arc, created vs effective, no effective date = a draft, the agreement row untouched (Cafés Molino, agreement 310) · stays 2: dates, draft, old value, (b) ✓ cold; neither row names clause 2 or agreement 310 ✗ (second time)
 - [ ] Q4 · Ch 4 · agreement terms (2) · retest: the cap’s own dates, rebate an incentive, a missing type a new lookup row (Envases Lumen, agreement 470)
 - [ ] Q5 · Ch 4 · quotes (3) · retest: PRODUCT_QUOTE by name, the receiver the other party, quantity on the item, PROPOSAL vs PRODUCT_QUOTE (Muebles Roble, Hostal Brisa)
 - [ ] Q6 · Ch 3 · feature interaction · maintenance (last 4 on 11-11) (Bicis Ribera, E2)
