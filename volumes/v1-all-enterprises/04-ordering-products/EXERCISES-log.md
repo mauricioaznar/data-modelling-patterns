@@ -2364,3 +2364,13 @@ Misunderstandings and reinforce attempts, oldest first.
   200, and 1 is an invented number too, one that misstates what we sent. ~: valid thru
   inclusive again (2027-05-13 exclusive); PRODUCT_QUOTE not named (quote types count);
   neither item tied to its request item. **Stays 3.**
+
+### 2026-12-08: round 2026-12-08 Q5, agreement terms retest (Cementos Roca; key above)
+- Answer: payment due days 60, 2027-01-01 to 2028-01-01, on the agreement, FINANCIAL;
+  quantity not to exceed 5,000, 2027-01-01 to 2027-07-01, on item 1 (bagged cement),
+  THRESHOLD; year-end rebate % 2, 2027-01-01 to 2028-01-01, on item 2, INCENTIVE.
+  (b) The rule applies to every order, not only bags; on the item it would apply only to
+  orders carrying those items (orders billed as a whole), a different rule.
+- Grade: what each sits on ✓ on every row (the 12-07 miss), types and dates ✓, the cap's
+  own half-year ✓, exclusive thru ✓, (b) ✓ cold. ~: "orders that carry the items" for
+  the lines clause 1 governs; the billing aside muddles it. **3 → 4.**
