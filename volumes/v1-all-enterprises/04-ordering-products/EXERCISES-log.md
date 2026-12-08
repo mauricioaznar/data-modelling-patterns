@@ -2277,3 +2277,13 @@ Misunderstandings and reinforce attempts, oldest first.
   wording); the reworded version asked the why explicitly.
 - Stays 3.
 
+### 2026-12-07: round 2026-12-07b Q3, quote acceptance (Hotel Mirador; key above)
+- (a) Line 1: 80 towels at €6, `quote_item_id` → quote 75 item 1 ✓ (its own quantity, 80);
+  line 2: 50 at €6.50, no link ✓. Why: inside the validity and the €6 agreed ✓; the 1 Mar
+  expiry for line 2 implied, not said.
+- (b) "It binds two parties" ✗: the quote binds the vendor only (Alba must hold €6 until
+  28 Feb, whatever the market does); we're free to order less or nothing. "Only an offer
+  until accepted" is half of it ~. The 20 Feb line keeps €6 ✓. Ordering 80, not 100, not
+  answered ✗. Wording: "pacted" for "agreed".
+- Stays 3.
+
