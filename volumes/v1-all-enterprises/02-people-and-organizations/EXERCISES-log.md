@@ -1160,3 +1160,15 @@ Misunderstandings and reinforce attempts, oldest first.
   party (us), so their thru dates (and the relationship's) close. Full: (c) a new
   `party_role` (Ola, DISTRIBUTOR, from 2027-09-01) beside the SUPPLIER row, untouched;
   the classification unchanged.
+
+### 2026-12-08: round 2026-12-08 Q4, role vs classification retest (Editorial Pino; key above)
+- Answer: publisher a party type, linked through party_classification (us, a bonus);
+  printing = role type SUPPLIER, the link in party_role, from 1 Jan 25, thru null;
+  medium-sized a party type through party_classification, from 1 Jan 25; distributing =
+  role type DISTRIBUTOR in party_role, from 1 Mar 26, thru null; woman-owned a party type
+  through party_classification, from 1 Mar 26. (b) A role means nothing without its
+  counterpart (a supplier to whom); party types hold independent of a who and take no
+  part in a relationship, so woman-owned and medium-sized outlive the relationship with us.
+- Grade: rows and tables ✓ cold, party_type the list and party_classification the link,
+  role_type and party_role ✓ (12-07: "party type" for roles, no rows); dates ✓; (b) ✓.
+  ~: no row names its party (Ola, Sur), the sentence carries it. **3 → 4.**
