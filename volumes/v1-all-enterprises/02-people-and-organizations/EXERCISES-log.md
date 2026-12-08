@@ -1172,3 +1172,38 @@ Misunderstandings and reinforce attempts, oldest first.
 - Grade: rows and tables ✓ cold, party_type the list and party_classification the link,
   role_type and party_role ✓ (12-07: "party type" for roles, no rows); dates ✓; (b) ✓.
   ~: no row names its party (Ola, Sur), the sentence carries it. **3 → 4.**
+
+### 2026-12-08b: question round, pending (wording in `docs/round-2026-12-08b.md`; order in TODO)
+- **Q1 key (person details; Academia Norte, Emma Clarke → Hale; untested row).** (a)
+  `person_name` rows, each typed (`person_name_type`) and dated: LAST "Clarke" from her
+  first record thru **2026-07-12** (exclusive); LAST "Hale" from 2026-07-12, thru null;
+  FIRST "Emma" (a row too; optional to write). `marital_status`: SINGLE thru 2026-07-12
+  (any earlier status passes; a sensible start date), MARRIED from 2026-07-12. A surname
+  overwritten in a column, or no thru on the old name ✗. `citizenship` (Emma → the
+  United Kingdom boundary, a COUNTRY, from a date); `passport` → that citizenship, number,
+  issue 2022-03-03, expiration 2032-03-03 (the passport's own dates, not from/thru).
+  (b) A passport is issued by a country to its citizen: it belongs to the citizenship,
+  so a person with two citizenships holds a passport under each, and the country is
+  read through the citizenship. Full: (c) a new citizenship (Ireland, from 2027-09-01)
+  with its passport; the British rows untouched (dual citizenship, both current).
+- **Q2 key (organization type; Asesoría Vela's clients; untested row).** (a)
+  `organization.organization_type_id`, a leaf: Panadería Trigo **CORPORATION** (under
+  LEGAL); Teruel council **GOVERNMENT_AGENCY** (LEGAL); the Gómez family **FAMILY**
+  (INFORMAL); the supporters' club **OTHER_INFORMAL** (INFORMAL). A grouping row (LEGAL,
+  INFORMAL) as a type ✗ (point at a leaf). (b) The subtypes have no attributes of their
+  own, so a table each would hold nothing but a key; rows in a parent-typed hierarchy
+  add a kind without a schema change. Cost: what differs by kind can't be enforced by the
+  schema: `federal_tax_id_num` sits on `organization`, so an informal one can carry one
+  (a data-quality query catches it); and a leaf type isn't enforced either. Full: (c) the
+  data-quality query flags it; flag, not block (the book allows it, and a trigger or a
+  legal subtype table would be the price).
+- **Q3 key (priority and status types; Seguros Alba; untested row).** (a) Both on the
+  `party_relationship` row (Alba's insurer role → the broker's role): Faro's relationship
+  `priority_type_id` → **HIGH**; Prado's `status_type_id` → an on-hold status under the
+  relationship status group (any sensible name passes: statuses are graded by shape). Not
+  on the party (Faro may be low priority in another relationship) ✗ if put there. (b) The
+  status says active/on hold while the thru date (2027-04-01 exclusive) says ended: the
+  status is a current-value column that copies what the dates show. Believe the dates
+  (the fact); the status is a convenience that goes stale. Full: (c) no: priority and
+  status are current-value FKs with no history; "when and how long" needs a dated status
+  table (as later chapters do).

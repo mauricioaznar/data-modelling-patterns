@@ -17,6 +17,11 @@ and any decisions made.
   and 1 for 3 and 200, blame shared; thru inclusive, PRODUCT_QUOTE unnamed, no request item
   links); role vs classification 3 → 4 (rows and tables); agreement terms 3 → 4 (what each
   sits on); feature prices 4 → 3 (the totals and the add skipped); the commitment holds 4.
+- Round 2026-12-08b written (short, no maintenance, the user's call): the three Ch 2 rows
+  at 0 (person details, organization type, priority and status types) and four rows at 3
+  untouched today (category classification, the kit's own price, the request type,
+  agreement items). Wording in `docs/round-2026-12-08b.md`, keys in the Ch 2, Ch 3 and
+  Ch 4 logs, order in TODO.
 - Distinctions: no new card; Traps on cards 8 (the total), 14 (quantities, request item
   links) and 16 (a clause governs lines). Anki export regenerated.
 

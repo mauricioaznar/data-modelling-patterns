@@ -2383,3 +2383,23 @@ Misunderstandings and reinforce attempts, oldest first.
   the quantity ✓. ~: the first reason answers "why not on the order", not "why not a
   column on the line"; the line serving two needs (R-12 and R-14, so one id can't hold
   both) not said. **Holds 4.**
+
+### 2026-12-08b: question round, pending (wording in `docs/round-2026-12-08b.md`; order in TODO)
+- **Q6 key (request type; Hotel Brezo).** (a) The laundries: **RFQ** (request for quote):
+  we name the service and the volume and ask for prices. The consultancy: **RFP** (request
+  for proposal): we ask for the approach and its price. "Request for product" or prices
+  without the name ✗ (request types count). (b) The type is what we ask for: a price for
+  what we've specified (RFQ), or a way to do it plus its price (RFP). "Who picks the
+  product" isn't the difference: the vendor answers in every request. Full: (c) one
+  `request_item` (required-by date, 500 kg a week as its quantity or description, no
+  product) carrying the need through `requirement_request`; three `responding_party`
+  rows, one per laundry, with mechanism and date.
+- **Q7 key (agreement items; Cafés Molino, agreement 330).** (a) Items of agreement 330,
+  seq plain integers: 1 **SECTION** (prices), top level; 2 **PRICING_PROGRAM** (coffee),
+  part of 1; 3 **PRICING_PROGRAM** (tea), part of 1; 4 **SECTION** (delivery), top level;
+  5 **EXHIBIT** (delivery addresses), **top level**, not inside the delivery section (the
+  12-03b miss: it covers the whole agreement). Any numbering passes if each item's parent
+  is right. (b) An item is part of its own agreement: its parent must be an item of the
+  same agreement, or the nested item would have two agreements' dates and parties over
+  it (a data-quality query checks it; no composite FK). Full: (c) no: a sub-agreement is
+  an item, with no parties or dates of its own; own dates need an agreement of its own.

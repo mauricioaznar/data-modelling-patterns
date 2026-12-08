@@ -174,6 +174,24 @@ trackers as usual, then tick here. Gaps: 12-02's misses; maintenance goes to the
 - [x] After the round (the user's call): card 7's mantra to carry the stock row's kind (serialized or not) and status (good…), left off on 12-02 and 12-03 · done: "physical stock, serialized or not, in a status, in one place"
 - [ ] Not tested this round: the request type alone (3; named inside Q1's b)
 
+## Question round 2026-12-08b (short, no maintenance)
+
+Second round of the day; scope cards 1–16; no maintenance (the user's call). All seven are in
+[docs/round-2026-12-08b.md](docs/round-2026-12-08b.md), short versions first, with no keys.
+The keys are in the Ch 2 (Q1–Q3), Ch 3 (Q4–Q5) and Ch 4 (Q6–Q7) logs under "2026-12-08b:
+question round, pending": **don't open them before grading**. Read each answer back, grade,
+log and update the trackers, then tick here. Three rows at 0, never tested, then four rows
+at 3 that the first round didn't touch.
+
+- [ ] Q1 · Ch 2 · person details (0) · first test: dated typed names, marital status, passport under citizenship (Academia Norte)
+- [ ] Q2 · Ch 2 · organization type (0) · first test: a leaf type each, hierarchy vs a table per kind and its cost (Asesoría Vela)
+- [ ] Q3 · Ch 2 · priority / status types (0) · first test: on the relationship, current only, the dates win (Seguros Alba)
+- [ ] Q4 · Ch 3 · category classification (3) · retest: primary on the link, the seasonal row's exclusive thru (Menaje Kaito)
+- [ ] Q5 · Ch 3 · a kit priced as its own product (3) · retest: COMPONENT rows with quantities, the kit's own price, none on the link (Tés Monte)
+- [ ] Q6 · Ch 4 · request type (3) · retest: RFQ and RFP by name, the type is what we ask (Hotel Brezo)
+- [ ] Q7 · Ch 4 · agreement items (3) · retest: what each item sits in, the exhibit at the top (Cafés Molino, agreement 330)
+- [ ] Distinctions for the round (practice.md)
+
 ## Question round 2026-12-08 (short)
 
 Scope cards 1–16. All seven are in [docs/round-2026-12-08.md](docs/round-2026-12-08.md),

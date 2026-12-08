@@ -1545,3 +1545,23 @@ Scores: price components 2 → 3; feature prices stay at 2.
 - Grade: the rows ✓ cold, HOTEL as the condition ✓, the neighbourhood ✓ unasked. ✗: no
   totals (430 for a hotel, 490 private) and "added on top" never said: the half of the
   question that shows the row's concept skipped (like 12-07b's kettle move). **4 → 3.**
+
+### 2026-12-08b: question round, pending (wording in `docs/round-2026-12-08b.md`; order in TODO)
+- **Q4 key (category classification; Menaje Kaito, Wok 30).** (a) Two
+  `product_category_classification` rows: Wok 30 → "Asian cooking", from a date, thru
+  null, **primary true**; Wok 30 → "Christmas gifts", from 2026-11-01, thru
+  **2027-01-07** (exclusive), primary false. A category column on the product ✗; the
+  seasonal row without its thru ✗. (b) "Main" is a fact about the product **in a
+  category**, so it lives on the link; on the product it couldn't say which category, and
+  one product per category would need it per row anyway. Full: (c) the wok counted twice
+  in December, once per category; count on the primary row only, or per category on
+  purpose.
+- **Q5 key (a kit priced as its own product; Tés Monte starter kit).** (a) Kit a product
+  (good). Two `product_association` rows, type **COMPONENT**, from the kit to each part,
+  from 2027-03-01: kit → teapot, quantity used **1**; kit → tin, quantity used **2**.
+  Prices: `price_component` BASE_PRICE teapot 25, tin 8 (already there), kit **36**, from
+  2027-03-01. **No price on the association rows** ✓ required. (b) The kit is a product
+  sold at its own price; the parts' prices are what each sells for alone, and may change
+  or be conditional; a derived 41 isn't the price, and storing both would be one fact
+  twice. Full: (c) computed on the fly: the parts' current prices × quantities (25 + 2×8
+  = 41) minus 36 = €5; nothing stored.
