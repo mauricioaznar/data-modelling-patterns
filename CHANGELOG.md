@@ -6,6 +6,13 @@ and any decisions made.
 ## 2026-12-07
 
 **Built**
+- Round 2026-12-07b written (short, a second session): five gaps (product-to-product link,
+  quote items, quote acceptance, agreement applicability, geographic boundary) and two
+  maintenance (inventory item, good/service, last checked 11-13). Q1 swapped from the
+  addendum to the product link to stay cold (the user's call). Wording in
+  `docs/round-2026-12-07b.md`, keys in the Ch 2, Ch 3 and Ch 4 logs, order in TODO.
+- Q1–Q5 graded live: product link and direction per type 3 → 4, geographic boundary 3 → 4;
+  quote items, acceptance and applicability stay 3. Q6 and Q7 wait for tomorrow.
 - Round 2026-12-07 written (short, scope cards 1–16): five gaps (role vs classification, one
   order for both directions, addendum, agreement terms, quotes) and two maintenance (feature
   interaction, base prices compete). Wording in `docs/round-2026-12-07.md`, keys in the
@@ -19,12 +26,17 @@ and any decisions made.
   regenerated.
 
 **Decisions**
+- The product association type names are graded from now on (the user's call).
+- Only agreement terms carry dates in Ch 4 (Silverston's figures): order and quote terms are
+  a type and a value; a quote's validity sits on the quote.
 - Two Ch 2 and Ch 4 rows that had sat at 3 since October (role vs classification, one order
   for both directions) brought back into the gap pool alongside 12-03b’s misses.
 - The feature interaction type names are graded from now on (the user's call); this
   round's "clashing" held at 4 because card 6 taught the synonym.
 
 **Next**
+- Round 2026-12-07b Q6 and Q7 (maintenance), then its distinctions: the vendor-only
+  binding (acceptance), the work-effort why, values left off (€35, €14).
 - Next round: the addendum's target, quote item quantities, role and classification rows.
 
 ## 2026-12-05
