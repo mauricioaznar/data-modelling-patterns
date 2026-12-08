@@ -2350,3 +2350,17 @@ Misunderstandings and reinforce attempts, oldest first.
   (b) ✓, the price component move ✓ unasked. ~: the text keeps only the old value (the
   new one lives elsewhere, so it passes; "0.40 → 0.38" reads better); row 2 says "the
   agreement" without 820. **2 → 3** (fixed cold once; 4 when it holds next round).
+
+### 2026-12-08: round 2026-12-08 Q3, quote retest (Rótulos Faro; key above)
+- Answer: quote, issuer Rótulos Faro (us), receiver Cafetería Luna, valid from 12 Apr 27,
+  valid thru 12 May 27, type "quote for product". Items: signs, quantity 1, 180; menu
+  cards, quantity 1, 0.90 ("you didn't give the offered quantity; copying the request's
+  isn't a fact, the offer could differ"). (b) The offer can differ: not enough stock to
+  fill the whole request, or another reason.
+- Grade: a quantity on every item ✓ (the twice-missed column) and the why ✓ cold. ✗: 1
+  and 1. Blame split about 60/40 the user's: the wording named only the asked quantities
+  and "signs €180 each", so the offered quantity had to be inferred (Claude's share); but
+  a quote answering a request for 3 and 200, with nothing saying otherwise, offers 3 and
+  200, and 1 is an invented number too, one that misstates what we sent. ~: valid thru
+  inclusive again (2027-05-13 exclusive); PRODUCT_QUOTE not named (quote types count);
+  neither item tied to its request item. **Stays 3.**
