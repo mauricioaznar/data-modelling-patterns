@@ -1466,3 +1466,16 @@ Scores: price components 2 → 3; feature prices stay at 2.
   would show in the catalogue, priced and orderable. "We don't sell it" said plainly
   passes. Full: (c) key cutting is a service product, priced per key (a base price
   component, €4, per each), or the key a good plus the cutting a service; not a feature.
+
+### 2026-12-07: round 2026-12-07b Q1, product-to-product link and direction per type (Pinturas Alba; key above)
+- (a) OBSOLESCENCE from Mate 15 L → Mate Plus 15 L, SUBSTITUTE from Mate Plus 15 L → Mate
+  Plus 7.5 L quantity 2, INCOMPATIBILITY one row Base X with Mate Plus 15 L, every row from
+  2027-06-01 ✓ cold. The from date, missed three times in October, on every row unprompted.
+  Type names all right (whether they count still to settle with the user).
+- (b) The substitute's quantity only reads one way; reversed, a 500 ml request gets two 1 L
+  (2 L) ✓ concrete; incompatibility symmetric, one row ✓. Not said apart: the direction is
+  the business rule itself, even with no quantity ("not the other way round"; a premium
+  tin may stand in for a cheap one, not the reverse) ~. Loose wording: "both come
+  together regardless of the quantity" for "symmetric, and no quantity".
+- Both rows 3 → 4.
+
