@@ -1467,6 +1467,18 @@ Scores: price components 2 → 3; feature prices stay at 2.
   passes. Full: (c) key cutting is a service product, priced per key (a base price
   component, €4, per each), or the key a good plus the cutting a service; not a feature.
 
+### 2026-12-08: round 2026-12-07b Q7, product good/service, maintenance (Cerrajería Llave; key above)
+- (a) 1 padlock a good, bought in and counted ✓ cold. 2 call-out: "I don't understand"; the
+  word "call-out" explained (we go and open the door, for a fee), not the concept (the
+  blame mine: the wording), then a service ✓; its why "it is billed" thin, since goods are
+  billed too (offered for sale, nothing stocked) ~. 3 machine an asset, not something we
+  sell ✓ flatly, no hedge (the 10-31 miss stays fixed). 4 brass finish a feature, not
+  sold separately ✓.
+- (b) "We don't sell it" ✓ (passes). Around it, two wrong tests: "something we build,
+  count" (we count the machines too, and a service is a product with nothing to count) ~.
+- Holds 4. The test is *offered for sale*; counting is the good-vs-service split, not the
+  product test.
+
 ### 2026-12-08: round 2026-12-07b Q6, inventory item, maintenance (Electro Delta; key above)
 - (a) Kettles: one Valencia row, quantity **25**, NON_SERIALIZED, GOOD. The move of 5 to
   Castellón missing: no update 25 → 20 and no new Castellón row ✗ (the 11-13 skill, done

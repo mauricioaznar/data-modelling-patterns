@@ -190,7 +190,7 @@ goes to the oldest 4s (11-13, 11-13). Role vs classification and agreement terms
 - [x] Q4 · Ch 4 · agreement applicability (3) · retest: the product row per program, none = no limit, the ship-to walk (Harinas Lince) · stays 3: the product row ✓ (watch fixed), none = no limit ✓; €14 not written, the walk half (no ship-to walk, customer, date)
 - [x] Q5 · Ch 2 · geographic boundary (3) · retest: the direct town link when a postal code crosses towns (Mensajería Rayo) · 3 → 4: the direct Robledo link and why ✓ cold; association rows only implied (shared blame)
 - [x] Q6 · Ch 3 · inventory item · maintenance (last 4 on 11-13) (Electro Delta) · 4 → 3: TV rows per serial and status in place ✓; the kettle move skipped (no 20, no Castellón row) ✗, damage on the wrong TV; (b) stale links ✓, history in the movements ~
-- [ ] Q7 · Ch 3 · product good/service · maintenance (last 4 on 11-13) (Cerrajería Llave)
+- [x] Q7 · Ch 3 · product good/service · maintenance (last 4 on 11-13) (Cerrajería Llave) · holds 4: good, asset, feature ✓ cold; the call-out a service once the word was explained (shared blame); (b) "we don't sell it" ✓, "count" as a product test ~
 - [ ] Distinctions for the round (practice.md)
 
 ## Question round 2026-12-07 (short)
