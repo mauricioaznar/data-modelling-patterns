@@ -2225,3 +2225,54 @@ Misunderstandings and reinforce attempts, oldest first.
   kind ✓ cold (the 10-24 miss fixed). Subtypes unnamed, fine: none have attributes in 4.2
   (the key over-asked; fixed).
 - 3 → 4.
+
+### 2026-12-07b: question round, pending (wording in `docs/round-2026-12-07b.md`; order in TODO)
+- **Q1 key (addendum, at 2; Lácteos Prado, agreement 520).** (a) Two `addendum` rows. The
+  payment change: `agreement_item_id` = **clause 2**, `agreement_id` **null** (the arc: one
+  item), created **2027-05-10**, effective **2027-06-01**, text with the old value ("payment
+  within 60 days"; the new one passes too). The extension: `agreement_id` **520**, item
+  **null** (the whole agreement), created and effective **2027-06-20**, text "extended to
+  30 Jun 2028"; once in force the agreement's thru moves to **2028-07-01** (exclusive), the
+  row updated in place, not copied. The target named on each row is the retest: a row with
+  neither FK ✗ (third time). (b) The arc: both FKs say the change is to the whole agreement
+  AND to clause 2, so its scope can't be read; a "changes to agreement 520" list shows a
+  clause change as an agreement change; the data-quality query flags it (exactly one of
+  the two). "Redundant" alone ~; the scope ambiguity is the point. Full: (c) clause 2 reads
+  45 days (updated once in force, 1 Jun); the 60 days lives in the addendum's text.
+- **Q2 key (quote item: work effort, terms; Talleres Vega, request from Transportes Roca).**
+  (a) Item 1: product = the brake pad set, quantity **40**, unit price **35**, product set
+  and work effort null. Item 2: **work effort** = fitting the pads on Roca's 10 vans,
+  quantity 1, unit price **600**, product null (the arc). A FITTING service product priced
+  per set passes only if argued as a catalogue service; then the €600 must still read as
+  the job's price. Validity on the quote (from 2027-03-05, thru **2027-04-06** exclusive).
+  Terms: `PAYMENT_DUE_DAYS` 30 on the **quote** (item null); `WARRANTY_MONTHS` 24 on
+  **item 1** (quote null). Free-text terms ✗; both FKs on one term ✗. (b) The arc: a quote
+  item prices a product (what we sell from the catalogue) or a work effort (a job done for
+  this customer, priced as a whole); the fitting is Roca's job, not a catalogue line.
+  A term on the quote covers every item, so the warranty would cover the fitting too; on
+  one item it covers only the pads. Full: (c) each item's `request_item_id` → the
+  matching request item (pads, fitting), not the requirement.
+- **Q3 key (acceptance; Hotel Mirador, quote 75 from Textiles Alba).** A purchase order (we
+  buy). (a) Line 1 (20 Feb): towels, quantity **80**, unit price **6**,
+  `quote_item_id` → quote 75 item 1 (inside its validity, thru 2027-03-01 exclusive); it
+  keeps its own quantity (80, not 100) and its own price (copied, a snapshot). Line 2
+  (10 Mar): 50 at **6.50**, **no** quote link: the quote expired on 1 Mar and the price
+  was agreed anew. (b) The quote binds the **vendor** (Alba must hold €6 until 28 Feb, the
+  jump on 15 Feb doesn't change our 20 Feb price); it doesn't bind **us**: we may order
+  less (80) or nothing. Saying it binds both ✗. Full: (c) the as-of check (order date
+  inside the quote's validity) in a data-quality query; flagged, not blocked (point 22:
+  a soft rule, the vendor may honour a late order).
+- **Q4 key (applicability; Harinas Lince, agreement 610 with Grupo Sur).** (a) Clause 1 (a
+  PRICING_PROGRAM item): `agreement_product_applicability` → bread flour 25 kg;
+  `agreement_geographical_applicability` → the **Murcia** region boundary; no
+  organization row needed (none of a kind = no limit; the customer is already the
+  agreement's CUSTOMER role; a row for Grupo Sur passes). Price: a `price_component`
+  BASE_PRICE **€14**, product bread flour, pointing at the clause 1 pricing program. The
+  product applicability row apart from the component's product is the watch item (missed
+  12-03b). Clause 2: **no applicability rows** = covers everything, everywhere. (b) The
+  order date inside 610's dates; Grupo Sur plays CUSTOMER on 610 (placer or bill-to on the
+  order); the line's product matches clause 1's product row; the line's ship-to address
+  (Cartagena) walks up the boundaries to Murcia (any depth); so the clause 1 component
+  prices the line, and the line stores the program. Missing the ship-to walk ~. Full: (c)
+  the clause stops saying what it covers: the program could no longer be shown without
+  reading its price components, and a non-price clause has none to read.

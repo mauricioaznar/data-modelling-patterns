@@ -1121,3 +1121,15 @@ Misunderstandings and reinforce attempts, oldest first.
   role (supplier, sales orders), so moving SUPPLIER to a classification breaks them ✓; the
   woman-owned-as-role half muddled ~.
 - Stays 3.
+
+### 2026-12-07b: question round, pending (wording in `docs/round-2026-12-07b.md`; order in TODO)
+- **Q5 key (geographic boundary, at 3; Mensajería Rayo, Clínica Pinar).** (a) Boundary rows,
+  typed: **29630** (POSTAL_CODE), **Villanueva** and **Robledo** (CITY), **Málaga**
+  (PROVINCE). Associations: each town inside Málaga; 29630 inside both towns (or inside
+  Málaga). Address links (`postal_address_boundary`): Calle Olmo 4 → **29630** AND Calle
+  Olmo 4 → **Robledo** directly. Linked to the code only ✗ (the 12-03b miss). Free-text
+  town on the address ✗. (b) Walking up from 29630 gives two towns: we can't tell which
+  one the clinic is in, so anything by town (delivery zones, a town's tax or price, "all
+  customers in Robledo") is wrong or double-counted. Full: (c) every address with a
+  boundary whose ancestors (the recursive view) include Málaga, one row per address
+  (distinct, since it reaches Málaga by two paths).

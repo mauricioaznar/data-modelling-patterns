@@ -174,6 +174,25 @@ trackers as usual, then tick here. Gaps: 12-02's misses; maintenance goes to the
 - [x] After the round (the user's call): card 7's mantra to carry the stock row's kind (serialized or not) and status (good…), left off on 12-02 and 12-03 · done: "physical stock, serialized or not, in a status, in one place"
 - [ ] Not tested this round: the request type alone (3; named inside Q1's b)
 
+## Question round 2026-12-07b (short)
+
+Second round of the day, a new session; scope cards 1–16. All seven are in
+[docs/round-2026-12-07b.md](docs/round-2026-12-07b.md), short versions first, with no keys.
+The keys are in the Ch 4 (Q1–Q4), Ch 2 (Q5) and Ch 3 (Q6–Q7) logs under "2026-12-07b:
+question round, pending": **don't open them before grading**. Read each answer back, grade,
+log and update the trackers, then tick here. Gaps: the addendum at 2 (warm-ish, retested
+the same day), quote items, acceptance, applicability, the geographic boundary; maintenance
+goes to the oldest 4s (11-13, 11-13). Role vs classification and agreement terms rest.
+
+- [ ] Q1 · Ch 4 · addendum (2) · retest: the target on every row, the arc (Lácteos Prado, agreement 520)
+- [ ] Q2 · Ch 4 · quote item (3) · retest: terms on the quote or one item, the work-effort side (Talleres Vega)
+- [ ] Q3 · Ch 4 · acceptance (3) · retest: the quote binds the vendor, the line keeps its own quantity and price (Hotel Mirador)
+- [ ] Q4 · Ch 4 · agreement applicability (3) · retest: the product row per program, none = no limit, the ship-to walk (Harinas Lince)
+- [ ] Q5 · Ch 2 · geographic boundary (3) · retest: the direct town link when a postal code crosses towns (Mensajería Rayo)
+- [ ] Q6 · Ch 3 · inventory item · maintenance (last 4 on 11-13) (Electro Delta)
+- [ ] Q7 · Ch 3 · product good/service · maintenance (last 4 on 11-13) (Cerrajería Llave)
+- [ ] Distinctions for the round (practice.md)
+
 ## Question round 2026-12-07 (short)
 
 Scope cards 1–16 (the user’s call). All seven are in [docs/round-2026-12-07.md](docs/round-2026-12-07.md),

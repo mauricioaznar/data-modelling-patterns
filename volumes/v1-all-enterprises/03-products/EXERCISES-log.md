@@ -1430,3 +1430,24 @@ Scores: price components 2 → 3; feature prices stay at 2.
 - (a) Bahía 100, Lucía 110, Norte 105 ✓ cold (asked where Andalucía is first: geography,
   given). (b) The most specific base wins, only one picked ✓; the why (each base is a full
   price for its context, so a sum is meaningless) unsaid ~. Holds 4.
+
+### 2026-12-07b: question round, pending (wording in `docs/round-2026-12-07b.md`; order in TODO)
+- **Q6 key (inventory item, maintenance at 4; Electro Delta).** (a) Kettles: the Valencia
+  row **updated** 25 → **20** in place; a **new** Castellón row, 5, NON_SERIALIZED, GOOD,
+  product Hervi 2. TVs: **three rows**, one per serial, SERIALIZED, no quantity (or 1);
+  L-102's status updated to DEFECTIVE (any damaged status from the list); the other two
+  untouched. Ending the Valencia row and opening new ones ✗ (the 11-11 miss); one TV row
+  with quantity 3 ✗. (b) The item is the current stock record; its history lives in the
+  movements that point at it (the shipment or issuance for the 5, a variance for a count
+  fix); dated item rows would state the fact twice and could disagree, and every receipt
+  or issuance would need repointing. Full: (c) the container V3 on the TV rows and **no**
+  facility (the arc: the container knows its facility).
+- **Q7 key (product good/service, maintenance at 4; Cerrajería Llave).** (a) 1 padlock: a
+  product, a **good** (bought in and stocked still counts; the maker or supplier on
+  supplier_product). 2 call-out: a product, a **service**. 3 machine: **not a product**,
+  something we own and use, not something we offer. 4 brass finish: a **feature** of the
+  padlock (OPTIONAL; a product only if sold alone). Hedging on 3 ✗ (the 10-31 miss).
+  (b) The product table holds what we **offer for sale**, not what we own; the machine
+  would show in the catalogue, priced and orderable. "We don't sell it" said plainly
+  passes. Full: (c) key cutting is a service product, priced per key (a base price
+  component, €4, per each), or the key a good plus the cutting a service; not a feature.
