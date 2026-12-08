@@ -10,7 +10,7 @@ and any decisions made.
   25 → 20, no Castellón row; the damage on the wrong TV); Q7 good/service holds 4.
 
 **Next**
-- Distinction cards for the round's mix-ups (pending the user's pick).
+- Distinction cards D32 (who the quote binds) and D33 (product or work effort on a quote item); Traps added to cards 7, 14, 16 and D4. Re-import the Anki export.
 - Next round: the inventory move (update the old row, add the new one) back in the gap pool,
   with the addendum's target, quote item quantities, role and classification rows.
 

@@ -332,6 +332,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **T:** good = catalogue description, inventory item = the physical thing. The variance
   *explains* a change to quantity_on_hand; it doesn't replace it (the book's convention, and
   the qoh = balance check). Overlapping reorder scopes need a written convention.
+  Yours: a move written as ending the item and opening new ones, with dates on the items
+  (2026-11-11); a move of 5 of 25 kettles left out entirely (2026-12-08). A move is two
+  changes: the old row updated in place (25 → 20) and a new row where the stock went (5).
 - **D:** product ← supplier_product → organization; good ← reorder_guideline → facility /
   boundary / organization; good ← inventory_item → facility | container, → lot, → status;
   inventory_item ← variance → reason.
@@ -588,7 +591,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   items. A valid thru stored inclusive. Also: reaching the quoted product through request
   item → requirement → product: the supplier may quote something else (Table 4.15's black
   pens for a blue need, recycled paper). A quote item without its quantity: the price list
-  isn't an offer until it says how many.
+  isn't an offer until it says how many. Yours: the pads line written with its quantity
+  but not its price (€35), and the quote's terms given the quote's validity dates
+  (2026-12-07b): a quote term is a type and a value, no dates.
 - **D:** request ← request_item ← requirement_request → requirement; request ←
   responding_party → party, → contact_mechanism; request ← request_role → party; quote →
   party ×2 (issued by, given to); quote ← quote_item → product | work_effort (arc);
@@ -668,7 +673,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   Yours: a half-year cap dated with the whole agreement; a rebate typed as a
   non-performance penalty; an order placed before the agreement started counted as governed;
   terms written without what they sit on (the cap belongs on its clause); a term left out
-  because no type fitted.
+  because no type fitted; the program's price component written without its value or
+  type (€14, BASE_PRICE, 2026-12-07b).
 - **D:** agreement_term → term_type (→ its kind), → agreement | agreement_item (arc);
   agreement_item ← agreement_pricing_program ← price_component (Ch 3's conditions: region,
   quantity break), its product inside the program's applicability; order_item ⇢
@@ -1928,7 +1934,10 @@ options; one that misses a fact goes to its submodel card instead.
   an asset or a work effort (Ch 6), not a product.
 - **Mnemonic:** Sold alone: product. Sold on something: feature. Not sold: not a product.
 - **Trap:** the wood oven hedged ("if considered a product… I don't know", 2026-10-31);
-  toner powder as a feature (2026-10-19).
+  toner powder as a feature (2026-10-19); "something we build or count" given as the
+  product test (2026-12-08): we count the key-cutting machine too, and a service is a
+  product with nothing to count. Counting splits a good from a service; being offered
+  decides product or not.
 
 ### Distinction D5 · Catalogue feature or description line? (V1 Ch 4)
 - **Cue:** "Walnut at €40 on the Nórdica; a one-off fix of a wobbly leg, agreed by phone at €25."
@@ -2402,6 +2411,42 @@ options; one that misses a fact goes to its submodel card instead.
 - **Mnemonic:** The clause says how far it reaches; the price says what it's for.
 - **Trap:** the tins' and bottles' products put only on the price components, with no
   product applicability rows (2026-12-03b, Q1).
+
+### Distinction D32 · Who does the quote bind? (V1 Ch 4)
+- **Cue:** "Alba quotes us 100 towels at €6, valid to 28 Feb. On 15 Feb the market price
+  jumps. On 20 Feb we order 80. On 10 Mar we order 50 more and Alba asks €6.50."
+- **Test:** Who has said yes? The vendor said yes by issuing the quote, until its valid
+  thru. The buyer says yes only with an order line, and only to what that line says.
+- **Answer:**
+  - 15 Feb jump: Alba is still bound to €6 until 28 Feb.
+  - 20 Feb, 80 at €6: an order line accepting quote 75 item 1, with its own quantity (80)
+    and its own price (copied).
+  - Ordering 80, not 100: allowed. We were never bound; we may order less or nothing.
+  - 10 Mar at €6.50: a new price agreed after the quote lapsed, so no link to the quote.
+- **Sides:** A quote is the vendor's offer: it binds the vendor alone, from valid from to
+  valid thru. An order line's `quote_item_id` is the buyer's acceptance, of that line's
+  quantity and price only. A late acceptance is flagged, not blocked: the vendor may honour it.
+- **Mnemonic:** The quote ties the seller's hands; the order line is the buyer's yes.
+- **Trap:** "the quote binds two parties", and ordering 80 of the 100 quoted left
+  unexplained (2026-12-07b, Q3).
+
+### Distinction D33 · Product or work effort on the quote item? (V1 Ch 4)
+- **Cue:** "Talleres Vega quotes Transportes Roca: 40 brake pad sets at €35; fitting them
+  on Roca's 10 vans, €600 for the job; an oil change from our service list, €40 a van."
+- **Test:** Is it in our catalogue, sold to anyone at a listed price (a product, good or
+  service), or a one-off job for this customer, planned and priced as a whole (a work
+  effort)?
+- **Answer:**
+  - Brake pad sets: a product (a good), 40 at €35.
+  - Fitting on Roca's vans: a work effort, quantity 1, €600 for the whole job.
+  - The oil change: a product (a service), from the catalogue, €40 each.
+- **Sides:** A `quote_item` prices a product **or** a work effort (the arc). A service
+  product is in the catalogue with its own price, the same for every customer; a work
+  effort is this customer's job, planned for them, its price the whole job's. "It's
+  labour" doesn't decide it: the oil change is labour and still a product.
+- **Mnemonic:** The catalogue sells products; the job sheet prices work.
+- **Trap:** the fitting named a work effort and the pads a product, with no why
+  (2026-12-07b, Q2).
 
 ---
 
