@@ -178,13 +178,13 @@ trackers as usual, then tick here. Gaps: 12-02's misses; maintenance goes to the
 
 Second round of the day, a new session; scope cards 1–16. All seven are in
 [docs/round-2026-12-07b.md](docs/round-2026-12-07b.md), short versions first, with no keys.
-The keys are in the Ch 4 (Q1–Q4), Ch 2 (Q5) and Ch 3 (Q6–Q7) logs under "2026-12-07b:
+The keys are in the Ch 3 (Q1, Q6–Q7), Ch 4 (Q2–Q4) and Ch 2 (Q5) logs under "2026-12-07b:
 question round, pending": **don't open them before grading**. Read each answer back, grade,
-log and update the trackers, then tick here. Gaps: the addendum at 2 (warm-ish, retested
-the same day), quote items, acceptance, applicability, the geographic boundary; maintenance
+log and update the trackers, then tick here. Gaps: the product-to-product link (Q1 swapped in
+for the addendum to stay cold, the user's call; the addendum waits for a later session), quote items, acceptance, applicability, the geographic boundary; maintenance
 goes to the oldest 4s (11-13, 11-13). Role vs classification and agreement terms rest.
 
-- [ ] Q1 · Ch 4 · addendum (2) · retest: the target on every row, the arc (Lácteos Prado, agreement 520)
+- [ ] Q1 · Ch 3 · product-to-product link + direction per type (3) · retest: from/to per type, the from date, one incompatibility row (Pinturas Alba)
 - [ ] Q2 · Ch 4 · quote item (3) · retest: terms on the quote or one item, the work-effort side (Talleres Vega)
 - [ ] Q3 · Ch 4 · acceptance (3) · retest: the quote binds the vendor, the line keeps its own quantity and price (Hotel Mirador)
 - [ ] Q4 · Ch 4 · agreement applicability (3) · retest: the product row per program, none = no limit, the ship-to walk (Harinas Lince)

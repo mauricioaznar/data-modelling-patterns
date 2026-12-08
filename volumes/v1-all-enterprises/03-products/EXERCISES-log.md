@@ -1432,6 +1432,21 @@ Scores: price components 2 → 3; feature prices stay at 2.
   price for its context, so a sum is meaningless) unsaid ~. Holds 4.
 
 ### 2026-12-07b: question round, pending (wording in `docs/round-2026-12-07b.md`; order in TODO)
+- **Q1 key (product-to-product link and direction per type, at 3; Pinturas Alba).** (a)
+  Three `product_association` rows, every one with **from_date 2027-06-01** (the date
+  missed three times in October; a row without it ✗), thru null. OBSOLESCENCE: from
+  **Mate 15 L** → to **Mate Plus 15 L** (old → new). SUBSTITUTE: from **Mate Plus 15 L**
+  (the one wanted) → to **Mate Plus 7.5 L**, **quantity 2** (on `quantity`, not
+  `quantity_used`, which is COMPONENT's). INCOMPATIBILITY: **one** row, Base X and Mate
+  Plus 15 L either way round. Features or columns on product instead of rows ✗. Type
+  names: not on practice.md's graded list (card 9 names them since 12-07); grade the shape,
+  and ask the user whether these names count. (b) A substitute is one-way: the row reads
+  "asked for *from*, offer *quantity* of *to*", and the shop may not offer it the other
+  way; an incompatibility is symmetric, so one row, and the check reads both columns.
+  Reversed, a request for Mate Plus 7.5 L would be offered two 15 L tins (30 L for 7.5),
+  and the real substitution disappears. A circular "that's what it means" ~ (the 10-20
+  miss). Full: (c) on 15 May none of the three rows is in force yet (from 1 Jun): Mate
+  15 L is sold as usual, no successor shown.
 - **Q6 key (inventory item, maintenance at 4; Electro Delta).** (a) Kettles: the Valencia
   row **updated** 25 → **20** in place; a **new** Castellón row, 5, NON_SERIALIZED, GOOD,
   product Hervi 2. TVs: **three rows**, one per serial, SERIALIZED, no quantity (or 1);

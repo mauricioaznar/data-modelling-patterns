@@ -2227,18 +2227,6 @@ Misunderstandings and reinforce attempts, oldest first.
 - 3 → 4.
 
 ### 2026-12-07b: question round, pending (wording in `docs/round-2026-12-07b.md`; order in TODO)
-- **Q1 key (addendum, at 2; Lácteos Prado, agreement 520).** (a) Two `addendum` rows. The
-  payment change: `agreement_item_id` = **clause 2**, `agreement_id` **null** (the arc: one
-  item), created **2027-05-10**, effective **2027-06-01**, text with the old value ("payment
-  within 60 days"; the new one passes too). The extension: `agreement_id` **520**, item
-  **null** (the whole agreement), created and effective **2027-06-20**, text "extended to
-  30 Jun 2028"; once in force the agreement's thru moves to **2028-07-01** (exclusive), the
-  row updated in place, not copied. The target named on each row is the retest: a row with
-  neither FK ✗ (third time). (b) The arc: both FKs say the change is to the whole agreement
-  AND to clause 2, so its scope can't be read; a "changes to agreement 520" list shows a
-  clause change as an agreement change; the data-quality query flags it (exactly one of
-  the two). "Redundant" alone ~; the scope ambiguity is the point. Full: (c) clause 2 reads
-  45 days (updated once in force, 1 Jun); the 60 days lives in the addendum's text.
 - **Q2 key (quote item: work effort, terms; Talleres Vega, request from Transportes Roca).**
   (a) Item 1: product = the brake pad set, quantity **40**, unit price **35**, product set
   and work effort null. Item 2: **work effort** = fitting the pads on Roca's 10 vans,
