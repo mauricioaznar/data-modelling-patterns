@@ -369,7 +369,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   the suggested price never enters. Yours: the order line's agreed price explained as the
   rule "still applying" on the order date. The line stores what was agreed
   (`order_item.unit_price`) and nothing reads the components again: delete the rule, or
-  haggle to 175, and the line keeps its own number.
+  haggle to 175, and the line keeps its own number. And the product and its feature
+  "priced separately" with no total given: the base's winner plus the feature's winner is
+  the price (360 + 70 = 430).
 - **D:** product and/or feature ← price_component → region / party type / category / quantity
   break / order value / sale type / organization (all optional), → currency; product | feature
   ← estimated_product_cost → cost_component_type, geographic boundary / organization (optional).
@@ -593,7 +595,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   pens for a blue need, recycled paper). A quote item without its quantity: the price list
   isn't an offer until it says how many. Yours: the pads line written with its quantity
   but not its price (€35), and the quote's terms given the quote's validity dates
-  (2026-12-07b): a quote term is a type and a value, no dates.
+  (2026-12-07b): a quote term is a type and a value, no dates. Quantities written 1 and 1
+  when the quote answers a request for 3 and 200: the offered quantity is the one quoted,
+  not a placeholder; and the items left untied to the request items they answer.
 - **D:** request ← request_item ← requirement_request → requirement; request ←
   responding_party → party, → contact_mechanism; request ← request_role → party; quote →
   party ×2 (issued by, given to); quote ← quote_item → product | work_effort (arc);
@@ -674,7 +678,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   non-performance penalty; an order placed before the agreement started counted as governed;
   terms written without what they sit on (the cap belongs on its clause); a term left out
   because no type fitted; the program's price component written without its value or
-  type (€14, BASE_PRICE, 2026-12-07b).
+  type (€14, BASE_PRICE, 2026-12-07b); a clause's term said to cover "the orders that
+  carry its items": a clause governs order lines, and one order may mix lines of two
+  clauses.
 - **D:** agreement_term → term_type (→ its kind), → agreement | agreement_item (arc);
   agreement_item ← agreement_pricing_program ← price_component (Ch 3's conditions: region,
   quantity break), its product inside the program's applicability; order_item ⇢

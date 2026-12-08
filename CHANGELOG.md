@@ -12,11 +12,26 @@ and any decisions made.
   move, quote quantities, role vs classification, agreement terms) and two maintenance
   (feature prices add on top, 11-13; the commitment, 11-14). Wording in
   `docs/round-2026-12-08.md`, keys in the Ch 2, Ch 3 and Ch 4 logs, order in TODO.
+- Round 2026-12-08 graded live, in order: addendum 2 → 3 (the target named on both rows,
+  cold, after two misses); inventory 3 → 4 (the move done); quote stays 3 (quantities 1
+  and 1 for 3 and 200, blame shared; thru inclusive, PRODUCT_QUOTE unnamed, no request item
+  links); role vs classification 3 → 4 (rows and tables); agreement terms 3 → 4 (what each
+  sits on); feature prices 4 → 3 (the totals and the add skipped); the commitment holds 4.
+- Distinctions: no new card; Traps on cards 8 (the total), 14 (quantities, request item
+  links) and 16 (a clause governs lines). Anki export regenerated.
+
+**Decisions**
+- The addendum stays 3, not 4, though the user asked: one cold fix after two misses, the
+  same call as agreement terms on 12-07. A score the user asks for would be written as the
+  user's call beside the evidence, never by deleting the evidence.
+- Q6's "price a Duo 150" read as the total, not an order: held at 3 under pushback.
 
 **Next**
 - Distinction cards D32 (who the quote binds) and D33 (product or work effort on a quote item); Traps added to cards 7, 14, 16 and D4. Re-import the Anki export.
-- Next round: the inventory move (update the old row, add the new one) back in the gap pool,
-  with the addendum's target, quote item quantities, role and classification rows.
+- Re-import the Anki export (cards 8, 14, 16 changed).
+- Next round: the addendum held for a 4, the quote's thru date, PRODUCT_QUOTE and request
+  item links, the feature price total; then the 3s left (applicability, quote item,
+  acceptance, the request type).
 
 ## 2026-12-07
 

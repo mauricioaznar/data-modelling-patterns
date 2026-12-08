@@ -191,7 +191,7 @@ classification and agreement terms (back from rest); maintenance goes to the old
 - [x] Q5 · Ch 4 · agreement terms (3) · retest: what each term sits on, the cap's own dates (Cementos Roca, agreement 905) · 3 → 4: every row names what it sits on, types and dates ✓ cold, (b) ✓; orders for lines ~
 - [x] Q6 · Ch 3 · feature prices add on top of the base · maintenance (last 4 on 11-13) (Colchones Vela) · 4 → 3: the four rows and HOTEL ✓ cold, applicability and the order line ✓; the totals (430, 490) and the add skipped ✗
 - [x] Q7 · Ch 4 · the commitment · maintenance (last 4 on 11-14) (Hospital Arce) · holds 4: three rows and the open 50 ✓ cold, (b) the quantity ✓; the two needs on one line not said, the order-level reason ~
-- [ ] Distinctions for the round (practice.md)
+- [x] Distinctions for the round (practice.md) · no new card: Traps on cards 8 (the total), 14 (quantities 1 and 1, request item links) and 16 (a clause governs lines)
 
 ## Question round 2026-12-07b (short)
 
