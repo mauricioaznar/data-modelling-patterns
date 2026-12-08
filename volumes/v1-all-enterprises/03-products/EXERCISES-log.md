@@ -1388,3 +1388,45 @@ Scores: price components 2 → 3; feature prices stay at 2.
   2028-01-01 (exclusive) and a STANDARD row from 2028-01-01 ✓. Why not edit: orders taken in
   2027 were made on the holder being optional, and that the rule changed is a business fact
   worth keeping ✓. Holds 4.
+
+### 2026-12-07: question round, pending (wording in `docs/round-2026-12-07.md`; order in TODO)
+- **Q6 key (feature interaction, maintenance, at 4, last 2026-11-11; Bicis Ribera).** (a)
+  Three `product_feature_interaction` rows: `DEPENDENCY`, feature 750 Wh battery, factor
+  reinforced frame, product Ribera E2 (read: choosing the battery needs the frame; reversed
+  ✗). `INCOMPATIBILITY`, 750 Wh battery and child seat, product E2, **one row**, either
+  order (two mirrored rows ~). `DEPENDENCY`, dynamo light → hub dynamo, **product null**.
+  The type name matters for the two values here (INCOMPATIBILITY said as "clash" twice
+  before: name it). (b) Rows, not code: the rule is a business fact that changes (a new
+  battery, a new seat) without a release; every screen, import and check reads the same
+  rows; a data-quality query can test past orders against them. The dynamo row has no
+  product: the rule holds for every product; the E2 rows are scoped to the E2. Full: (c)
+  applicability says whether a feature is offered on a product (STANDARD, OPTIONAL,
+  REQUIRED, SELECTABLE…), alone; "can't go with the battery" is a rule between two
+  features, so it's an interaction, and "not available" would remove the seat from every
+  E2, battery or not (layers mixed).
+- **Q7 key (base prices compete, maintenance, at 4, last 2026-11-11; Patines Sur).** (a)
+  Escuela Bahía (Cádiz, 12 pairs): **€100** (the row with both conditions). Lucía (Sevilla,
+  1 pair): **€110**. Escuela Norte (Bilbao, 15 pairs): **€105**. (b) Four BASE_PRICE
+  components match Bahía's order; base prices **compete** and the **most specific** (the
+  most conditions met) wins, so one is chosen, not added (discounts and surcharges add on
+  top, a base price doesn't). Why: each base price is a full price for a context, so
+  summing them prices one pair at €435; empty conditions = any, so "anyone" matches
+  everyone and only wins when nothing narrower does. A tie between equally specific rows is
+  a data problem (not in this scenario). Full: (c) 12 × (100 + 8) = **€1,296**: the feature
+  price adds on top of the chosen base.
+
+### 2026-12-07: round 2026-12-07 Q6, feature interaction maintenance (Bicis Ribera; key above)
+- (a) DEPENDENCY 750 Wh battery → reinforced frame on the E2, direction noted ✓; battery
+  vs child seat on the E2, either order ✓, typed "clashing" (INCOMPATIBILITY, third time);
+  DEPENDENCY dynamo light → hub dynamo, product null ✓.
+- (b) Rows: no programmer, a screen updates them, faster; likened to identification codes
+  as rows ✓. "The rules carry effectivity dates" ✗: product_feature_interaction has none.
+  Null product = every product, scoped only when needed ✓.
+- Names: asked (practice.md), the user: they count, but card 6 taught "needing or
+  clashing", so the slip is the card’s; hold 4 this time. Card 6 now names DEPENDENCY and
+  INCOMPATIBILITY; practice.md lists the two as graded. Holds 4.
+
+### 2026-12-07: round 2026-12-07 Q7, base prices maintenance (Patines Sur; key above)
+- (a) Bahía 100, Lucía 110, Norte 105 ✓ cold (asked where Andalucía is first: geography,
+  given). (b) The most specific base wins, only one picked ✓; the why (each base is a full
+  price for its context, so a sum is meaningless) unsaid ~. Holds 4.

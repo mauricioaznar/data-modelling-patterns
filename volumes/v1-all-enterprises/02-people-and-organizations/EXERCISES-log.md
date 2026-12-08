@@ -1087,3 +1087,37 @@ Misunderstandings and reinforce attempts, oldest first.
   addresses ✓ cold. Why link the address to Las Rozas too: not answered ✗ (28230 sits in
   two towns, so going up from the code says "Las Rozas or Majadahonda"; only the direct
   link says which), consistent with (a). Geographic boundary 0 → 3.
+
+### 2026-12-07: question round, pending (wording in `docs/round-2026-12-07.md`; order in TODO)
+- **Q1 key (role vs classification, at 3; Imprenta Nube, Papelería Sol).** (a)
+  Classifications: woman-owned and small. Roles: supplier and distributor. One
+  `party_classification` row, e.g. Sol → `WOMAN_OWNED` (a `party_type` row, under
+  MINORITY), from 2019-01-01 (any start in 2019 passes), thru null; or `SIZE_SMALL`. One
+  `party_role` row, e.g. Sol → `SUPPLIER` from 2027-03-01, or `DISTRIBUTOR` from
+  2027-09-01 (thru null). A role written as a classification, or the reverse ✗; free text
+  where the type row belongs ✗. Bonus ✓: the relationship rows (a supplier relationship
+  from Sol's SUPPLIER role to our INTERNAL_ORGANIZATION role, a distribution channel one
+  from DISTRIBUTOR), not asked. (b) The test: a role is something the party does **toward
+  another party** (it supplies *us*, distributes *for us*), so it can be one end of a party
+  relationship and take part in transactions; a classification describes the party on its
+  own and **points to no one** (woman-owned is true whoever deals with Sol). What breaks:
+  SUPPLIER as a classification can't be an end of a relationship (from and to are role
+  rows), so "who supplies whom, since when, at what priority" has nowhere to live, and the
+  rules that need a standing role (a purchase order needs a SUPPLIER) can't find it;
+  WOMAN_OWNED as a role would need a counterparty it doesn't have. Any one concrete break
+  with the reason ✓. Full: (c) Sol's DISTRIBUTOR role, our INTERNAL_ORGANIZATION role and a
+  `party_relationship` (DISTRIBUTION_CHANNEL type) from 2027-09-01 between the two role
+  rows; the relationship is the row that points at another party (Galicia, if kept, a
+  geographic note or a later concern, not a role).
+
+### 2026-12-07: round 2026-12-07 Q1, role vs classification retest (Imprenta Nube; key above)
+- (a) Sorted right: woman-owned and small business classifications, supplier and
+  distributor the other kind ✓ cold. The other kind called "party type": in the model
+  `party_type` is the classification list and `role_type` the roles ✗ (said the opposite
+  of what was meant). No rows written (party, type, dates; the dates were given) ✗.
+- (b) Test: "independent of our business or given with respect to what we do" ~, close to
+  the key (a role faces another party) but tied to us, not to any counterparty; the
+  relationship ends (from and to are role rows) not named. What breaks: rules hang on the
+  role (supplier, sales orders), so moving SUPPLIER to a classification breaks them ✓; the
+  woman-owned-as-role half muddled ~.
+- Stays 3.

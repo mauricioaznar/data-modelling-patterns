@@ -2126,3 +2126,102 @@ Misunderstandings and reinforce attempts, oldest first.
   agreement and the order, each applicability kind set or no limit ✓ cold; the line stores
   the program that priced it, no agreement key on the order ✓. The line's own unit price
   (the snapshot of what was charged) not named ~. Agreement to order 0 → 3.
+
+### 2026-12-07: question round, pending (wording in `docs/round-2026-12-07.md`; order in TODO)
+- **Q2 key (one order for both directions, at 3; Ferretería Alba).** (a) Any two, each
+  concrete: every child doubles (lines, order roles, line roles, contact mechanisms,
+  statuses, terms, adjustments: two of each, kept in step by hand); everything that points
+  at an order or a line later (shipments, invoices, the sales-line-to-purchase-line item
+  association, requirement commitments, quote acceptance) needs two FKs or an arc; "all our
+  orders" queries become unions; a rule fixed in one copy drifts from the other. "More
+  tables" alone ~. (b) One `order` supertype with an **order kind** (SALES or PURCHASE, a
+  discriminator on the supertype) and `sales_order` / `purchase_order` subtypes sharing its
+  key, for what differs; one `order_item` (with its own subtypes as drawn), and every child
+  table hangs on `order` / `order_item` once. The kind not stated ✗ (the 10-24 miss). Full:
+  (c) the colleague's design lets a plain FK say "a sales line only"; with one table that
+  rule (a sales line filled by purchase lines, a SUPPLIER only on a purchase) becomes a
+  check on the kind or a data-quality query.
+- **Q3 key (addendum, at 2; Cafés Molino, agreement 310).** (a) Two `addendum` rows. The
+  delivery change: `agreement_item_id` = clause 2, `agreement_id` **null** (the arc: one
+  item), created **2027-03-14**, effective **2027-04-01**, text holding the **old value** ("delivery within 5 days"; the 12-04 decision: the old value lives in the
+  addendum, the item updated once in force; the new value passes too).
+  The early end: `agreement_id` 310, item **null** (the whole agreement), created
+  **2027-09-02**, effective **null** (a draft: Brasa hasn't signed; point 27), text "ends
+  30 Sep 2027". Both FKs set "to be safe" ✗; created and effective swapped or merged ✗
+  (the 12-03b miss). Bonus ✓: the clause 2 term row (DELIVERY_WITHIN_DAYS 5) closed
+  2027-04-01 and a new one (3) from 2027-04-01, not asked. (b) **31 Dec 2027** (stored as
+  thru 2028-01-01, exclusive; "31 Dec" passes): the agreement row is untouched, because
+  the early end has no effective date, so it isn't in force; the agreement changes only
+  when an addendum takes effect. "30 Sep" ✗; copying the agreement row ✗✗ (the 12-03b
+  miss). Full: (c) a copied agreement loses its identity (orders, applicability and terms
+  pointing at 310 now point at the wrong row or must be moved), the history of what was
+  signed when, and the draft becomes fact before anyone agreed.
+- **Q4 key (agreement terms, at 2; Envases Lumen, agreement 470).** (a) Three
+  `agreement_term` rows. The rebate: `YEAR_END_REBATE_PCT` (an **INCENTIVE**), on agreement
+  470, value 3, 2027-01-01 thru 2028-01-01 (or thru null, inside the agreement). The cap:
+  `QUANTITY_NOT_TO_EXCEED` (a **THRESHOLD**), on **clause 1** (item, agreement null), value
+  50000, from **2027-01-01 thru 2027-04-01** (exclusive): its **own** dates, not the
+  agreement's (the 12-03b miss). The audit: no type fits, so **a new `term_type` row** (e.g.
+  `AUDIT_PER_YEAR` under LEGAL_TERM or OTHER_AGREEMENT_TERM; either passes) on agreement 470,
+  value 1, dated with the agreement; leaving it out ✗ (the 12-03b miss), free text ✗.
+  Rebate typed a penalty ✗ (the 12-03b miss). (b) **Not broken**: a threshold is cumulative
+  across every line the item governs, **within the term's dates**; only February's 30,000
+  falls inside 1 Jan–31 Mar, and April's order is after the cap stopped counting (its thru
+  date). Adding 60,000 and calling it broken ✗. Full: (c) `EXCLUSIVE_SUPPLIER` is the wrong
+  way round (that binds the customer); none fits "we won't sell to Lago", so a new LEGAL
+  type (e.g. NO_SALE_TO_NAMED_COMPETITOR) on clause 1 or the agreement, dated with it; the
+  rival named in the text or a future link, not as a value.
+- **Q5 key (quotes, at 3; Muebles Roble, Hostal Brisa).** (a) `quote`: type
+  **PRODUCT_QUOTE** (by name: the 12-03 retest; "quote for product" ~), issued by **us**
+  (Muebles Roble), given to **Hostal Brisa** (the receiver written as us ✗, the 12-03
+  slip), issue 2027-02-03, valid from 2027-02-03, valid thru **2027-03-04** (exclusive).
+  Two `quote_item` rows: Nogal chair, **quantity 20**, €80; Nogal table, **quantity 5**,
+  €300; each tied to its request item (bonus ✓). The price as a quote column ✗. (b)
+  **PROPOSAL**. The two have the same shape; the difference is who chose what goes on the
+  lines: a product quote prices the products the customer listed, a proposal answers with
+  our own approach (and price) to a need they described. "Proposal = services, product
+  quote = goods" ✗ (a proposal can be all goods). Full: (c) an `order_item` for 18 Nogal
+  chairs at €80 with `quote_item_id` → the chair item, accepted within the validity
+  (20 Feb ✓); the line keeps its own quantity (18, not 20) and its own unit price (the
+  snapshot), which may differ from the quote's.
+
+### 2026-12-07: round 2026-12-07 Q3, addendum retest (Cafés Molino; key above)
+- (a) Two rows: created 2027-03-14, effective 2027-04-01 ✓; created 2027-09-02, effective
+  null because unsigned ✓ (a draft, cold). Text as the old value ("delivery within 5 days",
+  "thru 31 Dec 27") ✓, the 12-04 decision; the key had said the new value, my slip, fixed.
+  Neither row names what it modifies: no `agreement_item_id` (clause 2) on #1, no
+  `agreement_id` (310) on #2 ✗, the arc missed a second time (12-03b too).
+- (b) 31 Dec 2027 because no one signed ✓ cold; unprompted: the change applies to the
+  clause only once its effective date comes ✓. The copy-the-agreement ✗✗ of 12-03b gone.
+- Addendum stays 2: effectivity and drafts now cold, the arc still missing.
+
+### 2026-12-07: round 2026-12-07 Q4, agreement terms retest (Envases Lumen; key above)
+- (a) Rebate: YEAR_END_REBATE_PCT under INCENTIVE, 3, 2027-01-01 thru 2028-01-01 ✓. Cap:
+  QUANTITY_NOT_TO_EXCEED under THRESHOLD, 50,000, from 2027-01-01, thru written 2028-04-01
+  (a slip for 2027-04-01: (b) reads the quarter right) ~. Audit: a new type, "annual
+  audit", value null (the type says it all) ✓, filed under FINANCIAL ~ (no money in an
+  audit right: LEGAL or OTHER), thru null ~. None of the three says what it sits on: the
+  cap belongs on clause 1, the other two on agreement 470 ✗ (asked for in the question).
+- (b) Not broken: April falls outside the cap’s 1 Jan–31 Mar ✓ cold.
+- The user: the audit was unfair, no card covers it. Answered: the test was making a new
+  type when none fits (passed); card 16 lacks that line, to add with the round’s
+  distinctions. Agreement terms 2 → 3.
+
+### 2026-12-07: round 2026-12-07 Q5, quotes retest (Muebles Roble; key above)
+- (a) PRODUCT_QUOTE ✓ by name, issued by us, given to Hostal Brisa ✓ (the 12-03 receiver
+  slip fixed), valid from 2027-02-03 ✓ (written "3feb37", a typo), thru 2027-03-03 for an
+  inclusive 3 Mar ~ (2027-03-04 exclusive). One item: Nogal chair at €300 (the tables’
+  price) answering request item 1 ✓ for the link; the table item missing, no quantity on
+  either ✗ (quantity missed on 12-03 too).
+- (b) PROPOSAL; they describe the need, we choose the approach and the lines (product or
+  work); a product quote when they name the products ✓ cold.
+- Quotes stay 3: the type and the receiver fixed, the item still without its quantity.
+
+### 2026-12-07: round 2026-12-07 Q2, one order for both directions retest (Ferretería Alba; key above)
+- (a) Everything that links to an order (adjustments, quotes, requirements…) needs its
+  link twice ✓; a change to one mechanism made on both ✓. Agreements listed among them ~
+  (no key joins an order to an agreement: the view would need both tables, same cost).
+- (b) order, order_item, statuses, terms, item terms once; sale or purchase on the order
+  kind ✓ cold (the 10-24 miss fixed). Subtypes unnamed, fine: none have attributes in 4.2
+  (the key over-asked; fixed).
+- 3 → 4.

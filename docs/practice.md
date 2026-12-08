@@ -106,7 +106,8 @@ of the chapter's `EXERCISES.md`.
   call, 2026-12-02): the agreement types (SALES, PURCHASE under PRODUCT; EMPLOYMENT; OTHER
   over PARTNERSHIP, DISTRIBUTION), the agreement role types (SUPPLIER, CUSTOMER, EMPLOYER,
   EMPLOYEE, PARTNER, DISTRIBUTOR, SIGNATORY) and the agreement item types (SECTION,
-  PRICING_PROGRAM, EXHIBIT, SUB_AGREEMENT). A name that means something else is then a real mistake. Where the values
+  PRICING_PROGRAM, EXHIBIT, SUB_AGREEMENT). The product feature interaction types count too (the
+  user's call, 2026-12-07): DEPENDENCY and INCOMPATIBILITY, not "needing" or "clashing". A name that means something else is then a real mistake. Where the values
   are only a lookup list, the shape is graded and the name is not: so far the
   communication event purpose types (a purpose row pointing at a type passes, whatever it's
   called) and every status (the user's call, 2026-12-02: a status present, on the right

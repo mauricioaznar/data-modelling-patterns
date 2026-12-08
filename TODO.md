@@ -174,6 +174,24 @@ trackers as usual, then tick here. Gaps: 12-02's misses; maintenance goes to the
 - [x] After the round (the user's call): card 7's mantra to carry the stock row's kind (serialized or not) and status (good…), left off on 12-02 and 12-03 · done: "physical stock, serialized or not, in a status, in one place"
 - [ ] Not tested this round: the request type alone (3; named inside Q1's b)
 
+## Question round 2026-12-07 (short)
+
+Scope cards 1–16 (the user’s call). All seven are in [docs/round-2026-12-07.md](docs/round-2026-12-07.md),
+short versions first, with no keys. The keys are in the Ch 2 (Q1), Ch 4 (Q2–Q5) and Ch 3
+(Q6–Q7) logs under "2026-12-07: question round, pending": **don’t open them before
+grading**. Read each answer back, grade, log and update the trackers, then tick here. Gaps:
+12-03b’s two rows at 2, the quote type, two rows at 3 since October; maintenance goes to the
+oldest 4s (11-11, 11-11). Asked in the user’s order: Q3, Q4, Q5, Q1, Q2, Q6, Q7.
+
+- [x] Q1 · Ch 2 · role vs classification (3) · retest: classification points to no one, a role faces another party (Imprenta Nube, Papelería Sol) · stays 3: the sort ✓ cold, the rules that hang on a role ✓; roles called "party type" ✗, no rows ✗, the test tied to us ~
+- [x] Q2 · Ch 4 · one order for both directions (3) · retest: the doubled children, the order kind on the supertype (Ferretería Alba) · 3 → 4: the doubled links and doubled changes, the order kind ✓ cold
+- [x] Q3 · Ch 4 · addendum (2) · retest: the arc, created vs effective, no effective date = a draft, the agreement row untouched (Cafés Molino, agreement 310) · stays 2: dates, draft, old value, (b) ✓ cold; neither row names clause 2 or agreement 310 ✗ (second time)
+- [x] Q4 · Ch 4 · agreement terms (2) · retest: the cap’s own dates, rebate an incentive, a missing type a new lookup row (Envases Lumen, agreement 470) · 2 → 3: the three 12-03b misses fixed cold, (b) ✓; no row says what it sits on ✗, audit under FINANCIAL ~, cap thru year slip. Card 16: add "no type fits → a new term_type row" to the key with the distinctions
+- [x] Q5 · Ch 4 · quotes (3) · retest: PRODUCT_QUOTE by name, the receiver the other party, quantity on the item, PROPOSAL vs PRODUCT_QUOTE (Muebles Roble, Hostal Brisa) · stays 3: PRODUCT_QUOTE, issuer and receiver, (b) ✓ cold; one item, no quantity ✗ (second time), the tables missing, thru not exclusive ~
+- [x] Q6 · Ch 3 · feature interaction · maintenance (last 4 on 11-11) (Bicis Ribera, E2) · holds 4: rows, direction, null product, the why ✓ cold; "clashing" for INCOMPATIBILITY (card 6 taught it: card fixed, names count from now); no dates on the table ✗
+- [x] Q7 · Ch 3 · base prices compete, most specific wins · maintenance (last 4 on 11-11) (Patines Sur, Rueda 80) · holds 4: 100, 110, 105 and most specific wins ✓ cold; the why thin ~
+- [x] Distinctions for the round (practice.md) · no new card: Traps on cards 14 (quote item quantity), 15 (the addendum's target, twice), 16 (terms without what they sit on; no type fits → add one, also in the key) and D14 (roles labelled party type); cards 6 and 9 name their type rows
+
 ## Question round 2026-12-03b (short, cold)
 
 The second round of the day, at the user's request: seven first tries on rows never graded,
