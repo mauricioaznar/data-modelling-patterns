@@ -184,7 +184,7 @@ Gaps: the addendum (2), the inventory move (12-07b's miss), quote quantities, ro
 classification and agreement terms (back from rest); maintenance goes to the oldest 4s
 (11-13, 11-14).
 
-- [ ] Q1 · Ch 4 · addendum (2) · retest: the target on each row (clause or agreement), a draft has no effective date (Lácteos Brisa, agreement 820)
+- [x] Q1 · Ch 4 · addendum (2) · retest: the target on each row (clause or agreement), a draft has no effective date (Lácteos Brisa, agreement 820) · 2 → 3: both targets named ✓ cold (missed twice before), draft and dates ✓, the new price component unasked ✓; the text old value only ~
 - [ ] Q2 · Ch 3 · inventory item (3) · retest: the move (update the old row, a new one at the new place), one status per row (Vivero Lirio)
 - [ ] Q3 · Ch 4 · quote (3) · retest: quantity on every item, PRODUCT_QUOTE, valid thru exclusive (Rótulos Faro)
 - [ ] Q4 · Ch 2 · role vs classification (3) · retest: four rows with their tables (party_role / party_classification), the test (Editorial Pino)

@@ -2338,3 +2338,15 @@ Misunderstandings and reinforce attempts, oldest first.
   and a need is filled by two lines: many to many, and each pairing has its own quantity;
   one requirement id on the line can't hold either. Full: (c) R-12 would reach 500 for a
   need of 400: the data-quality check (sum of commitments ≤ the need's quantity) flags it.
+
+### 2026-12-08: round 2026-12-08 Q1, addendum retest (Lácteos Brisa; key above)
+- Answer: row 1 "to item #3 (clause)", created 10 May 27, effective 1 Jun 27, old value
+  "natural yogurt 0.4 a pot"; the change also makes a new price component on the pricing
+  program, copied from the old one with the new from date, thru null and the new price,
+  the old row's thru set. Row 2 "to the agreement (whole)", created 20 May, effective null,
+  old value "valid thru 31dec27". (b) ends 31 Dec 27: row 2 is a draft; only once signed
+  (an effective date) does the extension apply and the thru date change.
+- Grade: the target on both rows ✓ cold (missed 12-03b and 12-07), dates and the draft ✓,
+  (b) ✓, the price component move ✓ unasked. ~: the text keeps only the old value (the
+  new one lives elsewhere, so it passes; "0.40 → 0.38" reads better); row 2 says "the
+  agreement" without 820. **2 → 3** (fixed cold once; 4 when it holds next round).
