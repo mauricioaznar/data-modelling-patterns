@@ -1525,3 +1525,13 @@ Scores: price components 2 → 3; feature prices stay at 2.
   **added** on top of the base's winner. Full: (c) one combined row duplicates both facts;
   a change to the topper's hotel price must be found and edited in every combination row,
   and the base's own changes too; the components are the facts, the total is computed.
+
+### 2026-12-08: round 2026-12-08 Q2, inventory item, the move (Vivero Lirio; key above)
+- Answer: before, Terra 20 L, 60, Zaragoza, container null, GOOD, NON_SERIALIZED. After:
+  Zaragoza 41 GOOD; Huesca 15 GOOD; Zaragoza 4 "damaged (not available for sale)"; all
+  NON_SERIALIZED, container null, no dates. (b) One status column: a row describes one set
+  of products alike; a different status, place or product needs its own row ("a row can
+  describe two statuses" read as can't, a slip).
+- Grade: the move ✓ cold (12-07b skipped it), three rows right, no dates, the arc ✓,
+  status per row ✓, (b) ✓. ~: before/after lists don't say the 41 row is the old one
+  updated (the shape implies it). **3 → 4.**
