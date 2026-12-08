@@ -1535,3 +1535,13 @@ Scores: price components 2 → 3; feature prices stay at 2.
 - Grade: the move ✓ cold (12-07b skipped it), three rows right, no dates, the arc ✓,
   status per row ✓, (b) ✓. ~: before/after lists don't say the 41 row is the old one
   updated (the shape implies it). **3 → 4.**
+
+### 2026-12-08: round 2026-12-08 Q6, feature prices add on top, maintenance (Colchones Vela; key above)
+- Answer: price components (dates carried, not given): Duo 150, base, 400, party type
+  null; Duo 150, base, 360, HOTEL; feature topper, base, 90, null; feature topper, base,
+  70, HOTEL. The feature linked to the product through feature applicability, OPTIONAL.
+  (b) Product and feature are separate things priced separately: a rule through the
+  applicability, a fact on the order through an item pointing at the item.
+- Grade: the rows ✓ cold, HOTEL as the condition ✓, the neighbourhood ✓ unasked. ✗: no
+  totals (430 for a hotel, 490 private) and "added on top" never said: the half of the
+  question that shows the row's concept skipped (like 12-07b's kettle move). **4 → 3.**

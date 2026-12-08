@@ -189,7 +189,7 @@ classification and agreement terms (back from rest); maintenance goes to the old
 - [x] Q3 · Ch 4 · quote (3) · retest: quantity on every item, PRODUCT_QUOTE, valid thru exclusive (Rótulos Faro) · stays 3: the quantity column and its why ✓ cold; 1 and 1 for 3 and 200 ✗ (blame shared), thru inclusive ~, PRODUCT_QUOTE unnamed ~, no request item links ~
 - [x] Q4 · Ch 2 · role vs classification (3) · retest: four rows with their tables (party_role / party_classification), the test (Editorial Pino) · 3 → 4: rows, tables and dates ✓ cold, (b) ✓; the party not written on each row ~
 - [x] Q5 · Ch 4 · agreement terms (3) · retest: what each term sits on, the cap's own dates (Cementos Roca, agreement 905) · 3 → 4: every row names what it sits on, types and dates ✓ cold, (b) ✓; orders for lines ~
-- [ ] Q6 · Ch 3 · feature prices add on top of the base · maintenance (last 4 on 11-13) (Colchones Vela)
+- [x] Q6 · Ch 3 · feature prices add on top of the base · maintenance (last 4 on 11-13) (Colchones Vela) · 4 → 3: the four rows and HOTEL ✓ cold, applicability and the order line ✓; the totals (430, 490) and the add skipped ✗
 - [ ] Q7 · Ch 4 · the commitment · maintenance (last 4 on 11-14) (Hospital Arce)
 - [ ] Distinctions for the round (practice.md)
 
