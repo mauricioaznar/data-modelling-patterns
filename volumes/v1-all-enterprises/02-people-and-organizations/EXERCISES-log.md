@@ -1133,3 +1133,15 @@ Misunderstandings and reinforce attempts, oldest first.
   customers in Robledo") is wrong or double-counted. Full: (c) every address with a
   boundary whose ancestors (the recursive view) include Málaga, one row per address
   (distinct, since it reaches Málaga by two paths).
+
+### 2026-12-07: round 2026-12-07b Q5, geographic boundary retest (Mensajería Rayo; key above)
+- (a) Four boundaries typed (29630 postal code, Villanueva and Robledo towns, Málaga
+  province) ✓; the address linked to 29630 and directly to Robledo ✓ cold (the 12-03b
+  miss fixed). The `geographic_boundary_association` rows (towns inside Málaga, 29630
+  inside both towns) not written ~, only implied in (b); the question said "boundary rows",
+  which could read as the boundaries only, so the blame is shared.
+- (b) From the code alone, the walk can't tell which town the address is in; the direct
+  link settles it ✓. The harm stated as "can't tell", not as a concrete consequence (a
+  town's delivery zone, tax or customer count wrong or doubled) ~.
+- 3 → 4.
+
