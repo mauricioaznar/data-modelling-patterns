@@ -3,6 +3,17 @@
 One entry per working session, newest first. Each entry covers what was studied, what was built,
 and any decisions made.
 
+## 2026-12-08
+
+**Built**
+- Round 2026-12-07b finished: Q6 inventory item 4 → 3 (the kettle move skipped: no update
+  25 → 20, no Castellón row; the damage on the wrong TV); Q7 good/service holds 4.
+
+**Next**
+- Distinction cards for the round's mix-ups (pending the user's pick).
+- Next round: the inventory move (update the old row, add the new one) back in the gap pool,
+  with the addendum's target, quote item quantities, role and classification rows.
+
 ## 2026-12-07
 
 **Built**
