@@ -185,7 +185,7 @@ for the addendum to stay cold, the user's call; the addendum waits for a later s
 goes to the oldest 4s (11-13, 11-13). Role vs classification and agreement terms rest.
 
 - [x] Q1 · Ch 3 · product-to-product link + direction per type (3) · retest: from/to per type, the from date, one incompatibility row (Pinturas Alba) · 3 → 4 (both rows): three rows, directions, quantity 2, the from date on each ✓ cold; (b) the reversed reading concrete ✓, the one-way rule apart from the quantity ~
-- [ ] Q2 · Ch 4 · quote item (3) · retest: terms on the quote or one item, the work-effort side (Talleres Vega)
+- [x] Q2 · Ch 4 · quote item (3) · retest: terms on the quote or one item, the work-effort side (Talleres Vega) · stays 3: terms placed right and why ✓, work effort named ✓; the why of the arc missing, terms dated with the validity ✗, €35 slip
 - [ ] Q3 · Ch 4 · acceptance (3) · retest: the quote binds the vendor, the line keeps its own quantity and price (Hotel Mirador)
 - [ ] Q4 · Ch 4 · agreement applicability (3) · retest: the product row per program, none = no limit, the ship-to walk (Harinas Lince)
 - [ ] Q5 · Ch 2 · geographic boundary (3) · retest: the direct town link when a postal code crosses towns (Mensajería Rayo)

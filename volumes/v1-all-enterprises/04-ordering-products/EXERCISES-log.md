@@ -2264,3 +2264,16 @@ Misunderstandings and reinforce attempts, oldest first.
   prices the line, and the line stores the program. Missing the ship-to walk ~. Full: (c)
   the clause stops saying what it covers: the program could no longer be shown without
   reading its price components, and a non-price clause has none to read.
+
+### 2026-12-07: round 2026-12-07b Q2, quote items and terms (Talleres Vega; key above)
+- (a) Terms: PAYMENT_DUE_DAYS 30 on the quote ✓, WARRANTY_MONTHS 24 on the pads item ✓;
+  both given from 5 Mar thru 5 Apr ✗: `quote_term` carries no dates, the validity sits on
+  the quote, and a 24-month warranty can't end on 5 Apr (its clock starts at delivery).
+  Items: pads quantity 40, the €35 left out (slip ~); fitting €600, quantity 1 ✓.
+- (b) Warranty on the item because on the quote it would cover the fitting job ✓ cold.
+  Fitting a work effort, pads a product ✓ named; why they differ not given ✗ (a one-off job
+  for Roca's vans, planned and priced as a whole, vs a catalogue product with its own price
+  and stock). The user asked for (b) to be reworded: "points at" was vague (Claude's
+  wording); the reworded version asked the why explicitly.
+- Stays 3.
+
