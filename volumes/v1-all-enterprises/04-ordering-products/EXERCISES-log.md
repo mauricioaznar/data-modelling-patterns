@@ -2287,3 +2287,14 @@ Misunderstandings and reinforce attempts, oldest first.
   answered ✗. Wording: "pacted" for "agreed".
 - Stays 3.
 
+### 2026-12-07: round 2026-12-07b Q4, agreement applicability (Harinas Lince; key above)
+- (a) Clause 1: geographical applicability → Murcia ✓, product applicability → bread flour
+  ✓ cold (the 12-03b watch item fixed); a price component on the pricing program ✓, but
+  its value (€14) and type (BASE_PRICE) and product not written ~ (second values slip of
+  the day, after Q2's €35). Clause 2: no applicability rows = no limit ✓.
+- (b) The view matches the zone and the product and suggests, not enforces ✓. Not said ✗:
+  which order fact the zone is matched against (the line's ship-to address, Cartagena,
+  walked up the boundaries to Murcia, at any depth); Grupo Sur in the CUSTOMER role on 610
+  (the placer or bill-to); the order date inside 610's dates. Half the walk.
+- Stays 3.
+
