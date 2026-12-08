@@ -2374,3 +2374,12 @@ Misunderstandings and reinforce attempts, oldest first.
 - Grade: what each sits on ✓ on every row (the 12-07 miss), types and dates ✓, the cap's
   own half-year ✓, exclusive thru ✓, (b) ✓ cold. ~: "orders that carry the items" for
   the lines clause 1 governs; the billing aside muddles it. **3 → 4.**
+
+### 2026-12-08: round 2026-12-08 Q7, the commitment, maintenance (Hospital Arce; key above)
+- Answer: commitments: PO 610 line 1 → R-12, 250; PO 615 line 2 → R-12, 150; PO 615 line
+  2 → R-14, 150. Only 50 open, on R-14. (b) An order carries several items, so we couldn't
+  tell which item is committed; and we couldn't tell how much is committed.
+- Grade: rows per line with quantities ✓ cold, open amounts ✓ (R-12 full implied), (b)
+  the quantity ✓. ~: the first reason answers "why not on the order", not "why not a
+  column on the line"; the line serving two needs (R-12 and R-14, so one id can't hold
+  both) not said. **Holds 4.**
