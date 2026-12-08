@@ -174,6 +174,25 @@ trackers as usual, then tick here. Gaps: 12-02's misses; maintenance goes to the
 - [x] After the round (the user's call): card 7's mantra to carry the stock row's kind (serialized or not) and status (good…), left off on 12-02 and 12-03 · done: "physical stock, serialized or not, in a status, in one place"
 - [ ] Not tested this round: the request type alone (3; named inside Q1's b)
 
+## Question round 2026-12-08 (short)
+
+Scope cards 1–16. All seven are in [docs/round-2026-12-08.md](docs/round-2026-12-08.md),
+short versions first, with no keys. The keys are in the Ch 4 (Q1, Q3, Q5, Q7), Ch 3 (Q2,
+Q6) and Ch 2 (Q4) logs under "2026-12-08: question round, pending": **don't open them
+before grading**. Read each answer back, grade, log and update the trackers, then tick here.
+Gaps: the addendum (2), the inventory move (12-07b's miss), quote quantities, role vs
+classification and agreement terms (back from rest); maintenance goes to the oldest 4s
+(11-13, 11-14).
+
+- [ ] Q1 · Ch 4 · addendum (2) · retest: the target on each row (clause or agreement), a draft has no effective date (Lácteos Brisa, agreement 820)
+- [ ] Q2 · Ch 3 · inventory item (3) · retest: the move (update the old row, a new one at the new place), one status per row (Vivero Lirio)
+- [ ] Q3 · Ch 4 · quote (3) · retest: quantity on every item, PRODUCT_QUOTE, valid thru exclusive (Rótulos Faro)
+- [ ] Q4 · Ch 2 · role vs classification (3) · retest: four rows with their tables (party_role / party_classification), the test (Editorial Pino)
+- [ ] Q5 · Ch 4 · agreement terms (3) · retest: what each term sits on, the cap's own dates (Cementos Roca, agreement 905)
+- [ ] Q6 · Ch 3 · feature prices add on top of the base · maintenance (last 4 on 11-13) (Colchones Vela)
+- [ ] Q7 · Ch 4 · the commitment · maintenance (last 4 on 11-14) (Hospital Arce)
+- [ ] Distinctions for the round (practice.md)
+
 ## Question round 2026-12-07b (short)
 
 Second round of the day, a new session; scope cards 1–16. All seven are in
@@ -191,7 +210,7 @@ goes to the oldest 4s (11-13, 11-13). Role vs classification and agreement terms
 - [x] Q5 · Ch 2 · geographic boundary (3) · retest: the direct town link when a postal code crosses towns (Mensajería Rayo) · 3 → 4: the direct Robledo link and why ✓ cold; association rows only implied (shared blame)
 - [x] Q6 · Ch 3 · inventory item · maintenance (last 4 on 11-13) (Electro Delta) · 4 → 3: TV rows per serial and status in place ✓; the kettle move skipped (no 20, no Castellón row) ✗, damage on the wrong TV; (b) stale links ✓, history in the movements ~
 - [x] Q7 · Ch 3 · product good/service · maintenance (last 4 on 11-13) (Cerrajería Llave) · holds 4: good, asset, feature ✓ cold; the call-out a service once the word was explained (shared blame); (b) "we don't sell it" ✓, "count" as a product test ~
-- [ ] Distinctions for the round (practice.md)
+- [x] Distinctions for the round (practice.md) · D32 (who the quote binds), D33 (product or work effort on a quote item); Traps on cards 7, 14, 16 and D4
 
 ## Question round 2026-12-07 (short)
 

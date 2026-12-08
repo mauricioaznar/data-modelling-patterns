@@ -8,6 +8,10 @@ and any decisions made.
 **Built**
 - Round 2026-12-07b finished: Q6 inventory item 4 → 3 (the kettle move skipped: no update
   25 → 20, no Castellón row; the damage on the wrong TV); Q7 good/service holds 4.
+- Round 2026-12-08 written (short, scope cards 1–16): five gaps (addendum, the inventory
+  move, quote quantities, role vs classification, agreement terms) and two maintenance
+  (feature prices add on top, 11-13; the commitment, 11-14). Wording in
+  `docs/round-2026-12-08.md`, keys in the Ch 2, Ch 3 and Ch 4 logs, order in TODO.
 
 **Next**
 - Distinction cards D32 (who the quote binds) and D33 (product or work effort on a quote item); Traps added to cards 7, 14, 16 and D4. Re-import the Anki export.

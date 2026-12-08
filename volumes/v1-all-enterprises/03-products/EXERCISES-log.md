@@ -1502,3 +1502,26 @@ Scores: price components 2 → 3; feature prices stay at 2.
   together regardless of the quantity" for "symmetric, and no quantity".
 - Both rows 3 → 4.
 
+
+### 2026-12-08: question round, pending (wording in `docs/round-2026-12-08.md`; order in TODO)
+- **Q2 key (inventory item, the move; Vivero Lirio, Terra 20 L compost).** (a) The
+  Zaragoza row (NON_SERIALIZED, GOOD, facility Zaragoza) **updated in place** 60 → **41**;
+  a **new** row: Terra 20 L, NON_SERIALIZED, **DEFECTIVE** (or SLIGHTLY_DAMAGED; a
+  status row, any sensible name), quantity **4**, Zaragoza; a **new** row: GOOD, **15**,
+  facility Huesca. No from/thru dates on any row. Leaving Zaragoza at 60 or 45, or no
+  Huesca row ✗ (the 12-07b miss); ending the old row and opening new ones ✗ (the 11-11
+  miss). (b) A row holds one status: the status is a column on the stock row, so a
+  quantity in two states is two rows; a count of torn ones on the row would be a second
+  fact the status table can't type. Full: (c) the movements: Ch 5's shipment items or
+  issuances (an internal transfer), and the variance for the torn bags (Ch 3's
+  `inventory_item_variance`, with a reason); the stock row is the current state only.
+- **Q6 key (feature prices add on top; Colchones Vela, Duo 150, maintenance).** (a) Four
+  `price_component` rows, BASE_PRICE for the product, each with a from date: Duo 150
+  **400** (no condition); Duo 150 **360**, party type HOTEL (a classification; a role or
+  "customer" as the condition ✗ as in 11-01); topper feature **90**; topper feature **70**,
+  party type HOTEL. Hotel: 360 + 70 = **430**; private: 400 + 90 = **490**. (b) Components
+  compete only within what they price: the base prices compete among themselves (most
+  specific wins), the feature's prices among themselves, then the feature's winner is
+  **added** on top of the base's winner. Full: (c) one combined row duplicates both facts;
+  a change to the topper's hotel price must be found and edited in every combination row,
+  and the base's own changes too; the components are the facts, the total is computed.

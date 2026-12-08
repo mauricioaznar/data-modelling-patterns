@@ -2298,3 +2298,43 @@ Misunderstandings and reinforce attempts, oldest first.
   (the placer or bill-to); the order date inside 610's dates. Half the walk.
 - Stays 3.
 
+
+### 2026-12-08: question round, pending (wording in `docs/round-2026-12-08.md`; order in TODO)
+- **Q1 key (addendum; Lácteos Brisa, agreement 820 with Supermercados Nora).** (a) Two
+  `addendum` rows. Row 1: **agreement_item_id → clause 3 of 820** (agreement_id null),
+  created 2027-05-10, effective **2027-06-01**, text "yogurt €0.40 → €0.38". Row 2:
+  **agreement_id → 820** (item null), created 2027-05-20, effective **null** (a draft),
+  text "end 31 Dec 2027 → 30 Jun 2028". A row that doesn't name its target ✗ (missed 12-03b
+  and 12-07: the watch item); both FKs on one row ✗. The agreement row untouched.
+  (b) Still **31 Dec 2027** (thru 2028-01-01 exclusive): the extension has no effective
+  date, so it's not in force; the agreement's thru date changes only once it is. Full:
+  (c) a new `price_component` (BASE_PRICE 0.38, the yogurt, clause 3's pricing program,
+  from 2027-06-01); the €0.40 row gets thru 2027-06-01. The addendum records the change,
+  the component carries the price.
+- **Q3 key (quote, quantities; Rótulos Faro to Cafetería Luna).** (a) `quote`: type
+  **PRODUCT_QUOTE**, issued by us, given to Cafetería Luna (issuer and receiver), issue
+  date 2027-04-12, valid from 2027-04-12, valid thru **2027-05-13** exclusive. Items:
+  1 = shop sign, quantity **3**, 180; 2 = menu card, quantity **200**, 0.90; each
+  `request_item_id` → its request item. A missing quantity ✗ (missed 12-03 and 12-07);
+  thru 05-12 for an inclusive 12 May ~. (b) The quote item is our own firm offer: it may
+  offer a different quantity (a batch, a minimum) or answer only part of the request, and
+  the price holds for that quantity; the request item is the customer's ask, a different
+  fact by a different party. Full: (c) no problem: the item keeps 250 and still points at
+  the request item through `request_item_id`; the request isn't changed.
+- **Q5 key (agreement terms, what each sits on; Cementos Roca, agreement 905).** (a) Three
+  `agreement_term` rows, each naming what it sits on: `PAYMENT_DUE_DAYS` (under
+  FINANCIAL_TERM) 60 on **agreement 905** (item null), from 2027-01-01, thru 2028-01-01;
+  `QUANTITY_NOT_TO_EXCEED` (THRESHOLD) 5000 on **clause 1** (agreement null), from
+  2027-01-01, thru **2027-07-01** exclusive; `YEAR_END_REBATE_PCT` (INCENTIVE) 2 on
+  **clause 2**, the 2027 dates. A row that doesn't say what it sits on ✗ (the 12-07 miss);
+  free text ✗. (b) A term on clause 1 covers only the lines clause 1 governs: bulk orders
+  (clause 2) would have no payment term. A term for every line sits on the agreement.
+  Full: (c) no: the cap's dates end 2027-07-01; the July order falls outside, the
+  threshold is cumulative over its own dates only (first half: under 5,000 if so).
+- **Q7 key (commitment; Hospital Arce, needs R-12 and R-14, maintenance).** (a) Three
+  `order_requirement_commitment` rows: (PO 610 line 1 → R-12, **250**); (PO 615 line 2 →
+  R-12, **150**); (PO 615 line 2 → R-14, **150**). Open: R-12 **0** (400 of 400),
+  R-14 **50**. Per order, not per line ~ (the 11-13 miss). (b) The line serves two needs
+  and a need is filled by two lines: many to many, and each pairing has its own quantity;
+  one requirement id on the line can't hold either. Full: (c) R-12 would reach 500 for a
+  need of 400: the data-quality check (sum of commitments ≤ the need's quantity) flags it.

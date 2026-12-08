@@ -1145,3 +1145,18 @@ Misunderstandings and reinforce attempts, oldest first.
   town's delivery zone, tax or customer count wrong or doubled) ~.
 - 3 → 4.
 
+
+### 2026-12-08: question round, pending (wording in `docs/round-2026-12-08.md`; order in TODO)
+- **Q4 key (role vs classification; Editorial Pino, Gráficas Ola, Librería Sur).** (a) Four
+  rows, each naming its table: `party_role` (Ola, **SUPPLIER**, from 2025-01-01, thru
+  null); `party_classification` (Ola, **SIZE_MEDIUM** under SIZE, from a date: when it was
+  classified, any sensible date passes); `party_role` (Sur, **DISTRIBUTOR**, from
+  2026-03-01); `party_classification` (Sur, **WOMAN_OWNED**, from a date). The
+  classification list is `party_type`, the roles' list `role_type`: a role labelled
+  "party type" ✗ (the 12-07 miss). Our own roles and a `party_relationship` (Pino as
+  customer, Ola as supplier) pass as a bonus, not required. No from date on a row ~.
+  (b) Medium-sized and woman-owned stay true: they describe the party alone, relative to
+  no one (classifications). Supplier and distributor end: they exist only facing another
+  party (us), so their thru dates (and the relationship's) close. Full: (c) a new
+  `party_role` (Ola, DISTRIBUTOR, from 2027-09-01) beside the SUPPLIER row, untouched;
+  the classification unchanged.
