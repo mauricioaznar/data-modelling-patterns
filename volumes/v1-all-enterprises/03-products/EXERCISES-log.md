@@ -1467,6 +1467,17 @@ Scores: price components 2 → 3; feature prices stay at 2.
   passes. Full: (c) key cutting is a service product, priced per key (a base price
   component, €4, per each), or the key a good plus the cutting a service; not a feature.
 
+### 2026-12-08: round 2026-12-07b Q6, inventory item, maintenance (Electro Delta; key above)
+- (a) Kettles: one Valencia row, quantity **25**, NON_SERIALIZED, GOOD. The move of 5 to
+  Castellón missing: no update 25 → 20 and no new Castellón row ✗ (the 11-13 skill, done
+  cold then). TVs: three rows, one per serial, quantity null, SERIALIZED ✓; the damage put
+  on **L-103**, not L-102 ✗ (a misread); status updated in place, "no new row" ✓.
+- (b) Other entities point at the item row, so a new dated row would leave those links
+  stale ✓ (the repointing half). Not said: the history already lives in the movements (the
+  shipment for the 5, a variance for a count fix), so dated rows would state it twice and
+  could disagree ~.
+- 4 → 3: update in place and one row per serial hold; a whole event skipped, the why half.
+
 ### 2026-12-07: round 2026-12-07b Q1, product-to-product link and direction per type (Pinturas Alba; key above)
 - (a) OBSOLESCENCE from Mate 15 L → Mate Plus 15 L, SUBSTITUTE from Mate Plus 15 L → Mate
   Plus 7.5 L quantity 2, INCOMPATIBILITY one row Base X with Mate Plus 15 L, every row from
