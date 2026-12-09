@@ -2464,3 +2464,12 @@ Misunderstandings and reinforce attempts, oldest first.
   the date ✗ (the 12-07b miss). Full: (c) Oviedo is in Asturias: the walk never reaches
   Galicia, so clause 1 doesn't apply; the list price (a component with no program)
   prices the line.
+
+### 2026-12-09: round 2026-12-09 Q2, addendum, short (Aguas Sierra; key above)
+- (a) Row 1 on the agreement, row 2 on item 2 ✓ cold, with the draft now on the clause (the
+  target held a second time); created and effective dates ✓, the unsigned one's effective
+  date null ✓. The text holds only the old value on both rows ~ (second time after 12-08):
+  the draft's €0.28 is written nowhere. Unasked, right: the component changes only once the
+  addendum is effective.
+- (b) €0.30, the second addendum is only a draft ✓ cold.
+- Addendum **3 → 4**.
