@@ -2468,8 +2468,9 @@ Misunderstandings and reinforce attempts, oldest first.
 ### 2026-12-09: round 2026-12-09 Q2, addendum, short (Aguas Sierra; key above)
 - (a) Row 1 on the agreement, row 2 on item 2 ✓ cold, with the draft now on the clause (the
   target held a second time); created and effective dates ✓, the unsigned one's effective
-  date null ✓. The text holds only the old value on both rows ~ (second time after 12-08):
-  the draft's €0.28 is written nowhere. Unasked, right: the component changes only once the
+  date null ✓. The old value in the text on both rows ✓, as the
+  card and the 12-04 decision say (first marked ~, Claude's mistake, as on 12-08; the user
+  caught it). Open: a draft's new value (€0.28) then has no home. Unasked, right: the component changes only once the
   addendum is effective.
 - (b) €0.30, the second addendum is only a draft ✓ cold.
 - Addendum **3 → 4**.
