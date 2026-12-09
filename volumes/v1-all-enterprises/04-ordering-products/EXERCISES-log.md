@@ -2483,3 +2483,13 @@ Misunderstandings and reinforce attempts, oldest first.
 - (b) The quote item's foreign key to the request item ✓ cold; the unanswered ask (a request
   item nothing points at) left implied.
 - Quote **3 → 4**.
+
+### 2026-12-09: round 2026-12-09 Q5, applicability, short (Conservas Mar; key above)
+- (a) Clause 1 on the tuna and on Galicia ✓ cold; clause 2 "covers nothing", which the user,
+  asked which orders that means, read as all of them ✓ (loose wording, the idea held cold
+  on 12-07b).
+- (b) A view or query checks, in turn: Grupo Lonja is the agreement's customer, the order's
+  date is inside 2027, the line's product matches, the ship-to lies within Galicia at any
+  depth ✓ cold: the 12-07b miss (the walk) fixed. The last step, clause 1's price component
+  giving the line its €2.10, not said ~.
+- Applicability **3 → 4**.

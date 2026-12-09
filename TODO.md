@@ -186,7 +186,7 @@ here. Five gaps and retests, then two maintenance on the oldest 4s (2026-11-14).
 - [x] Q2 · Ch 4 · addendum (3) · retest cold for 4: the target on each row, the draft now on the clause (Aguas Sierra, agreement 450) · 3 → 4: both targets held cold
 - [x] Q3 · Ch 3 · feature prices add on top (3) · retest: the two totals computed, the add said (Ópticas Lince) · 3 → 4: both totals and the add, cold
 - [x] Q4 · Ch 4 · quote (3) · retest: PRODUCT_QUOTE by name, valid thru exclusive, each item tied to its request item (Toldos Brisa) · 3 → 4: all three fixed, cold
-- [ ] Q5 · Ch 4 · applicability (3) · retest: the walk (date, customer role, product, the ship-to up to the region), the component written out (Conservas Mar, agreement 720)
+- [x] Q5 · Ch 4 · applicability (3) · retest: the walk (date, customer role, product, the ship-to up to the region), the component written out (Conservas Mar, agreement 720) · 3 → 4: the whole walk, cold; the component not said
 - [ ] Q6 · Ch 2 · party relationship + type (4) · maintenance, last 2026-11-14: distributor channel, contact → the organization, the channel ended and a customer relationship started (Editorial Brújula)
 - [ ] Q7 · Ch 3 · category rollup (4) · maintenance, last 2026-11-14: two parents, classified at the leaf only (Jardinería Olmo)
 - [ ] Distinctions for the round (practice.md)
