@@ -1287,3 +1287,15 @@ Misunderstandings and reinforce attempts, oldest first.
   its own (nulls on other types), not why the citizenship ✗. Issue/expiry stored as
   from/thru with +1 day ~ (the passport's own dates, as printed).
 - Person details **1 → 2** (the name/status half cold; the citizenship half missed twice).
+
+### 2026-12-09: round 2026-12-09 Q6, party relationships, short (Editorial Brújula; maintenance)
+- **Key corrected:** a distributor buys from us, so the CUSTOMER_RELATIONSHIP starts on
+  2027-02-01 beside the channel (D22). In (b) only the channel ends (thru 2027-08-01); the
+  customer row stays and nothing new is written. The key and the question both missed this.
+- (a) Distribution channel DISTRIBUTOR → us ✓, and the customer relationship beside it,
+  unasked ✓ cold. The contact written from Nogal's distributor role to Marta's CONTACT ✗:
+  the arrow reversed (again, as on 11-08).
+- (b) Changing the type loses the old fact; close the old row ✓. "A new row with the new
+  relationship" ✗: their own (a) already had it (shared: the question implied a new row).
+  Neither row nor date named ~.
+- Party relationship **4 → 3** (the reversed contact).
