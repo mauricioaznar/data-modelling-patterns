@@ -1299,3 +1299,5 @@ Misunderstandings and reinforce attempts, oldest first.
   relationship" ✗: their own (a) already had it (shared: the question implied a new row).
   Neither row nor date named ~.
 - Party relationship **4 → 3** (the reversed contact).
+- Follow-up in chat, the REC part of card 1 recalled: rollup unit → parent ✓; employment as
+  employee → us ✗ (us → employee); contact → us ✗ (→ the organization they represent).
