@@ -1207,3 +1207,17 @@ Misunderstandings and reinforce attempts, oldest first.
   (the fact); the status is a convenience that goes stale. Full: (c) no: priority and
   status are current-value FKs with no history; "when and how long" needs a dated status
   table (as later chapters do).
+### 2026-12-08: round 2026-12-08b Q1, person details, short, first test (Academia Norte; key above)
+- (a) Surname "Emma Hale" and marital status "Married" written as current values on the
+  person ✗: no typed, dated `person_name` rows (LAST Clarke thru 2026-07-12 exclusive,
+  LAST Hale from it), no dated `marital_status` rows (SINGLE then MARRIED from
+  2026-07-12). First and last name merged into one value. The passport as its own row
+  with number, issue 2022-03-03 and expiry 2032-03-03 ✓ (its own dates), but linked to
+  the person ✗ (it hangs off the citizenship; no citizenship row written).
+- (b) ✗ Answered "why a separate dated row" (a new passport when the old expires), not
+  "why under the citizenship" (a country issues it to its citizen; two citizenships, a
+  passport under each; the country read through the citizenship). Said marital status
+  can be overwritten because nobody tracks it ✗: the model keeps it dated.
+- Person details **0 → 1** (the passport as a dated row of its own; the rest explained
+  in feedback).
+

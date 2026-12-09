@@ -183,7 +183,7 @@ question round, pending": **don't open them before grading**. Read each answer b
 log and update the trackers, then tick here. Three rows at 0, never tested, then four rows
 at 3 that the first round didn't touch.
 
-- [ ] Q1 · Ch 2 · person details (0) · first test: dated typed names, marital status, passport under citizenship (Academia Norte)
+- [x] Q1 · Ch 2 · person details (0) · first test: dated typed names, marital status, passport under citizenship (Academia Norte) · 0 → 1: name and status overwritten, passport on the person
 - [ ] Q2 · Ch 2 · organization type (0) · first test: a leaf type each, hierarchy vs a table per kind and its cost (Asesoría Vela)
 - [ ] Q3 · Ch 2 · priority / status types (0) · first test: on the relationship, current only, the dates win (Seguros Alba)
 - [ ] Q4 · Ch 3 · category classification (3) · retest: primary on the link, the seasonal row's exclusive thru (Menaje Kaito)
