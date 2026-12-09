@@ -189,7 +189,7 @@ at 3 that the first round didn't touch.
 - [ ] Q4 · Ch 3 · category classification (3) · retest: primary on the link, the seasonal row's exclusive thru (Menaje Kaito)
 - [ ] Q5 · Ch 3 · a kit priced as its own product (3) · retest: COMPONENT rows with quantities, the kit's own price, none on the link (Tés Monte)
 - [ ] Q6 · Ch 4 · request type (3) · retest: RFQ and RFP by name, the type is what we ask (Hotel Brezo)
-- [ ] Q7 · Ch 4 · agreement items (3) · retest: what each item sits in, the exhibit at the top (Cafés Molino, agreement 330)
+- [x] Q7 · Ch 4 · agreement items (3) · retest: what each item sits in, the exhibit at the top (Cafés Molino, agreement 330) · 3 → 4: all parents right, the exhibit at the top; (b) the two-agreements step not said
 - [ ] Distinctions for the round (practice.md)
 
 ## Question round 2026-12-08 (short)

@@ -2403,3 +2403,14 @@ Misunderstandings and reinforce attempts, oldest first.
   same agreement, or the nested item would have two agreements' dates and parties over
   it (a data-quality query checks it; no composite FK). Full: (c) no: a sub-agreement is
   an item, with no parties or dates of its own; own dates need an agreement of its own.
+
+### 2026-12-08: round 2026-12-08b Q7, agreement items, short (Cafés Molino; key above)
+- (a) #1 SECTION (prices) on the agreement, #2 and #3 PRICING_PROGRAM inside #1, #4 SECTION
+  (delivery) on the agreement, #5 EXHIBIT **on the agreement** ✓ cold: the 12-03b miss
+  (the exhibit nested under the section above it) fixed. Unasked, right: each program's
+  price component points at it.
+- (b) ~ The premise is right: an item has no dates or parties of its own, they sit on the
+  agreement. The step that closes it isn't said: so the item's parent must be in the same
+  agreement, or the nested item would fall under two agreements' dates and parties (a
+  data-quality query, not a composite FK, checks it).
+- Agreement items **3 → 4** (the watched point applied cold; b half-closed).
