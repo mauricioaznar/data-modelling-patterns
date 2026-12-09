@@ -172,7 +172,7 @@ trackers as usual, then tick here. Gaps: 12-02's misses; maintenance goes to the
 - [x] Q7 · Ch 4 · where: contact mechanisms with a purpose, on the order and the line · maintenance (last 4 on 11-11) (Vivero Sauce, order 990) · holds 4: BILLING, two SHIPPING, DELIVERY_CONTACT, the why ✓ cold; unasked: typed a purchase order (misread)
 - [x] Distinctions for the round (practice.md) · no new card: D30's Trap ("request for product" for RFQ, the request typed by who chose the lines); the swapped organizer, the receiver written as us and the purchase label on a sales order are misreads, no card
 - [x] After the round (the user's call): card 7's mantra to carry the stock row's kind (serialized or not) and status (good…), left off on 12-02 and 12-03 · done: "physical stock, serialized or not, in a status, in one place"
-- [ ] Not tested this round: the request type alone (3; named inside Q1's b)
+- [x] Not tested this round: the request type alone (3; named inside Q1's b) · tested in round 2026-12-08b Q6, 3 → 4
 
 ## Question round 2026-12-08b (short, no maintenance)
 
@@ -188,7 +188,7 @@ at 3 that the first round didn't touch.
 - [x] Q3 · Ch 2 · priority / status types (0) · first test: on the relationship, current only, the dates win (Seguros Alba) · 0 → 3: right, but the wording leaned
 - [x] Q4 · Ch 3 · category classification (3) · retest: primary on the link, the seasonal row's exclusive thru (Menaje Kaito) · stays 3: primary ✓, thru inclusive again
 - [x] Q5 · Ch 3 · a kit priced as its own product (3) · retest: COMPONENT rows with quantities, the kit's own price, none on the link (Tés Monte) · stays 3: rows ✓, the reason missed
-- [ ] Q6 · Ch 4 · request type (3) · retest: RFQ and RFP by name, the type is what we ask (Hotel Brezo)
+- [x] Q6 · Ch 4 · request type (3) · retest: RFQ and RFP by name, the type is what we ask (Hotel Brezo) · 3 → 4: both named, the why as the approach
 - [x] Q7 · Ch 4 · agreement items (3) · retest: what each item sits in, the exhibit at the top (Cafés Molino, agreement 330) · 3 → 4: all parents right, the exhibit at the top; (b) the two-agreements step not said
 - [ ] Distinctions for the round (practice.md)
 

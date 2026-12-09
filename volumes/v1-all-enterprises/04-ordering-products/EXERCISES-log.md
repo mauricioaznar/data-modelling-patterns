@@ -2404,6 +2404,16 @@ Misunderstandings and reinforce attempts, oldest first.
   it (a data-quality query checks it; no composite FK). Full: (c) no: a sub-agreement is
   an item, with no parties or dates of its own; own dates need an agreement of its own.
 
+### 2026-12-08: round 2026-12-08b Q6, request type, short (Hotel Brezo; key above)
+- (a) Laundries **RFQ** (request for quote), the consultancy **RFP** (request for
+  proposal) ✓ cold, both named: the 12-02 / 12-03 naming miss fixed.
+- (b) In the RFQ we set the approach and ask the price; in the RFP we describe the
+  problem and the vendor brings the approach and its price; both ask a price ✓. ~ "We
+  choose the lines" / "the vendor chooses what goes in the lines" leans on the old
+  who-picks framing: the request items carry our need in both; what differs is what we ask
+  for (a price for what we've specified, or a way to do it plus its price).
+- Request type **3 → 4**.
+
 ### 2026-12-08: round 2026-12-08b Q7, agreement items, short (Cafés Molino; key above)
 - (a) #1 SECTION (prices) on the agreement, #2 and #3 PRICING_PROGRAM inside #1, #4 SECTION
   (delivery) on the agreement, #5 EXHIBIT **on the agreement** ✓ cold: the 12-03b miss
