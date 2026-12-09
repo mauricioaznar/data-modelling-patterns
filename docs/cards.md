@@ -128,7 +128,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **Hook:** people wearing hats
 - **Mantra:** A party is who; a role is one end it holds (its hat); a relationship is the bond between
   two ends, and a type names each end; a class says what it is underneath. A person's details
-  are dated rows, not columns, and a passport belongs to a citizenship. Seven types: CAPS
+  are dated rows, not columns, and a passport belongs to a citizenship; an organization points
+  at a leaf type, legal or informal. Seven types: CAPS
   point at us, REC each its own way.
 
 <details><summary>Key</summary>
@@ -140,7 +141,11 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   *does* for us) · person details: `person_name` (typed FIRST, LAST…, dated: a new
   surname closes the old row), `marital_status` (dated), `citizenship` (person → a
   COUNTRY, dated) ← `passport` (number, issue and expiration dates: a country issues it
-  to its citizen, so two citizenships, a passport under each).
+  to its citizen, so two citizenships, a passport under each) · organization:
+  `organization_type` rows, not a table per kind (no attributes of their own), LEGAL
+  (CORPORATION, GOVERNMENT_AGENCY) and INFORMAL (TEAM, FAMILY, OTHER_INFORMAL); point at a
+  leaf. The cost: the schema can't enforce what differs by kind (`federal_tax_id_num` on
+  an informal one, a grouping as the type), so data-quality queries catch it.
 - **W:** the same company is a customer, a supplier and a partner at once. Naive model:
   separate customer and supplier tables, so the name and address are duplicated, drift, and
   "everyone we deal with" needs a union.
