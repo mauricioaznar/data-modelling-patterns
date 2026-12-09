@@ -2414,3 +2414,4 @@ Misunderstandings and reinforce attempts, oldest first.
   agreement, or the nested item would fall under two agreements' dates and parties (a
   data-quality query, not a composite FK, checks it).
 - Agreement items **3 → 4** (the watched point applied cold; b half-closed).
+- Follow-up in chat: the user first said the structure can't hold it (agreement_id is one FK, no M:N). Shown the second door, the plain FK part_of_agreement_item_id that never checks the parent's agreement; restated unprompted: the item escapes to another agreement unless the 4.13 data-quality query catches it ✓. Blame ~80/20 (the wording could have said "its parent item").
