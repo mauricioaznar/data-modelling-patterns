@@ -1574,5 +1574,6 @@ Scores: price components 2 → 3; feature prices stay at 2.
 - (b) "A product can belong to many categories" ✓, the root. Then a detour: on the product,
   we'd drop the link and queries would have to read both ~. Not said plainly: "main" is a
   fact about the product *in a category*; a flag on the product can't say which one.
+- Follow-up: the user meant the product-side option as a FK (`primary_category_id`), not a flag, so (b) made more sense than read: a real alternative. Its cost: two places say the same thing (the FK can name a category the product isn't linked to: a data-quality query), and no dates, so the main category has no history. My feedback first assumed a flag (blame mine).
 - Category classification **stays 3** (primary ✓; the exclusive thru missed again).
 
