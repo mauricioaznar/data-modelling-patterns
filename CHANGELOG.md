@@ -12,6 +12,10 @@ and any decisions made.
   (party relationships, category rollup). Wording in `docs/round-2026-12-09.md`, keys in
   the Ch 2, Ch 3 and Ch 4 logs, order in TODO.
 
+**Decisions**
+- An addendum's text holds the old and the new value (the user's call, on Claude's
+  recommendation; was old only, 12-04): a draft's new value is stored nowhere else. Card 15.
+
 **Next**
 - Grade round 2026-12-09 as the answers come back. Rested this round: quote item,
   acceptance, category classification's thru, the kit's price reason, organization
