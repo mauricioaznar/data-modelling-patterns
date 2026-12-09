@@ -1275,3 +1275,15 @@ Misunderstandings and reinforce attempts, oldest first.
   customer since February, losing the six months as a distributor and giving a false
   from date. Full: (c) her contact row gets thru 2027-10-01; Marta gets a CUSTOMER role and
   a CUSTOMER_RELATIONSHIP → us from 2027-09-30 or 10-01 (any sensible date).
+
+### 2026-12-09: round 2026-12-09 Q1, person details, short (Clínica Rivera; key above)
+- (a) Dated rows, old ones closed thru 2027-01-15 (exclusive) and new ones opened ✓ cold:
+  the 12-08b overwrite fixed. Dubois and DIVORCED from "15 Jan 26" (typo for 27, not
+  counted); Claire typed "surname" for FIRST ~. Names and marital status in one
+  "personal-details" table, marital status as a type ~: two tables, `person_name` and
+  `marital_status`, each with its own type list.
+- (b) Each passport on the person with a citizenship/country attribute ✗ (second time):
+  no citizenship rows, the passport not under its citizenship. The why argued a table of
+  its own (nulls on other types), not why the citizenship ✗. Issue/expiry stored as
+  from/thru with +1 day ~ (the passport's own dates, as printed).
+- Person details **1 → 2** (the name/status half cold; the citizenship half missed twice).

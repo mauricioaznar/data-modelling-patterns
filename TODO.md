@@ -182,7 +182,7 @@ Ch 4 (Q2, Q4, Q5) logs under "2026-12-09: question round, pending": **don't open
 before grading**. Read each answer back, grade, log and update the trackers, then tick
 here. Five gaps and retests, then two maintenance on the oldest 4s (2026-11-14).
 
-- [ ] Q1 · Ch 2 · person details (1) · retest: typed dated name and status rows, the old ones closed; a passport under each citizenship, and why (Clínica Rivera)
+- [x] Q1 · Ch 2 · person details (1) · retest: typed dated name and status rows, the old ones closed; a passport under each citizenship, and why (Clínica Rivera) · 1 → 2: dated rows ✓ cold, passports on the person again
 - [ ] Q2 · Ch 4 · addendum (3) · retest cold for 4: the target on each row, the draft now on the clause (Aguas Sierra, agreement 450)
 - [ ] Q3 · Ch 3 · feature prices add on top (3) · retest: the two totals computed, the add said (Ópticas Lince)
 - [ ] Q4 · Ch 4 · quote (3) · retest: PRODUCT_QUOTE by name, valid thru exclusive, each item tied to its request item (Toldos Brisa)
