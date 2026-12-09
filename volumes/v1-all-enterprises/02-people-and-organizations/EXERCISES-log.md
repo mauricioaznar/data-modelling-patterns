@@ -1221,3 +1221,15 @@ Misunderstandings and reinforce attempts, oldest first.
 - Person details **0 → 1** (the passport as a dated row of its own; the rest explained
   in feedback).
 
+### 2026-12-08: round 2026-12-08b Q2, organization type, short, first test (Asesoría Vela; key above)
+- (a) Company, government agency, family, social club: each a leaf ✓, none a grouping.
+  Names shape-only for organization types (the user's call, today, on my recommendation):
+  "social club" passes as a sensible INFORMAL leaf (the model's is OTHER_INFORMAL).
+- (b) No attributes of their own, so a table per kind would hold only a key ✓ unprompted.
+  ~ The cost given as nulls on a shared column, not the loss of enforcement (nothing stops
+  an informal one carrying a tax id, or a grouping as the type; data-quality queries
+  catch them). The gain (a new kind is a row, no schema change) not said.
+- Follow-up: seven types (LEGAL over CORPORATION, GOVERNMENT_AGENCY; INFORMAL over TEAM,
+  FAMILY, OTHER_INFORMAL); organization types added to card 1 (the user's call).
+- Organization type **0 → 3**.
+
