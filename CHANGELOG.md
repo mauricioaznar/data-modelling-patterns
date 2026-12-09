@@ -24,19 +24,34 @@ and any decisions made.
   Ch 4 logs, order in TODO.
 - Distinctions: no new card; Traps on cards 8 (the total), 14 (quantities, request item
   links) and 16 (a clause governs lines). Anki export regenerated.
+- Round 2026-12-08b graded (Q7 first, then Q1–Q6): person details 0 → 1 (surname and
+  marital status overwritten, the passport on the person); organization type 0 → 3;
+  priority / status types 0 → 3 (the wording leaned on "relationship"); category
+  classification stays 3 (thru inclusive again); the kit's own price stays 3 ("costs more
+  for packaging", it's cheaper); request type 3 → 4 (RFQ named); agreement items 3 → 4
+  (the exhibit at the top; the parent FK hole discussed).
+- Card 1 grew (the user's call): person details (dated names and marital status, the
+  passport under the citizenship), organization types (a leaf, legal or informal; the
+  cost), priority and status on the relationship. Distinctions for 12-08b: no new card;
+  Traps on cards 5 (seasonal thru) and 9 (price isn't cost).
 
 **Decisions**
 - The addendum stays 3, not 4, though the user asked: one cold fix after two misses, the
   same call as agreement terms on 12-07. A score the user asks for would be written as the
   user's call beside the evidence, never by deleting the evidence.
 - Q6's "price a Duo 150" read as the total, not an order: held at 3 under pushback.
+- Organization type names are shape-only (the user's call, on Claude's recommendation): a
+  leaf under the right grouping passes whatever it's called. In `docs/practice.md`.
+- Card 1's mantra lost "current only, so the dates win" (the user's call); it stays in the key.
 
 **Next**
 - Distinction cards D32 (who the quote binds) and D33 (product or work effort on a quote item); Traps added to cards 7, 14, 16 and D4. Re-import the Anki export.
-- Re-import the Anki export (cards 8, 14, 16 changed).
+- Re-import the Anki export (cards 1, 5, 8, 9, 14, 16 changed).
 - Next round: the addendum held for a 4, the quote's thru date, PRODUCT_QUOTE and request
   item links, the feature price total; then the 3s left (applicability, quote item,
-  acceptance, the request type).
+  acceptance). From 12-08b: person details at 1 (dated rows, the passport's citizenship);
+  priority/status in a scenario that doesn't say "relationship"; the inclusive thru on
+  categories; the kit's price reason; organization type's cost.
 
 ## 2026-12-07
 

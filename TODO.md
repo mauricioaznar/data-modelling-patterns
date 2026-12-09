@@ -190,7 +190,7 @@ at 3 that the first round didn't touch.
 - [x] Q5 · Ch 3 · a kit priced as its own product (3) · retest: COMPONENT rows with quantities, the kit's own price, none on the link (Tés Monte) · stays 3: rows ✓, the reason missed
 - [x] Q6 · Ch 4 · request type (3) · retest: RFQ and RFP by name, the type is what we ask (Hotel Brezo) · 3 → 4: both named, the why as the approach
 - [x] Q7 · Ch 4 · agreement items (3) · retest: what each item sits in, the exhibit at the top (Cafés Molino, agreement 330) · 3 → 4: all parents right, the exhibit at the top; (b) the two-agreements step not said
-- [ ] Distinctions for the round (practice.md)
+- [x] Distinctions for the round (practice.md) · no new card: Traps on cards 5 (the seasonal thru inclusive) and 9 (the kit "costs more", price for cost); Q1–Q3 went into card 1 itself during the round (the user's call)
 
 ## Question round 2026-12-08 (short)
 

@@ -289,6 +289,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   in a line, keep the lower one (the rollup gives the rest; same subtree ≠ in a line: Crime
   and Children's both). The primary flag is a rule a plain FK can't hold (data-quality query). Rollup,
   good/service and identification are still unpractised; expect this card to be shaky.
+  Wok 30 in "Christmas gifts" to 6 Jan inclusive stored thru 6 Jan, not 2027-01-07 (the
+  thru is exclusive: +1 day) (2026-12-08).
 - **D:** product ← classification → category; category ← rollup → category (parent, child);
   category ← market_interest → party_type; good (= product) ← good_identification →
   identification_type.
@@ -415,7 +417,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   needs a row each way; incompatibility is read both ways; a BOM explosion multiplies
   quantities down the levels and needs a cycle guard. Two A5 notebooks standing in for one
   A4 written A5 → A4, with no quantity (from is the one replaced: A4 → A5, quantity 2)
-  (2026-11-07).
+  (2026-11-07). Tés Monte's €36 kit "costs more for its packaging", when its parts sell
+  for 25 + 2×8 = €41 alone: it's €5 cheaper. Price isn't cost: the kit's own price is a
+  business decision, and a derived one would be a fact stored twice (2026-12-08).
 - **D:** product ← association (from), association (to) → product; association → type; good
   (= product) carries good_kind. Not built: 3.10b's PART, the physical side of a product,
   which would take the assemblies and leave the component link only the packages.
