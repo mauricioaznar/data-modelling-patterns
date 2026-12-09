@@ -1565,3 +1565,14 @@ Scores: price components 2 → 3; feature prices stay at 2.
   or be conditional; a derived 41 isn't the price, and storing both would be one fact
   twice. Full: (c) computed on the fly: the parts' current prices × quantities (25 + 2×8
   = 41) minus 36 = €5; nothing stored.
+### 2026-12-08: round 2026-12-08b Q4, category classification, short (Menaje Kaito; key above)
+- (a) Two classification rows ✓, Wok 30 → Asian cooking primary true, → Christmas gifts
+  primary false ✓: the mark on the link, cold. The main row "should have dates", none
+  written ~. The seasonal thru written 6 Jan 2027 as given ✗: inclusive, store
+  **2027-01-07** (exclusive); the same slip as today's first round (quote thru). Table
+  named "product classification" ~ (`product_category_classification`).
+- (b) "A product can belong to many categories" ✓, the root. Then a detour: on the product,
+  we'd drop the link and queries would have to read both ~. Not said plainly: "main" is a
+  fact about the product *in a category*; a flag on the product can't say which one.
+- Category classification **stays 3** (primary ✓; the exclusive thru missed again).
+
