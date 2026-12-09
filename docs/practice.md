@@ -117,6 +117,9 @@ of the chapter's `EXERCISES.md`.
   one, fails). **For any other type, ask the user before grading the name**, and add the answer
   here. A shape error always fails: free text where a type row belongs, or one thing written
   as another (the medium as the role).
+- **Dates the scenario doesn't give aren't graded** (the user's call, 2026-12-09): when a
+  question states no dates, their absence from the rows is neither a miss nor a watch point.
+  To test a date, put it in the scenario.
 - **Two versions of each question, short by default for now** (the user's call,
   2026-11-07): the full version is the usual scenario with three parts (about 30 minutes
   of writing on the phone). The short one must fit **15 minutes including the feedback**:

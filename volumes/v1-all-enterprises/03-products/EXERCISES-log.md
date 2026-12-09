@@ -1612,7 +1612,8 @@ Scores: price components 2 → 3; feature prices stay at 2.
 
 ### 2026-12-09: round 2026-12-09 Q3, feature prices, short (Ópticas Lince; key above)
 - (a) Four base price rows, one-time: Aura 120 and 100 for students, coating 40 and 30 for
-  students, students as a party type ✓ cold. No from dates ~.
+  students, students as a party type ✓ cold. (From dates first marked ~,
+  Claude's mistake: the scenario gave none.)
 - (b) 160 and 130, computed ✓; the most specific base wins within the product and within the
   feature, then the winners add up ✓ cold: the 12-08 miss (totals and the add) fixed.
 - Feature prices **3 → 4**.
