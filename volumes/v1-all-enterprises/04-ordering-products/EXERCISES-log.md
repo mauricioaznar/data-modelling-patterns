@@ -2474,3 +2474,12 @@ Misunderstandings and reinforce attempts, oldest first.
   addendum is effective.
 - (b) €0.30, the second addendum is only a draft ✓ cold.
 - Addendum **3 → 4**.
+
+### 2026-12-09: round 2026-12-09 Q4, quote, short (Toldos Brisa; key above)
+- (a) PRODUCT_QUOTE by name, valid thru 5 Apr 2027 (exclusive), issuer us and receiver La
+  Ola, quantities 4 and 2 at 900 and 1,150, each item tied to its request item ✓ cold:
+  every 12-07 and 12-08 miss fixed. The issue date isn't written (valid from is, the same
+  day); both items numbered #1 (typo); neither counted.
+- (b) The quote item's foreign key to the request item ✓ cold; the unanswered ask (a request
+  item nothing points at) left implied.
+- Quote **3 → 4**.
