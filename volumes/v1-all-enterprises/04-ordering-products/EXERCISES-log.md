@@ -2425,3 +2425,42 @@ Misunderstandings and reinforce attempts, oldest first.
   data-quality query, not a composite FK, checks it).
 - Agreement items **3 → 4** (the watched point applied cold; b half-closed).
 - Follow-up in chat: the user first said the structure can't hold it (agreement_id is one FK, no M:N). Shown the second door, the plain FK part_of_agreement_item_id that never checks the parent's agreement; restated unprompted: the item escapes to another agreement unless the 4.13 data-quality query catches it ✓. Blame ~80/20 (the wording could have said "its parent item").
+
+### 2026-12-09: question round, pending (wording in `docs/round-2026-12-09.md`; order in TODO)
+- **Q2 key (addendum; Aguas Sierra, agreement 450 with Bar Centro; held for a 4).** (a) Two
+  `addendum` rows. Row 1: **agreement_id → 450** (item null), created 2027-04-08,
+  effective **2027-05-01**, text "end 31 Dec 2027 → 30 Jun 2028"; the agreement's thru
+  moves to 2028-07-01 (exclusive) once in force. Row 2: **agreement_item_id → clause 2
+  of 450** (agreement null), created 2027-04-20, effective **null** (a draft), text
+  "still water €0.30 → €0.28". A row that doesn't name its target ✗ (the watch item,
+  fixed 12-08: hold it cold); both FKs on one row ✗. (b) **€0.30**: the €0.28 change has
+  no effective date, so it isn't in force, and the price component for €0.30 is untouched;
+  the agreement itself is in force on 15 May (the original dates cover it anyway). Full:
+  (c) row 2 gets effective 2027-07-01; a new `price_component` BASE_PRICE 0.28, still
+  water, clause 2's program, from 2027-07-01, and the €0.30 row thru 2027-07-01. The
+  addendum records the change, the component carries the price.
+- **Q4 key (quote; Toldos Brisa to La Ola; retest from 3).** (a) `quote`: type
+  **PRODUCT_QUOTE** (they chose the products; a name, quote types count), issued by us,
+  given to La Ola, issue date 2027-03-05, valid from 2027-03-05, valid thru
+  **2027-04-05** (exclusive; 04-04 for an inclusive 4 Apr ✗, missed 12-07 and 12-08).
+  Items: 1 = Model R 3 m, quantity **4**, 900; 2 = Model R 4 m, quantity **2**, 1,150.
+  (b) Each `quote_item.request_item_id` → the request item it answers: La Ola's request
+  (from 2027-03-03) has one item per awning, and the link says which asks got an answer
+  (a request item with no quote item pointing at it went unanswered). The quote's
+  receiver alone isn't enough ✗ (it says who, not which ask). Full: (c) yes: the item is
+  our own firm offer, it may differ from the ask (5, not 4), and still points at the
+  request item it answers.
+- **Q5 key (applicability; Conservas Mar, agreement 720 with Grupo Lonja; retest from 3).**
+  (a) Clause 1 (PRICING_PROGRAM): `agreement_product_applicability` → tuna in oil 250 g;
+  `agreement_geographical_applicability` → the **Galicia** region boundary; no
+  organization row needed (Grupo Lonja is the agreement's CUSTOMER; a row passes). The
+  price: a `price_component` BASE_PRICE **€2.10**, the tuna, pointing at clause 1's
+  program (written out: the 12-07b watch). Clause 2: **no applicability rows** = no
+  limit. (b) The walk: the order date (10 Mar 2027) is inside 720's dates; Grupo Lonja
+  plays CUSTOMER on 720 and is the order's placer or bill-to; the line's product matches
+  clause 1's product row; the line's **ship-to** (the Vigo shop) walks up the boundaries
+  (Vigo → Pontevedra → Galicia, any depth) to Galicia; so clause 1's component prices the
+  line, and the line stores the program. Missing the ship-to walk, the customer role or
+  the date ✗ (the 12-07b miss). Full: (c) Oviedo is in Asturias: the walk never reaches
+  Galicia, so clause 1 doesn't apply; the list price (a component with no program)
+  prices the line.

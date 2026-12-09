@@ -3,6 +3,20 @@
 One entry per working session, newest first. Each entry covers what was studied, what was built,
 and any decisions made.
 
+## 2026-12-09
+
+**Built**
+- Round 2026-12-09 written (short, scope cards 1–16): five gaps (person details at 1, the
+  addendum held for a 4, feature price totals, the quote's thru / PRODUCT_QUOTE / request
+  item links, the applicability walk) and two maintenance on the oldest 4s, 2026-11-14
+  (party relationships, category rollup). Wording in `docs/round-2026-12-09.md`, keys in
+  the Ch 2, Ch 3 and Ch 4 logs, order in TODO.
+
+**Next**
+- Grade round 2026-12-09 as the answers come back. Rested this round: quote item,
+  acceptance, category classification's thru, the kit's price reason, organization
+  type's cost, priority/status, pricing programs, agreement to order.
+
 ## 2026-12-08
 
 **Built**

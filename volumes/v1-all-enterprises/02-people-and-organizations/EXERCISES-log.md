@@ -1247,3 +1247,31 @@ Misunderstandings and reinforce attempts, oldest first.
 - Priority / status types **0 → 3** (right cold, but the wording leaned; a fresh scenario
   that doesn't say "relationship" for a 4).
 
+
+### 2026-12-09: question round, pending (wording in `docs/round-2026-12-09.md`; order in TODO)
+- **Q1 key (person details; Clínica Rivera, Claire Martin → Dubois; retest from 1).** (a)
+  `person_name` rows, typed and dated: LAST "Martin" closed, thru **2027-01-15**
+  (exclusive); LAST "Dubois" from 2027-01-15, thru null (her earlier Dubois period, before
+  the marriage, may also be written as its own closed row; optional). `marital_status`:
+  MARRIED thru 2027-01-15, DIVORCED from 2027-01-15. A value overwritten in place, a
+  column on the person, or the old row left open ✗ (the 12-08b miss). (b) Two
+  `citizenship` rows (Claire → France, Claire → Spain, each a COUNTRY boundary, from a
+  date), and each `passport` → **its citizenship**: 19AB12345, issued 2019-06-10, expires
+  2029-06-10 under the French one; PAA123456, 2024-02-02 to 2034-02-02 under the Spanish
+  one. Why: a country issues a passport to its citizen, so the passport belongs to the
+  citizenship; with two citizenships each passport is read with its own country, which a
+  passport on the person can't say. A passport on the person ✗ (12-08b). Full: (c) the
+  history (Martin before 15 Jan, Dubois after) and the name type; one column keeps only
+  today's value and can't answer "what was she called when we billed her in 2026?".
+- **Q6 key (party relationships; Editorial Brújula, Librerías Nogal; maintenance).** (a)
+  Role rows: us INTERNAL_ORGANIZATION; Nogal **DISTRIBUTOR** from 2027-02-01 (under
+  DISTRIBUTION_CHANNEL; AGENT ✗: Nogal buys and resells, it doesn't sell for us on
+  commission); Marta CONTACT; Nogal as the organization she represents. Relationships:
+  **DISTRIBUTION_CHANNEL_RELATIONSHIP** Nogal's DISTRIBUTOR → us, from 2027-02-01;
+  **ORGANIZATION_CONTACT** Marta's CONTACT → Nogal (not → us), from 2027-02-01 or any
+  sensible date. (b) The channel row gets thru **2027-08-01** (exclusive), the DISTRIBUTOR
+  role closed the same day; a new CUSTOMER role for Nogal and a **CUSTOMER_RELATIONSHIP**
+  Nogal's CUSTOMER → us from 2027-08-01. Why not retype: the row would say Nogal was a
+  customer since February, losing the six months as a distributor and giving a false
+  from date. Full: (c) her contact row gets thru 2027-10-01; Marta gets a CUSTOMER role and
+  a CUSTOMER_RELATIONSHIP → us from 2027-09-30 or 10-01 (any sensible date).

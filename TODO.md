@@ -174,6 +174,23 @@ trackers as usual, then tick here. Gaps: 12-02's misses; maintenance goes to the
 - [x] After the round (the user's call): card 7's mantra to carry the stock row's kind (serialized or not) and status (good…), left off on 12-02 and 12-03 · done: "physical stock, serialized or not, in a status, in one place"
 - [x] Not tested this round: the request type alone (3; named inside Q1's b) · tested in round 2026-12-08b Q6, 3 → 4
 
+## Question round 2026-12-09 (short)
+
+Scope cards 1–16. All seven are in [docs/round-2026-12-09.md](docs/round-2026-12-09.md),
+short versions first, with no keys. The keys are in the Ch 2 (Q1, Q6), Ch 3 (Q3, Q7) and
+Ch 4 (Q2, Q4, Q5) logs under "2026-12-09: question round, pending": **don't open them
+before grading**. Read each answer back, grade, log and update the trackers, then tick
+here. Five gaps and retests, then two maintenance on the oldest 4s (2026-11-14).
+
+- [ ] Q1 · Ch 2 · person details (1) · retest: typed dated name and status rows, the old ones closed; a passport under each citizenship, and why (Clínica Rivera)
+- [ ] Q2 · Ch 4 · addendum (3) · retest cold for 4: the target on each row, the draft now on the clause (Aguas Sierra, agreement 450)
+- [ ] Q3 · Ch 3 · feature prices add on top (3) · retest: the two totals computed, the add said (Ópticas Lince)
+- [ ] Q4 · Ch 4 · quote (3) · retest: PRODUCT_QUOTE by name, valid thru exclusive, each item tied to its request item (Toldos Brisa)
+- [ ] Q5 · Ch 4 · applicability (3) · retest: the walk (date, customer role, product, the ship-to up to the region), the component written out (Conservas Mar, agreement 720)
+- [ ] Q6 · Ch 2 · party relationship + type (4) · maintenance, last 2026-11-14: distributor channel, contact → the organization, the channel ended and a customer relationship started (Editorial Brújula)
+- [ ] Q7 · Ch 3 · category rollup (4) · maintenance, last 2026-11-14: two parents, classified at the leaf only (Jardinería Olmo)
+- [ ] Distinctions for the round (practice.md)
+
 ## Question round 2026-12-08b (short, no maintenance)
 
 Second round of the day; scope cards 1–16; no maintenance (the user's call). All seven are in

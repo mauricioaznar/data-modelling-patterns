@@ -1588,3 +1588,24 @@ Scores: price components 2 → 3; feature prices stay at 2.
   alone and can change; a derived price isn't the price, and storing both is one fact twice.
 - A kit priced as its own product **stays 3** (rows ✓; the reason missed).
 
+
+### 2026-12-09: question round, pending (wording in `docs/round-2026-12-09.md`; order in TODO)
+- **Q3 key (feature prices add on top; Ópticas Lince, Aura; retest from 3).** (a) Four
+  `price_component` rows, BASE_PRICE, each with a from date: Aura **120** (no condition);
+  Aura **100**, party type STUDENT (a classification; a role or "customer" ✗); the
+  anti-glare feature **40**; the feature **30**, party type STUDENT. (b) Student: 100 +
+  30 = **130**; non-student: 120 + 40 = **160**. How: the base prices compete among
+  themselves (the student's most specific wins), the feature's among themselves, then the
+  feature's winner is **added** on top of the base's winner. The totals not computed, or
+  "added" not said ✗ (the 12-08 miss). Full: (c) the combined row repeats both facts; a
+  change to the coating's student price must be found in every combination row; the
+  components are the facts, the total is computed.
+- **Q7 key (category rollup; Jardinería Olmo, Tijera Pro 20; maintenance).** (a)
+  `product_category_rollup`: Tools → Hand tools; Hand tools → Pruning shears; Gifts →
+  Gardener gifts; Gardener gifts → **Pruning shears** (two parents: a network, not a
+  tree). One `product_category_classification`: Tijera Pro 20 → **Pruning shears** only,
+  from a date, primary. (b) The ancestors come through the rollup: a report under Hand
+  tools, Tools, Gardener gifts or Gifts already reaches it; a row on a parent too would
+  count it twice there and duplicate a fact the rollup already holds. Full: (c) yes,
+  through Gardener gifts up to Gifts; once, since one path leads there (a walk that can
+  meet a category by two paths must count distinct products).
