@@ -184,7 +184,7 @@ here. Five gaps and retests, then two maintenance on the oldest 4s (2026-11-14).
 
 - [x] Q1 · Ch 2 · person details (1) · retest: typed dated name and status rows, the old ones closed; a passport under each citizenship, and why (Clínica Rivera) · 1 → 2: dated rows ✓ cold, passports on the person again
 - [x] Q2 · Ch 4 · addendum (3) · retest cold for 4: the target on each row, the draft now on the clause (Aguas Sierra, agreement 450) · 3 → 4: both targets held cold
-- [ ] Q3 · Ch 3 · feature prices add on top (3) · retest: the two totals computed, the add said (Ópticas Lince)
+- [x] Q3 · Ch 3 · feature prices add on top (3) · retest: the two totals computed, the add said (Ópticas Lince) · 3 → 4: both totals and the add, cold
 - [ ] Q4 · Ch 4 · quote (3) · retest: PRODUCT_QUOTE by name, valid thru exclusive, each item tied to its request item (Toldos Brisa)
 - [ ] Q5 · Ch 4 · applicability (3) · retest: the walk (date, customer role, product, the ship-to up to the region), the component written out (Conservas Mar, agreement 720)
 - [ ] Q6 · Ch 2 · party relationship + type (4) · maintenance, last 2026-11-14: distributor channel, contact → the organization, the channel ended and a customer relationship started (Editorial Brújula)

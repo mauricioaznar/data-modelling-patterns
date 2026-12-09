@@ -1609,3 +1609,10 @@ Scores: price components 2 → 3; feature prices stay at 2.
   count it twice there and duplicate a fact the rollup already holds. Full: (c) yes,
   through Gardener gifts up to Gifts; once, since one path leads there (a walk that can
   meet a category by two paths must count distinct products).
+
+### 2026-12-09: round 2026-12-09 Q3, feature prices, short (Ópticas Lince; key above)
+- (a) Four base price rows, one-time: Aura 120 and 100 for students, coating 40 and 30 for
+  students, students as a party type ✓ cold. No from dates ~.
+- (b) 160 and 130, computed ✓; the most specific base wins within the product and within the
+  feature, then the winners add up ✓ cold: the 12-08 miss (totals and the add) fixed.
+- Feature prices **3 → 4**.
