@@ -127,7 +127,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **Cue:** "Who is this, what are they to us, and how are they tied to each other?"
 - **Hook:** people wearing hats
 - **Mantra:** A party is who; a role is one end it holds (its hat); a relationship is the bond between
-  two ends, and a type names each end; a class says what it is underneath. A person's details
+  two ends, and a type names each end; it carries a priority and a status, current only, so
+  the dates win; a class says what it is underneath. A person's details
   are dated rows, not columns, and a passport belongs to a citizenship; an organization points
   at a leaf type, legal or informal. Seven types: CAPS
   point at us, REC each its own way.
@@ -136,7 +137,10 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 
 - **S:** `party` (person or organization: one supertype, a `party_kind` discriminator) ·
   `party_role` (a party plays a `role_type`, dated) · `party_relationship` (from party role →
-  to party role, of a `party_relationship_type` that says which role types it joins) ·
+  to party role, of a `party_relationship_type` that says which role types it joins;
+  `priority_type_id` and `status_type_id` on it, plain FKs to lookups, one value each with
+  no dates: a stale status loses to the thru date, and "when did it go on hold" needs a dated
+  status table) ·
   `party_classification` (what a party *is*, e.g. an industry or a size band, vs. what it
   *does* for us) · person details: `person_name` (typed FIRST, LAST…, dated: a new
   surname closes the old row), `marital_status` (dated), `citizenship` (person → a
