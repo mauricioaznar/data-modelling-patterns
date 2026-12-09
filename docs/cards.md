@@ -127,7 +127,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **Cue:** "Who is this, what are they to us, and how are they tied to each other?"
 - **Hook:** people wearing hats
 - **Mantra:** A party is who; a role is one end it holds (its hat); a relationship is the bond between
-  two ends, and a type names each end; a class says what it is underneath. Seven types: CAPS
+  two ends, and a type names each end; a class says what it is underneath. A person's details
+  are dated rows, not columns, and a passport belongs to a citizenship. Seven types: CAPS
   point at us, REC each its own way.
 
 <details><summary>Key</summary>
@@ -136,7 +137,10 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   `party_role` (a party plays a `role_type`, dated) · `party_relationship` (from party role →
   to party role, of a `party_relationship_type` that says which role types it joins) ·
   `party_classification` (what a party *is*, e.g. an industry or a size band, vs. what it
-  *does* for us).
+  *does* for us) · person details: `person_name` (typed FIRST, LAST…, dated: a new
+  surname closes the old row), `marital_status` (dated), `citizenship` (person → a
+  COUNTRY, dated) ← `passport` (number, issue and expiration dates: a country issues it
+  to its citizen, so two citizenships, a passport under each).
 - **W:** the same company is a customer, a supplier and a partner at once. Naive model:
   separate customer and supplier tables, so the name and address are duplicated, drift, and
   "everyone we deal with" needs a union.
@@ -145,9 +149,12 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   specific vs generic). Agencia Ola, selling our trips on commission, made a contractor (an
   agent: an organization role); Pedro, Agencia Ola's contact, aimed at us (2026-11-07);
   Distribuciones Norte, selling our gift cards on commission, made a distributor and a
-  customer, and Inés's contact written organization → person (2026-11-08).
+  customer, and Inés's contact written organization → person (2026-11-08). Emma Clarke
+  married: her surname and marital status overwritten as values on the person, and her
+  passport hung on the person, not the citizenship (2026-12-08).
 - **D:** party ← party_role → role_type; party_relationship → party_role twice;
-  party_relationship → party_relationship_type → role_type twice.
+  party_relationship → party_relationship_type → role_type twice; person ← person_name,
+  marital_status, citizenship ← passport.
 - **CAPS** (the seven types, part 1: each points at us, from role → to role):
   **C** customer relationship (CUSTOMER → INTERNAL_ORGANIZATION) ·
   **A** distribution channel relationship (DISTRIBUTION_CHANNEL, i.e. an AGENT or a
