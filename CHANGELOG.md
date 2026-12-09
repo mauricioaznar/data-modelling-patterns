@@ -23,6 +23,9 @@ and any decisions made.
 
 **Next**
 - Re-import the Anki export (cards 1 and 15 changed).
+- Progress: 45 of 71 concepts at 4 (Ch 2 8/19, Ch 3 14/25, Ch 4 23/27). 14 of Ch 2 and Ch 3's
+  21 threes are untested since October. Proposed, not yet agreed: next round takes five of
+  those plus person details and party relationship, no maintenance.
 - Next round: person details (the passport under its citizenship, cold), party relationship
   (the contact's and employment's direction), then the rested 3s: quote item,
   acceptance, category classification's thru, the kit's price reason, organization
