@@ -1577,3 +1577,14 @@ Scores: price components 2 → 3; feature prices stay at 2.
 - Follow-up: the user meant the product-side option as a FK (`primary_category_id`), not a flag, so (b) made more sense than read: a real alternative. Its cost: two places say the same thing (the FK can name a category the product isn't linked to: a data-quality query), and no dates, so the main category has no history. My feedback first assumed a flag (blame mine).
 - Category classification **stays 3** (primary ✓; the exclusive thru missed again).
 
+### 2026-12-08: round 2026-12-08b Q5, a kit priced as its own product, short (Tés Monte; key above)
+- (a) Two COMPONENT associations from the kit: → teapot qty 1, → tin qty 2, from
+  2027-03-01, thru null ✓ (dates added mid-answer). The kit's price "a separate price
+  component row", 36, not written out ~; nothing put on the association ✓ by implication.
+  The parts' sum given as 25 + 8 ✗ (2 tins: 25 + 2×8 = 41).
+- (b) ✗ "The kit carries more than its parts (labour, packaging), hence 36": the numbers
+  say the opposite, the kit is €5 cheaper (a bundle price). Not said: the kit is a product
+  sold at its own price, a business decision; the parts' prices are what each sells for
+  alone and can change; a derived price isn't the price, and storing both is one fact twice.
+- A kit priced as its own product **stays 3** (rows ✓; the reason missed).
+
