@@ -185,7 +185,7 @@ at 3 that the first round didn't touch.
 
 - [x] Q1 · Ch 2 · person details (0) · first test: dated typed names, marital status, passport under citizenship (Academia Norte) · 0 → 1: name and status overwritten, passport on the person
 - [x] Q2 · Ch 2 · organization type (0) · first test: a leaf type each, hierarchy vs a table per kind and its cost (Asesoría Vela) · 0 → 3: leaves right (names shape-only), the cost half-said
-- [ ] Q3 · Ch 2 · priority / status types (0) · first test: on the relationship, current only, the dates win (Seguros Alba)
+- [x] Q3 · Ch 2 · priority / status types (0) · first test: on the relationship, current only, the dates win (Seguros Alba) · 0 → 3: right, but the wording leaned
 - [ ] Q4 · Ch 3 · category classification (3) · retest: primary on the link, the seasonal row's exclusive thru (Menaje Kaito)
 - [ ] Q5 · Ch 3 · a kit priced as its own product (3) · retest: COMPONENT rows with quantities, the kit's own price, none on the link (Tés Monte)
 - [ ] Q6 · Ch 4 · request type (3) · retest: RFQ and RFP by name, the type is what we ask (Hotel Brezo)

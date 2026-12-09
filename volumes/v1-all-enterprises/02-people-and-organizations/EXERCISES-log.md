@@ -1233,3 +1233,17 @@ Misunderstandings and reinforce attempts, oldest first.
   FAMILY, OTHER_INFORMAL); organization types added to card 1 (the user's call).
 - Organization type **0 → 3**.
 
+### 2026-12-08: round 2026-12-08b Q3, priority and status types, short, first test (Seguros Alba; key above)
+- First "I don't know", then a guess. The user said the wording leaned on the answer: "our
+  relationship with" points at the relationship. Fair: blame mostly the question's (~70/30).
+- (a) Priority on the relationship, from a lookup of priorities (a number considered,
+  dropped) ✓; Faro's relationship top priority ✓; a status on the relationship, Prado's on
+  hold ✓. Faro seen as a distribution channel ✓ (unasked). Rows not written out ~ (roles
+  at each end not named).
+- (b) The thru date says ended, the status says on hold; believe the dates, the status
+  went stale because someone forgot it ✓. ~ Said "believe the party_relationship table":
+  the status is a column of that same row, so it's the thru date over the status column.
+  Not said: the status is a current value with no history.
+- Priority / status types **0 → 3** (right cold, but the wording leaned; a fresh scenario
+  that doesn't say "relationship" for a 4).
+
