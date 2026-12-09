@@ -188,8 +188,8 @@ here. Five gaps and retests, then two maintenance on the oldest 4s (2026-11-14).
 - [x] Q4 · Ch 4 · quote (3) · retest: PRODUCT_QUOTE by name, valid thru exclusive, each item tied to its request item (Toldos Brisa) · 3 → 4: all three fixed, cold
 - [x] Q5 · Ch 4 · applicability (3) · retest: the walk (date, customer role, product, the ship-to up to the region), the component written out (Conservas Mar, agreement 720) · 3 → 4: the whole walk, cold; the component not said
 - [x] Q6 · Ch 2 · party relationship + type (4) · maintenance, last 2026-11-14: distributor channel, contact → the organization, the channel ended and a customer relationship started (Editorial Brújula) · 4 → 3: the contact reversed; the customer row seen from the start, better than the key
-- [ ] Q7 · Ch 3 · category rollup (4) · maintenance, last 2026-11-14: two parents, classified at the leaf only (Jardinería Olmo)
-- [ ] Distinctions for the round (practice.md)
+- [x] Q7 · Ch 3 · category rollup (4) · maintenance, last 2026-11-14: two parents, classified at the leaf only (Jardinería Olmo) · holds 4
+- [x] Distinctions for the round (practice.md) · no new card: card 1's Trap (the contact and employment arrows); card 15 changed during the round (the addendum's text)
 
 ## Question round 2026-12-08b (short, no maintenance)
 

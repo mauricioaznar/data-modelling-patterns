@@ -1617,3 +1617,12 @@ Scores: price components 2 → 3; feature prices stay at 2.
 - (b) 160 and 130, computed ✓; the most specific base wins within the product and within the
   feature, then the winners add up ✓ cold: the 12-08 miss (totals and the add) fixed.
 - Feature prices **3 → 4**.
+
+### 2026-12-09: round 2026-12-09 Q7, category rollup, short (Jardinería Olmo; maintenance)
+- (a) The four rollup rows, pruning shears under both hand tools and gardener gifts, and the
+  Tijera Pro 20 on pruning shears only, primary ✓ cold. No dates given, as the user pointed
+  out.
+- (b) A second row on a parent makes a report count it twice ✓. "A leaf" ~: the rule is the
+  most specific category that fits, leaf or not; the parents reached through the rollup
+  left implied.
+- Category rollup **holds 4**.

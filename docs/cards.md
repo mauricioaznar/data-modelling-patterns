@@ -157,7 +157,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   specific vs generic). Agencia Ola, selling our trips on commission, made a contractor (an
   agent: an organization role); Pedro, Agencia Ola's contact, aimed at us (2026-11-07);
   Distribuciones Norte, selling our gift cards on commission, made a distributor and a
-  customer, and Inés's contact written organization → person (2026-11-08). Emma Clarke
+  customer, and Inés's contact written organization → person (2026-11-08); then Marta's
+  the same way, and from memory employment and the contact both pointed at us. Emma Clarke
   married: her surname and marital status overwritten as values on the person, and her
   passport hung on the person, not the citizenship (2026-12-08).
 - **D:** party ← party_role → role_type; party_relationship → party_role twice;

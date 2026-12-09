@@ -11,13 +11,20 @@ and any decisions made.
   item links, the applicability walk) and two maintenance on the oldest 4s, 2026-11-14
   (party relationships, category rollup). Wording in `docs/round-2026-12-09.md`, keys in
   the Ch 2, Ch 3 and Ch 4 logs, order in TODO.
+- Round 2026-12-09 graded live: person details 1 → 2 (dated rows, but passports on the
+  person again); addendum, feature prices, quote and applicability all 3 → 4; party
+  relationship 4 → 3 (the contact reversed); category rollup holds 4. Two of Claude's marks
+  corrected by the user (the addendum's old value, ungiven dates), and the Q6 key (a
+  distributor is a customer from the start). Distinctions: no new card; card 1's Trap.
 
 **Decisions**
 - An addendum's text holds the old and the new value (the user's call, on Claude's
   recommendation; was old only, 12-04): a draft's new value is stored nowhere else. Card 15.
 
 **Next**
-- Grade round 2026-12-09 as the answers come back. Rested this round: quote item,
+- Re-import the Anki export (cards 1 and 15 changed).
+- Next round: person details (the passport under its citizenship, cold), party relationship
+  (the contact's and employment's direction), then the rested 3s: quote item,
   acceptance, category classification's thru, the kit's price reason, organization
   type's cost, priority/status, pricing programs, agreement to order.
 
