@@ -1362,3 +1362,10 @@ Misunderstandings and reinforce attempts, oldest first.
   several passports over time ✓. Why under it and not on the person ~: the dependency (no
   citizenship, no passport) and the country read through it, unsaid.
 - Person details **2 → 3**.
+
+### 2026-12-10: round 2026-12-10 Q3, party relationships, short (Bodega Alcor; key above)
+- (a) Employment us → Lucía's EMPLOYEE, supplier relationship Duero's SUPPLIER → us, both
+  contacts CONTACT → Duero ✓ cold: the reversed contact of 12-09 fixed, and employment too.
+- (b) Answered on the rows: Iker's contact closed thru 2027-09-01 (exclusive), Sofía's new
+  from 2027-09-01, the other two left open ✓ cold. Not said in words, by choice.
+- Party relationship **3 → 4**.
