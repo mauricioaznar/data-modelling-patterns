@@ -1814,3 +1814,10 @@ Scores: price components 2 → 3; feature prices stay at 2.
 - (b) Restaurant 17 (18 and the discount), office 20 (the plain base only) ✓ cold. Why 18
   beats 20 and Gijón matching through Asturias left implied ~.
 - Price conditions **holds 4**.
+
+### 2026-12-10: round 2026-12-10b Q4, category classification, short (Papelería Sur; key above)
+- (a) Two classification rows, the primary on Bags, the seasonal thru 2027-10-01 (exclusive)
+  ✓ cold: the 12-08b slip fixed (also effectivity's, today's Q6 miss).
+- (b) A flag on the product says "main", but not in which category; it means something only
+  on the link ✓ cold.
+- Category classification **3 → 4**.

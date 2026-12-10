@@ -31,7 +31,7 @@ and any decisions made.
 
 **Next**
 - Re-import the Anki export (cards 1 and 6 changed).
-- Progress: 52 of 71 concepts at 4 (Ch 2 12/19, Ch 3 17/25, Ch 4 23/27).
+- Progress: 53 of 71 concepts at 4 (Ch 2 12/19, Ch 3 18/25, Ch 4 23/27).
 - Answer round 2026-12-10b. The round after it: unit of measure (2), person details (3). Effectivity: the thru stored inclusive again.
 - Open: an organization contact can't end at a CUSTOMER by our rule (TODO).
 
