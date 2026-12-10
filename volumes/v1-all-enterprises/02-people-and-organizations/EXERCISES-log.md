@@ -1496,3 +1496,6 @@ Misunderstandings and reinforce attempts, oldest first.
 - (b) Not stopped; a data-quality query compares the event's role + medium with the rule
   pairs ✓ cold (the 10-08 slip gone). Why the insert passes (ATTENDEE exists) unsaid ~.
 - Type / fact / rule layers **stays 3**.
+- The user read "log a contact" as adding a phone contact, not contacting someone: a fair
+  ambiguity (Claude's wording), so the event left out doesn't count. The score stays 3 on
+  the missing rows, the medium and the event holding the rule.
