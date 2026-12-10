@@ -1485,3 +1485,14 @@ Misunderstandings and reinforce attempts, oldest first.
 - (b) "No" ✓, the reason ✗: "we have no client product table". The hold has a home (the
   relationship's status); it's a current value with no dates, so it keeps no history.
 - Priority / status types **3 → 2**.
+
+### 2026-12-10: round 2026-12-10b Q2, type / fact / rule layers, short (Teatro Luna; key above)
+- (a) The rule table as allowed role + medium pairs ✓, the role types apart from the roles ✓
+  (called "communication event types" ~), the event role as a row per contact ✓. Example rows
+  not written ✗: the book's e-mail, phone and face-to-face roles recited, the text message
+  absent. The communication event left out of what grows ✗. The medium read off the contact
+  mechanism ✗ (the event points at the type itself), and the event said to hold the rule ✗
+  (nothing links them; only the query does).
+- (b) Not stopped; a data-quality query compares the event's role + medium with the rule
+  pairs ✓ cold (the 10-08 slip gone). Why the insert passes (ATTENDEE exists) unsaid ~.
+- Type / fact / rule layers **stays 3**.
