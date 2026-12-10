@@ -184,7 +184,7 @@ log and update the trackers, then tick here. Five gaps and retests, then two mai
 the oldest 4s (2026-11-14).
 
 - [x] Q1 · Ch 2 · party supertype (3) · another shot at the 4 (Hotel Balcón) · 3 → 4: the party and person rows, the missing link, cold
-- [ ] Q2 · Ch 2 · person details (2) · retest (Viajes Norte)
+- [x] Q2 · Ch 2 · person details (2) · retest (Viajes Norte) · 2 → 3: passports under their citizenships, cold; the SINGLE row missing
 - [ ] Q3 · Ch 2 · party relationship + type (3) · retest (Bodega Alcor)
 - [ ] Q4 · Ch 3 · unit of measure + conversion (3) · untested since October (Semillas Vega)
 - [ ] Q5 · Ch 3 · components level by level (3) · untested since October (Luces Nube)

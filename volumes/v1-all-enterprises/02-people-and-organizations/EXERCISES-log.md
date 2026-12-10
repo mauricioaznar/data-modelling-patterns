@@ -1351,3 +1351,14 @@ Misunderstandings and reinforce attempts, oldest first.
   wrong as not caused by the split; corrected by the user: the question asked what's wrong
   with the two tables, not with splitting.
 - Party supertype **3 → 4**.
+
+### 2026-12-10: round 2026-12-10 Q2, person details, short (Viajes Norte; key above)
+- (a) Two citizenship rows, each dated, and each passport under its own citizenship, issued
+  and expires as printed ✓ cold: the 12-08b and 12-09 miss fixed. Marital status in its own
+  table ✓ (no combined details table this time). Only MARRIED written: SINGLE, closed thru
+  2027-06-04, missing ✗. Slips, not counted: Argentina from 12 Aug for 12 May, the second
+  passport expiring 2027 for 2037.
+- (b) A citizenship is a fact of its own: it can exist with no passport, and one can have
+  several passports over time ✓. Why under it and not on the person ~: the dependency (no
+  citizenship, no passport) and the country read through it, unsaid.
+- Person details **2 → 3**.
