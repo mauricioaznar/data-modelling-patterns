@@ -174,6 +174,24 @@ trackers as usual, then tick here. Gaps: 12-02's misses; maintenance goes to the
 - [x] After the round (the user's call): card 7's mantra to carry the stock row's kind (serialized or not) and status (good…), left off on 12-02 and 12-03 · done: "physical stock, serialized or not, in a status, in one place"
 - [x] Not tested this round: the request type alone (3; named inside Q1's b) · tested in round 2026-12-08b Q6, 3 → 4
 
+## Question round 2026-12-10 (short)
+
+Scope Ch 2 and Ch 3 (the user's call). All seven are in
+[docs/round-2026-12-10.md](docs/round-2026-12-10.md), short versions first, with no keys.
+The keys are in the Ch 2 (Q1, Q2, Q3, Q6) and Ch 3 (Q4, Q5, Q7) logs under "2026-12-10:
+question round, pending": **don't open them before grading**. Read each answer back, grade,
+log and update the trackers, then tick here. Five gaps and retests, then two maintenance on
+the oldest 4s (2026-11-14).
+
+- [ ] Q1 · Ch 2 · party supertype (3) · another shot at the 4 (Hotel Balcón)
+- [ ] Q2 · Ch 2 · person details (2) · retest (Viajes Norte)
+- [ ] Q3 · Ch 2 · party relationship + type (3) · retest (Bodega Alcor)
+- [ ] Q4 · Ch 3 · unit of measure + conversion (3) · untested since October (Semillas Vega)
+- [ ] Q5 · Ch 3 · components level by level (3) · untested since October (Luces Nube)
+- [ ] Q6 · Ch 2 · party role + role type (4) · maintenance (Estudio Palma)
+- [ ] Q7 · Ch 3 · price conditions (4) · maintenance (Cafés Brezo)
+- [ ] Distinctions for the round (practice.md)
+
 ## Question round 2026-12-09 (short)
 
 Scope cards 1–16. All seven are in [docs/round-2026-12-09.md](docs/round-2026-12-09.md),

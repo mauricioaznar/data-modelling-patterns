@@ -1626,3 +1626,32 @@ Scores: price components 2 → 3; feature prices stay at 2.
   most specific category that fits, leaf or not; the parents reached through the rollup
   left implied.
 - Category rollup **holds 4**.
+
+### 2026-12-10: question round, pending (wording in `docs/round-2026-12-10.md`; order in TODO)
+- **Q4 key (unit of measure + conversion; Semillas Vega; from 3).** (a) Keep only 1 KG =
+  1,000 G: true for every product. The two sachet rows contradict each other, because the
+  seeds in a sachet are a fact of the **product**, and a conversion is per unit pair. Instead:
+  each seed product's unit is SACHET (or EACH), plus a DIMENSION `product_feature` each,
+  50 and 20, its unit SEED, with a `product_feature_applicability` row tying it to its
+  product (REQUIRED; STANDARD ~). The 50 on the product itself, or a unit per pack size
+  (SACHET_50), ✗. Grass seed's unit is KG (unasked). (b) 30 × 50 + 40 × 20 = **2,300**:
+  units sold × the dimension's number, then add. Full: (c) "1 sachet" would have two answers
+  and the row names no product to choose by.
+- **Q5 key (components level by level; Luces Nube; from 3).** (a) Five COMPONENT rows, whole →
+  part, `quantity_used`: lamp → base 1, **build**; lamp → arm 2, **build**; arm → tube 3,
+  **build**; set → lamp 1, **package**; set → bulb 2, **package**. Decided by the **child's
+  `good_kind`**: base and tube raw material, arm subassembly → build; lamp and bulb finished
+  good → package. Not the parent, not whether it's bought in (the bulb is bought and
+  finished; the 10-30 slip), not the association type. No from dates given, so don't count
+  them. (b) 10 × 1 × 2 × 3 = **60**: multiply down the levels (adding them ✗, the 10-19
+  slip). Full: (c) the kind is the good's role in making, not its source; sold as it comes,
+  so finished.
+- **Q7 key (price conditions; Cafés Brezo; maintenance).** (a) Three `price_component` rows on
+  the bag: BASE_PRICE **20**, no conditions; BASE_PRICE **18**, party type RESTAURANT;
+  DISCOUNT **€1**, geographic boundary Asturias **and** quantity break from 10, from
+  2027-11-01 thru **2028-01-01** (exclusive). Both conditions on the one row; a role or
+  "customer" for the party type ✗. The bases' from dates weren't given, so don't count them.
+  (b) Restaurant: 18 wins as the more specific base, the discount matches → **17**. Office:
+  the 20 base only (8 bags miss the break) → **20**. Gijón matches through containment in
+  Asturias. Full: (c) an empty condition means any, so every order of 10 or more, anywhere,
+  gets €1 off.

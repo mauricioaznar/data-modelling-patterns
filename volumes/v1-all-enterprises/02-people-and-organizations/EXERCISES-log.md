@@ -1301,3 +1301,41 @@ Misunderstandings and reinforce attempts, oldest first.
 - Party relationship **4 → 3** (the reversed contact).
 - Follow-up in chat, the REC part of card 1 recalled: rollup unit → parent ✓; employment as
   employee → us ✗ (us → employee); contact → us ✗ (→ the organization they represent).
+
+### 2026-12-10: question round, pending (wording in `docs/round-2026-12-10.md`; order in TODO)
+- **Q1 key (party supertype; Hotel Balcón, Raúl Soto; retest from 3).** (a) One `party`
+  (kind PERSON), one `person` on the same id, his name (a `person_name` row or rows), and
+  two `party_role` rows **on that one party**: CUSTOMER (guest) from 2026-01-10, EMPLOYEE
+  from 2027-03-01, both thru null (still a guest: CUSTOMER stays open). No party or person
+  row ✗ (the 12-09b miss). The role name GUEST passes. (b) Any two that differ: the phone or
+  name changed in one table and not the other (two answers); **nothing says the two rows are
+  one person**, so counts and questions across them ("which employees are also guests?")
+  fail; each new role needs a new table, its details copied again. Lost history alone ~
+  (true, but not caused by the split). Full: (c) one person, no drift; still a schema change
+  per role, no dates on a role, no organizations.
+- **Q2 key (person details; Viajes Norte, Nadia Rossi; retest from 2).** (a)
+  `marital_status`: SINGLE thru **2027-06-04** (exclusive; any start date), MARRIED from
+  2027-06-04. Two `citizenship` rows: Nadia → Italy from 1990-08-20, Nadia → Argentina from
+  2027-05-12. Two `passport` rows, **each → its citizenship**, number, issue and expiry as
+  printed (not from/thru, no +1). A passport on the person, or one combined details table,
+  ✗ (the 12-08b and 12-09 misses). (b) A country issues a passport to its citizen: no
+  citizenship, no passport. Through the citizenship we get both the person and the country;
+  a country column on the passport would repeat the fact and could contradict it. "To
+  avoid nulls" ✗. Full: (c) the Argentina citizenship gets thru 2029-01-01; the row stays.
+  The passport's printed dates don't change.
+- **Q3 key (party relationship; Bodega Alcor; retest from 3).** (a) EMPLOYMENT **our
+  INTERNAL_ORGANIZATION → Lucía's EMPLOYEE**, 2026-06-01; SUPPLIER_RELATIONSHIP Duero's
+  SUPPLIER → our INTERNAL_ORGANIZATION, 2027-03-01; ORGANIZATION_CONTACT **Iker's CONTACT →
+  Duero** (its SUPPLIER role), 2027-03-01 or any sensible date. The contact → us, or
+  reversed, ✗ (the 12-09 miss). (b) Changes: Iker's contact row, thru **2027-09-01**
+  (exclusive). New: ORGANIZATION_CONTACT Sofía's CONTACT → Duero from 2027-09-01. Stay: the
+  supplier relationship and Lucía's employment. Editing Iker's row to Sofía ✗ (the history).
+  Full: (c) his EMPLOYEE role and an EMPLOYMENT us → Iker from 2027-09-01; his party is
+  reused, no relationship row is.
+- **Q6 key (party role + role type; Estudio Palma, Cristales Roa; maintenance).** (a) Us:
+  INTERNAL_ORGANIZATION from 2020-01-01. Roa: SUPPLIER from 2027-02-01 thru **2027-10-01**
+  (exclusive); CUSTOMER from 2027-06-01, thru null. (b) The relationship's two ends **point
+  at role rows** (foreign keys), so it can't exist without them; and a role says what a
+  party is on its own, with its own dates, and can stand with no relationship or outlive
+  one. Either half with a clear reason passes; the first alone ~. Full: (c) one value at a
+  time, so supplier and customer can't both hold, and no dates.

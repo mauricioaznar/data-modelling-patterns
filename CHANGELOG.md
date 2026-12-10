@@ -3,6 +3,17 @@
 One entry per working session, newest first. Each entry covers what was studied, what was built,
 and any decisions made.
 
+## 2026-12-10
+
+**Built**
+- Round 2026-12-10 written (short, scope Ch 2 and Ch 3): five gaps (party supertype, person
+  details, party relationship, unit of measure, components) and two maintenance on the
+  oldest 4s, 2026-11-14 (party role + type, price conditions). Wording in
+  `docs/round-2026-12-10.md`, keys in the Ch 2 and Ch 3 logs, order in TODO.
+
+**Next**
+- Grade round 2026-12-10 as the answers come in.
+
 ## 2026-12-09
 
 **Built**
