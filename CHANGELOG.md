@@ -17,11 +17,14 @@ and any decisions made.
   Claude's marks corrected by the user (Q1's third flaw). Distinctions: no new card; Traps
   on cards 1 and 6.
 
+- Round 2026-12-10b written (short, Ch 2 and Ch 3): seven gaps, no maintenance, all cold (the
+  user's call), on seven different 3s left alone since 2026-12-08. Wording in
+  `docs/round-2026-12-10b.md`, keys in the Ch 2 and Ch 3 logs, order in TODO.
+
 **Next**
 - Re-import the Anki export (cards 1 and 6 changed).
 - Progress: 52 of 71 concepts at 4 (Ch 2 12/19, Ch 3 17/25, Ch 4 23/27).
-- Next round: unit of measure (2) and person details (3), then the rested 3s of Ch 2 and
-  Ch 3. Effectivity: the thru stored inclusive again.
+- Answer round 2026-12-10b. The round after it: unit of measure (2), person details (3). Effectivity: the thru stored inclusive again.
 - Open: an organization contact can't end at a CUSTOMER by our rule (TODO).
 
 ## 2026-12-09

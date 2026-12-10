@@ -1679,3 +1679,36 @@ Scores: price components 2 → 3; feature prices stay at 2.
 - (b) Restaurant 17 (18 and the discount), office 20 (the plain base only) ✓ cold. Why 18
   beats 20 and Gijón matching through Asturias left implied ~.
 - Price conditions **holds 4**.
+
+### 2026-12-10b: question round, pending (wording in `docs/round-2026-12-10b.md`; order in TODO)
+- **Q4 key (category classification; Papelería Sur, Nomad backpack; retest from 3).** (a) Two
+  `product_category_classification` rows: Nomad → "Bags" from 2026-03-01, thru null,
+  **primary true**; Nomad → "Back to school" from 2027-08-15 thru **2027-10-01**
+  (exclusive), primary false. Category on the product ✗. (b) It tells us only that the
+  product has a main category (or, worse, nothing), and leaves out **which one**: main is a
+  fact about the product in a category, so it belongs on the link. Full: (c) the backpack
+  counts once per category; count the primary row only.
+- **Q5 key (market interest; Equipos Duna; from 3, untested since October).** (a) One
+  `market_interest` row: party type RESTAURANT → category Cold rooms, from 2026-01-01, thru
+  null. A type and a category, not Mesón Lirio and not one product ✗. (b) From the row's
+  party type to the **current `party_classification`** rows with that type, to their
+  parties. Roles don't do it (not all are customers yet). The purchase changes **nothing**:
+  the row is knowledge about a kind of party; the sale is a fact about one party (an order,
+  Ch 4). Full: (c) the row gets thru 2028-04-01 (exclusive); it isn't deleted.
+- **Q6 key (variance; Mercería Arco; from 3, untested since October).** (a) One
+  `inventory_item_variance` on the blue spools' stock row: 2027-11-30, **−4**, reason
+  THEFT; and the stock row's quantity on hand **updated 40 → 36** (no new stock row).
+  **Nothing for red**: no gap, no row. 36 as the variance's quantity ✗ (the gap, not the
+  count; the October slip); on the product ✗. (b) **36**, read from the stock row alone; the
+  variance is the why, already in the 36. Taking the 4 off again (32) ✗. Leaving the stock
+  row at 40 and subtracting on read: 36, but ~ (the convention the user argued for in
+  October, not adopted). Full: (c) every reader must subtract; one that forgets reads 40,
+  and mixing the two subtracts twice.
+- **Q7 key (a kit's own price; Jabones Lino; retest from 3).** (a) Three `price_component`
+  BASE_PRICE rows: soap 6 and brush 9 from 2027-01-01, **box 18** from 2027-05-01, on the box
+  product. A price on the association rows, or 6 + 6 + 9 = 21, ✗. (b) The soap's 6 row closes
+  thru **2027-09-01** and a new soap 7 row starts that day; the brush and the **box don't
+  change**: the box's price is its own, a **business decision** (here a bundle discount),
+  while the parts' prices are for each one sold alone. The soap's price overwritten ✗ (the
+  history). Full: (c) when the business wants the box always to follow its parts (sum, or
+  sum less a percentage); then it's computed, not stored as well.

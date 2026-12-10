@@ -174,6 +174,23 @@ trackers as usual, then tick here. Gaps: 12-02's misses; maintenance goes to the
 - [x] After the round (the user's call): card 7's mantra to carry the stock row's kind (serialized or not) and status (good…), left off on 12-02 and 12-03 · done: "physical stock, serialized or not, in a status, in one place"
 - [x] Not tested this round: the request type alone (3; named inside Q1's b) · tested in round 2026-12-08b Q6, 3 → 4
 
+## Question round 2026-12-10b (short)
+
+Scope Ch 2 and Ch 3, seven gaps, no maintenance, all cold (the user's call). All seven are in
+[docs/round-2026-12-10b.md](docs/round-2026-12-10b.md), short versions first, with no keys.
+The keys are in the Ch 2 (Q1–Q3) and Ch 3 (Q4–Q7) logs under "2026-12-10b: question round,
+pending": **don't open them before grading**. Read each answer back, grade, log and update
+the trackers, then tick here.
+
+- [ ] Q1 · Ch 2 · priority / status types (3) · retest (Náutica Bruma)
+- [ ] Q2 · Ch 2 · type / fact / rule layers (3) · untested since October (Teatro Luna)
+- [ ] Q3 · Ch 2 · organization type (3) · retest (Red Alma)
+- [ ] Q4 · Ch 3 · category classification (3) · retest (Papelería Sur)
+- [ ] Q5 · Ch 3 · market interest (3) · untested since October (Equipos Duna)
+- [ ] Q6 · Ch 3 · variance (3) · untested since October (Mercería Arco)
+- [ ] Q7 · Ch 3 · a kit priced as its own product (3) · retest (Jabones Lino)
+- [ ] Distinctions for the round (practice.md)
+
 ## Question round 2026-12-10 (short)
 
 Scope Ch 2 and Ch 3 (the user's call). All seven are in

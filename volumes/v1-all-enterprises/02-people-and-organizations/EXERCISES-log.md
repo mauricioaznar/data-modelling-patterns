@@ -1378,3 +1378,34 @@ Misunderstandings and reinforce attempts, oldest first.
   supplier without being ours ✓ cold; leaving the trade ends the role and the relationship
   both ✓ (unasked). The relationship's ends being foreign keys to the roles, unsaid ~.
 - Party role + role type **holds 4**; effectivity stays 3.
+
+### 2026-12-10b: question round, pending (wording in `docs/round-2026-12-10b.md`; order in TODO)
+- **Q1 key (priority and status types; Náutica Bruma, Talleres Mistral; retest from 3).** (a)
+  **Two `party_relationship` rows**: the supplier one (Mistral's SUPPLIER → our
+  INTERNAL_ORGANIZATION) from 2025-02-01, priority HIGH, and the customer one (Mistral's
+  CUSTOMER → our INTERNAL_ORGANIZATION) from 2026-06-01, priority LOW, status on hold (shape
+  only: any sensible names from the two lookups pass). On the party ✗ (one value can't say
+  first and last at once); on the role rows ✗ (the model hangs them on the relationship). A
+  thru date for the hold ✗: the relationship hasn't ended. (b) **No**: priority and status
+  are current values, overwritten with no dates; the relationship's own dates say when it
+  began and ended, not when it was on hold. Full: (c) a dated status table per relationship.
+- **Q2 key (type / fact / rule layers; Teatro Luna; retest from 3).** (a) **Types**
+  (`contact_mechanism_type` TEXT_MESSAGE; `communication_event_role_type` SENDER, RECIPIENT,
+  ATTENDEE) and the **rule** (`valid_contact_mechanism_role`: TEXT_MESSAGE + SENDER,
+  TEXT_MESSAGE + RECIPIENT), set up once; the **facts** (`communication_event`, and
+  `communication_event_role`: Carla SENDER, Bruno ATTENDEE), new rows per contact. Exact
+  table names not needed; the three layers are. Number, relationship and status rows
+  optional. No rule table, or the rule as a type row, ✗. (b) **No**: ATTENDEE is a real role
+  type, so the foreign key is satisfied and the insert succeeds; the rule row is only data.
+  A data-quality query finds it, comparing the event's medium + the role's type against the
+  allowed pairs. "The rule table blocks it" ✗ (the 10-08 slip). Full: (c) a rule row
+  TEXT_MESSAGE + CC (plus the CC type if missing); no schema change.
+- **Q3 key (organization type; Red Alma; retest from 3).** (a) Two wrong. Hilos Alba: LEGAL
+  is a grouping, so it should be the leaf, CORPORATION. The choir: an informal organization
+  with a tax id. The tax office is fine (a missing tax id is only not captured). Accepted
+  because the types are rows: the foreign key only checks the type exists, and the tax id
+  column sits on every organization; data-quality queries catch both. (b) Gain:
+  **enforcement**, the tax id only on the legal tables, and no grouping to pick by mistake.
+  Lose: **a new kind is a new table** (a schema change) instead of a row, and most tables
+  hold nothing but a key. "Fewer nulls" as the only gain ~ (the 12-08b answer). Full: (c)
+  ours: one row COOPERATIVE under LEGAL; the colleague's: a new table.
