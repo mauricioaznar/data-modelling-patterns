@@ -188,7 +188,7 @@ the oldest 4s (2026-11-14).
 - [x] Q3 · Ch 2 · party relationship + type (3) · retest (Bodega Alcor) · 3 → 4: the contact → the organization, Iker's row closed, cold
 - [x] Q4 · Ch 3 · unit of measure + conversion (3) · untested since October (Semillas Vega) · 3 → 2: the diagnosis right, the fix still a unit per pack, no dimension
 - [x] Q5 · Ch 3 · components level by level (3) · untested since October (Luces Nube) · 3 → 4: rows, the part's kind and the 60 tubes, cold
-- [ ] Q6 · Ch 2 · party role + role type (4) · maintenance (Estudio Palma)
+- [x] Q6 · Ch 2 · party role + role type (4) · maintenance (Estudio Palma) · holds 4: the three roles and the why, cold; the thru stored inclusive (effectivity)
 - [ ] Q7 · Ch 3 · price conditions (4) · maintenance (Cafés Brezo)
 - [ ] Distinctions for the round (practice.md)
 

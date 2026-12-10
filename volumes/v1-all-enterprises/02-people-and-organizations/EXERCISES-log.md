@@ -1369,3 +1369,12 @@ Misunderstandings and reinforce attempts, oldest first.
 - (b) Answered on the rows: Iker's contact closed thru 2027-09-01 (exclusive), Sofía's new
   from 2027-09-01, the other two left open ✓ cold. Not said in words, by choice.
 - Party relationship **3 → 4**.
+
+### 2026-12-10: round 2026-12-10 Q6, party role + role type, short (Estudio Palma; maintenance)
+- (a) Our INTERNAL_ORGANIZATION from 2020-01-01, Roa's SUPPLIER and CUSTOMER on the one
+  party, the customer open ✓ cold. The supplier's thru stored as 30 Sep, inclusive ✗ (1 Oct;
+  Q3 had it right): logged on effectivity, as on 12-09b, not on this row.
+- (b) The role says what a party is, the relationship what it is to us, so Roa could be a
+  supplier without being ours ✓ cold; leaving the trade ends the role and the relationship
+  both ✓ (unasked). The relationship's ends being foreign keys to the roles, unsaid ~.
+- Party role + role type **holds 4**; effectivity stays 3.
