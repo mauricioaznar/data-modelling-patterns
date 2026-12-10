@@ -1346,6 +1346,8 @@ Misunderstandings and reinforce attempts, oldest first.
   miss fixed). The party's kind (PERSON) and the names' from dates not written ~ (the dates
   weren't given).
 - (b) Nothing links the rows that stand for one real Raúl ✓ cold; the phone in two places
-  can disagree ✓ cold. A third, the old phone lost when changed ~: true, but one
-  table with a phone column loses it too, so not from the split (second time, 12-09b).
+  can disagree ✓ cold. A third, the old phone lost when changed ✓: a phone
+  column keeps no history, and dated contact mechanism rows fix it. Claude first marked it
+  wrong as not caused by the split; corrected by the user: the question asked what's wrong
+  with the two tables, not with splitting.
 - Party supertype **3 → 4**.
