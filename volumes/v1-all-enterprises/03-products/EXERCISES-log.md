@@ -1672,3 +1672,10 @@ Scores: price components 2 → 3; feature prices stay at 2.
   gone). "Or counted" as a second test ~ (raw materials are counted too).
 - (b) 10 sets = 10 lamps = 20 arms = 60 tubes ✓ cold (the 10-19 slip, adding, gone).
 - Components level by level **3 → 4**.
+
+### 2026-12-10: round 2026-12-10 Q7, price conditions, short (Cafés Brezo; maintenance)
+- (a) Two bases, 18 for the restaurant party type, and one discount row carrying both
+  Asturias and the quantity break, thru 2028-01-01 (exclusive) ✓ cold.
+- (b) Restaurant 17 (18 and the discount), office 20 (the plain base only) ✓ cold. Why 18
+  beats 20 and Gijón matching through Asturias left implied ~.
+- Price conditions **holds 4**.

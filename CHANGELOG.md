@@ -11,8 +11,18 @@ and any decisions made.
   oldest 4s, 2026-11-14 (party role + type, price conditions). Wording in
   `docs/round-2026-12-10.md`, keys in the Ch 2 and Ch 3 logs, order in TODO.
 
+- Round 2026-12-10 graded live: party supertype, party relationship and components 3 → 4;
+  person details 2 → 3 (the passports on their citizenships, cold); unit of measure 3 → 2 (a
+  sachet unit per product, no dimension); party role and price conditions hold 4. One of
+  Claude's marks corrected by the user (Q1's third flaw). Distinctions: no new card; Traps
+  on cards 1 and 6.
+
 **Next**
-- Grade round 2026-12-10 as the answers come in.
+- Re-import the Anki export (cards 1 and 6 changed).
+- Progress: 52 of 71 concepts at 4 (Ch 2 12/19, Ch 3 17/25, Ch 4 23/27).
+- Next round: unit of measure (2) and person details (3), then the rested 3s of Ch 2 and
+  Ch 3. Effectivity: the thru stored inclusive again.
+- Open: an organization contact can't end at a CUSTOMER by our rule (TODO).
 
 ## 2026-12-09
 

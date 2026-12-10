@@ -189,8 +189,9 @@ the oldest 4s (2026-11-14).
 - [x] Q4 · Ch 3 · unit of measure + conversion (3) · untested since October (Semillas Vega) · 3 → 2: the diagnosis right, the fix still a unit per pack, no dimension
 - [x] Q5 · Ch 3 · components level by level (3) · untested since October (Luces Nube) · 3 → 4: rows, the part's kind and the 60 tubes, cold
 - [x] Q6 · Ch 2 · party role + role type (4) · maintenance (Estudio Palma) · holds 4: the three roles and the why, cold; the thru stored inclusive (effectivity)
-- [ ] Q7 · Ch 3 · price conditions (4) · maintenance (Cafés Brezo)
-- [ ] Distinctions for the round (practice.md)
+- [x] Q7 · Ch 3 · price conditions (4) · maintenance (Cafés Brezo) · holds 4: rows and both prices, cold
+- [x] Distinctions for the round (practice.md) · no new card: Traps on cards 1 (the status never written) and 6 (a sachet per product)
+- [ ] Our rule that an organization contact ends at an ORGANIZATION_ROLE leaves out CUSTOMER (which sits outside it), so a customer company's contact breaks it: widen it? (the user's find, 2026-12-10)
 
 ## Question round 2026-12-09 (short)
 

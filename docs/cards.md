@@ -163,6 +163,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   passport hung on the person, not the citizenship (2026-12-08).
   Noa, student and then teacher: the two roles hung on a name, with no party or person row
   for both to point at (2026-12-09).
+  Nadia, single until the wedding: only the married row written. No row means unknown, so a
+  known SINGLE gets its own row, closed that day.
 - **D:** party ← party_role → role_type; party_relationship → party_role twice;
   party_relationship → party_relationship_type → role_type twice; person ← person_name,
   marital_status, citizenship ← passport.
@@ -331,6 +333,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   contents in a SHEET dimension.
 - **T:** applicability is feature ↔ **product**; interaction is feature ↔ **feature** (you mixed
   them up once). Null product on an interaction = it holds everywhere.
+  Sachets of 50 and of 20 seeds "fixed" with a tomato sachet and a sunflower sachet: still a
+  unit per product. One SACHET unit, and 50 SEED as the dimension.
 - **D:** product ← applicability → feature; feature ← interaction → feature (twice) and →
   product (optional); feature → uom.
 </details>
