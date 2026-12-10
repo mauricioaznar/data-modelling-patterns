@@ -16,14 +16,21 @@ and any decisions made.
   relationship 4 → 3 (the contact reversed); category rollup holds 4. Two of Claude's marks
   corrected by the user (the addendum's old value, ungiven dates), and the Q6 key (a
   distributor is a customer from the start). Distinctions: no new card; card 1's Trap.
+- Round 2026-12-09b, live in chat and unwritten (short, seven gaps from Ch 2 and Ch 3, no
+  maintenance, the user's call): contact mechanism, manufacturer vs supplier, charge kind and
+  facility 3 → 4; non-solicitation, party supertype and identification codes stay 3; Q5
+  (subtype vs type row) not counted, as it left the submodels. Card 8's mantra reworded by
+  the user: the most specific base wins per charge.
 
 **Decisions**
 - An addendum's text holds the old and the new value (the user's call, on Claude's
   recommendation; was old only, 12-04): a draft's new value is stored nowhere else. Card 15.
 
 **Next**
-- Re-import the Anki export (cards 1 and 15 changed).
-- Progress: 45 of 71 concepts at 4 (Ch 2 8/19, Ch 3 14/25, Ch 4 23/27). 14 of Ch 2 and Ch 3's
+- Re-import the Anki export (cards 1, 8 and 15 changed).
+- First next round: party supertype (the party and person rows first), the user asked for
+  another shot at the 4.
+- Progress: 49 of 71 concepts at 4 (Ch 2 10/19, Ch 3 16/25, Ch 4 23/27). 14 of Ch 2 and Ch 3's
   21 threes are untested since October. Proposed, not yet agreed: next round takes five of
   those plus person details and party relationship, no maintenance.
 - Next round: person details (the passport under its citizenship, cold), party relationship
