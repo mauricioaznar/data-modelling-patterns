@@ -19,7 +19,15 @@ and any decisions made.
 
 - Round 2026-12-10b written (short, Ch 2 and Ch 3): seven gaps, no maintenance, all cold (the
   user's call), on seven different 3s left alone since 2026-12-08. Wording in
-  `docs/round-2026-12-10b.md`, keys in the Ch 2 and Ch 3 logs, order in TODO.
+  `docs/round-2026-12-10b.md`, keys in `docs/keys/round-2026-12-10b.md`, order in TODO.
+
+- Rounds made cheaper on context: `npm run round` (gaps, oldest 4s, pending round, used
+  scenario names; also `used` and `tables`). Tracker evidence cut to the latest entry, the
+  rest moved to the logs; Ch 4's rows got their missing `Next` cells. Keys now in `docs/keys/`.
+
+**Decisions**
+- Finished rounds leave TODO for `docs/rounds-done.md` (27 moved). A question round starts
+  from `npm run round`, not from the trackers, logs or TODO.
 
 **Next**
 - Re-import the Anki export (cards 1 and 6 changed).

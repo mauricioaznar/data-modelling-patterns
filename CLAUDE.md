@@ -155,9 +155,11 @@ the user, tease with nicknames, so the sessions stay fun.
   with the user before starting.
 
 ## Tracking progress
-- **Start of session:** read `TODO.md`, the latest `CHANGELOG.md` entry and the current
-  chapter's `STATUS.md` to pick up where we left off.
-- **Keep context small:** read files in slices (the section you need, found with grep), not
+- **Start of session:** for a question round, run `npm run round` and read nothing else first
+  (the user's call, 2026-12-10). For chapter work, read the chapter's lines in `TODO.md`, the
+  latest `CHANGELOG.md` entry and the chapter's `STATUS.md`, each as a slice.
+- **Keep context small:** never read `docs/rounds-done.md`, `docs/keys/` (except the round being
+  graded) or a whole log. Read files in slices (the section you need, found with grep), not
   whole. Later chapters reach earlier ones through `NOTES.md`, not schema or seed.
 - **Cross-chapter questions:** read the volume's `MAP.md` first (e.g.
   `volumes/v1-all-enterprises/MAP.md`), then only the slices it points to. Its `~` lines are

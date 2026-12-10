@@ -34,8 +34,13 @@ of the chapter's `EXERCISES.md`.
   question and a one-line pointer to the log.
 - **`EXERCISES-log.md`**: the history. Answers by item number and the dated **gaps log**.
   Append here; read it only when a row's evidence is needed.
-- At session start, read the tracker and open threads only (grep for the headings), not the
-  whole file.
+- **Tracker rows stay short** (the user's call, 2026-12-10): `Evidence` holds the **latest
+  entry only**, opening with its date (`YYYY-MM-DD`), under 650 characters. When a new entry
+  goes in, the old one moves to *Older tracker evidence* at the top of the chapter's log.
+  Six cells in every row: Concept, Fig, Tables, Level, Next, Evidence.
+- **`npm run round`** reads the trackers for you: the gaps, the oldest 4s, the pending round
+  and the scenario names already used. Don't read the trackers, the logs or the old rounds
+  to pick questions.
 
 ## Steps (per submodel)
 - **0. Tracker rows.** One row per concept (a pattern or a small group of tables that make
@@ -130,6 +135,15 @@ of the chapter's `EXERCISES.md`.
   for the full. Don't list the columns to fill when one of them is what's tested ("which
   line it's ordered for" gave ordered for away, 2026-11-07). When a cut changes a convention's cue (e.g. "until 31 Dec" for an
   exclusive thru date), don't count the result against the user.
+- **Writing a round, cheaply** (the user's call, 2026-12-10): `npm run round` to pick the
+  rows; `npm run round -- used "Name" …` to check new scenario names; `npm run round -- tables
+  a b c` for the columns; then only the NOTES slices a question needs. The wording goes in
+  `docs/round-<date>.md`; the keys **and the tables they need** go in
+  `docs/keys/round-<date>.md`, not in the logs; the order goes in TODO.
+- **Grading a round:** open its wording and key files, nothing else unless an answer raises
+  something they don't settle. To update a row, grep it by concept. When the last question and
+  the distinctions are done, move the round's section from TODO to the top of
+  `docs/rounds-done.md`, an archive that isn't read.
 - **Show the whole round in chat once it is written** (the user's call, 2026-11-11): the
   closing message gives all seven short questions, WhatsApp-ready (the text between the lines
   in the round file, `*bold*` kept), so the user can copy them to the phone and answer

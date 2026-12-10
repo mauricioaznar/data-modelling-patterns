@@ -3,6 +3,103 @@
 History behind the tracker in `EXERCISES.md`: answers to section 0 items and the dated gaps
 log. Append new entries; read only when a row's evidence is needed.
 
+## Older tracker evidence (moved from EXERCISES.md, 2026-12-10)
+
+Newest first under each concept; the tracker keeps only the latest entry.
+
+- **Role vs classification**
+  - 2026-12-07 round Q1, short (Imprenta Nube, Papelería Sol): the sort right ✓ cold (woman-owned and small classifications, supplier and distributor roles); the roles labelled "party type", the classification table's name ✗; no rows written, no dates ✗; (b) the test as "given relative to us" ~ (relative to another party, the relationship ends not named), a role carries rules (supplier, sales orders) that a classification would lose ✓: stays 3. Item 14: first answer right; "points to no one" in own words
+- **PARTY ROLE + ROLE TYPE**
+  - 2026-11-14 round Q1, short (Cafés Tueste, Granja Alta and Ana): our INTERNAL_ORGANIZATION role row ✓ (the 11-13 miss fixed), SUPPLIER and AGENT rows ✓; (b) the channel ends 2027-06-01, Ana's AGENT role stays open, two separate facts so the role outlives the deal ✓ cold: 3 → 4 (the FK point not asked). Ana's dates copied as 2026-03-01 for 2027-02-01 (slip).
+  - 2026-11-13 round Q3, short (Academia Lumen, Clara Vidal): Clara's dated role rows beside the relationships ✓ cold (the 11-11 miss fixed), EMPLOYEE thru 2027-01-01 exclusive ✓; our school's INTERNAL_ORGANIZATION role not written ✗ (asked for); AGENT for SUPPLIER ✗ (logged on the relationship row); (b) "the relationship is what she is to us, the role the nature of what she does" ~, the FK point (from and to are role rows) and a role standing alone not named.
+  - 2026-11-11 round Q1, short (Bodegas Cerro, Vinos Ruta): asked for role rows and relationship rows, wrote only the relationships; the AGENT role thru 2027-02-01 and the DISTRIBUTOR and CUSTOMER roles from it never written as rows ✗. Item 20 unprompted (one slip: roles set at party creation)
+- **PARTY supertype**
+  - 2026-12-09b round Q3, short (Escuela Compás, Noa student and teacher): the phone in two tables drifting ✓ cold; the second flaw was lost history, true but not from the split ~; (b) roles and relationships right, but no PARTY or PERSON row ✗ (question loosely worded); Item 1: "avoid duplication", needed a nudge to name the anomalies;
+  - 10-09 Q8 (vet clinic, naive client/employee/supplier tables): fix right, first diagnosis vague ("unreliable"), then two concrete anomalies unprompted (new role = new table; two answers for Ruiz's phone)
+- **PARTY RELATIONSHIP + TYPE**
+  - 2026-12-09b round Q3, short (Escuela Compás): customer → us and employment us → employee ✓ cold, both directions unprompted (the contact not tested); dated 1-1-26 for 1-9-26 (slip).
+  - 2026-12-09 round Q6, short (Editorial Brújula, Librerías Nogal, maintenance): distribution channel DISTRIBUTOR → us and the customer relationship beside it ✓ cold; the contact reversed, Nogal → Marta ✗; (b) retyping loses the old fact, close the row ✓, but a new row for a relationship (a) already had ✗ (shared: the question implied one): 4 → 3.
+  - 2026-11-14 round Q1, short (Cafés Tueste): SUPPLIER_RELATIONSHIP Granja's SUPPLIER → us and DISTRIBUTION_CHANNEL Ana's AGENT → us ✓ cold, picked by who sells to whom (the 11-13 agent-for-supplier slip fixed): 3 → 4; the channel dated 2026-03-01 for 2027-02-01 (slip).
+  - 2026-11-13 round Q3, short (Academia Lumen): EMPLOYMENT us → Clara, dated ✓; her freelance teaching, invoiced to us, as DISTRIBUTION_CHANNEL from AGENT ✗ (a SUPPLIER_RELATIONSHIP, SUPPLIER → us): 4 → 3.
+  - 2026-11-11 round Q1, short (Bodegas Cerro, Vinos Ruta): the agent channel AGENT → us ended 2027-02-01 (exclusive) ✓, a new channel DISTRIBUTOR → us and a customer relationship CUSTOMER → us from it ✓ cold (the 11-08 and 11-10 miss fixed); (b) overwriting loses the agent period and forces a false from date ✓: 3 → 4.
+  - 2026-11-10 round Q1, short, live (Hostal Roca): Viajes Duna AGENT → us ✓ cold (fourth try), Carla CONTACT → Duna ✓ (the arrow fixed), dates ✓; (b) the channel ended and a customer relationship started ✓, but no DISTRIBUTOR role or new channel row ✗: 2 → 3.
+  - 2026-11-08 round Q1, short (Librería Faro): Norte a "distributor" and a customer ✗ (an agent, third miss), the contact's far end right ✓ (fixed) but the arrow reversed ✗, dates and → us ✓; (b) contractor as "employment-like" ~, the person role and the lost channel not said: stays 2.
+  - 2026-11-07 round Q4 (a) only (Viajes Brisa): employment, customer and the later supplier relationship ✓ cold with directions, dates ✓; Agencia Ola a "contractor" ✗ (agent, again), Pedro's contact aimed at us ✗ (→ Agencia Ola): 3 → 2. Item 20 strong; item 17 flipped direction, invented EMPLOYER;
+  - 10-09 Q3 cold: direction right (Huellitas → Ruiz), but called EMPLOYMENT a role and the clinic's side EMPLOYER again (should be INTERNAL_ORGANIZATION); relationship type as type + rule in one row understood;
+  - 10-23 travel agency: contact vs employment right, two directions reversed, the agent missed
+- **Specific vs generic relationships**
+  - 2026-11-03 round Q5 (Coworking Faro, Lucía's membership): generic for kinds that keep coming, a subtype table only for kinds with attributes of their own ✓; the plan and fee as a dated child of the membership, one row per change, the latest current, the relationship keeping how long she's a member ✓ (the 11-02 one-row subtype slip fixed, cold); chopping the relationship misstates how many memberships ✓: 3 → 4.
+  - 2026-11-02 round Q6 (Academia Brillo): repeated dates and FKs ✓, an FK per kind from every model that points at a relationship (the communication event) ✓ unprompted; the generic table misnamed "relationship type"; the yearly fee dated on the one-row subtype, not a dated child ✗ (4 → 3).
+  - 10-27 Colmena: generic for kinds that keep coming, the view over the relationship through its roles, the fee as a dated child, all cold (3 → 4).
+  - 10-26 Clínica Sol: the view ✓ cold, salary on a subtype sharing the key ✓ with the why, the view's source not given, the salary history missed (one column, one value: Ch 9's pay history).
+  - 10-25 Q5: two costs cold (the FK per end → a check query ✓; readable columns → "documentation" ~, a view per kind is the fix). Item 26: misread as one wide table; salary subtype after questions;
+  - 10-09 Q9 not answered: user asked to study the pattern instead (shared-key subtype of party_relationship, salary needs a dated child);
+  - 10-23 travel agency: general structure with the why cold, costs of generic not weighed
+- **Person details (name, marital status, physical characteristic, citizenship/passport)**
+  - 2026-12-09 round Q1, short (Clínica Rivera): name and status rows dated, old closed thru 2027-01-15 ✓ cold (the 12-08b overwrite fixed); one combined personal-details table ~, Claire typed surname ~; (b) passports on the person with a country attribute ✗ again, no citizenship rows, the why about nulls ✗: 1 → 2.
+  - 2026-12-08b round Q1, short (Academia Norte, first test): surname and marital status overwritten as values on the person ✗; passport its own row with issue/expiry ✓ but on the person ✗; (b) answered why a row, not why the citizenship ✗
+- **Non-solicitation on the link**
+  - Earlier: right table in warm-up; reasons came via the switchboard scenario;
+  - 10-09 Q4 (Ana's mobile): opted out by ending a PROMOTIONAL purpose instead of the flag, and gave a purpose she never asked for
+- **Purpose (dated, within link)**
+  - 2026-11-04 round Q6 (Gestoría Prado): a purpose on each party's own link, Elena's ended with her link on the move, cold ✓.
+  - 10-28 Lumen: SALES on Lumen's link, WORK on Carmen's, both dated, cold ✓.
+  - 10-27 Bodega Sierra: purpose rows for invoices and deliveries ✓, which link not said.
+  - 10-07: many purposes per link → own table; own dates because a purpose can end before its link but never outlive it (unprompted)
+- **Move vs typo; shared mechanism**
+  - 2026-11-04 round Q6 (Gestoría Prado, maintenance): one shared Calle Mayor row, a link and a purpose per party; Elena's move as thru on her link and purpose plus a new mechanism, link and purpose, the company untouched; the shared row's edit moves the company; the typo fixed in place, the same fact, cold ✓: stays 4.
+  - 10-28 Lumen: one shared address, a link per party, the typo fixed in place with its why (a wrongly stored fact, never true; the dates were right) cold ✓.
+  - 10-27 Bodega Sierra: the shared move cold (one row, old links ended, new from 1 Mar) ✓; the typo fixed in place ✓, the why not given ✗.
+  - 10-07: Contoso/Fabrikam unprompted; in-place update "returns a false time frame" and loses the old number
+- **CONTACT MECHANISM + subtypes**
+  - 10-09 Q4: contact_mechanism of kind PHONE with the value in the subtype row, unprompted.
+  - Earlier: Fax as subtype; telecom number needed the "tele…" hint;
+  - 10-07: pager inserts (kind → subtype table holds the value, PCM links the party) after three angles
+- **Facility vs postal address**
+  - 2026-12-03b round Q6, short (Logística Cumbre): nesting by containment and the facility contact links ✓ cold; the owner and lessee rows without their facility or the lease's dates ✗; the why half-made.
+  - Earlier: needed the definition; "legal boundary", "nesting by size"
+- **Geographic boundary**
+  - 2026-12-03b round Q7, short (Seguros Brisa, cold): typed boundaries, 28230 in two towns, the towns in both the state and the territory, the recursive walk ✓; the address linked to the code only, the why of the direct town link not given ✗
+- **Communication event + roles**
+  - 2026-12-02 round Q4, short (Clínica Lirio, cold): start, end, medium PHONE as a column ✓, Eva CALLER and Jorge CALLEE ✓ (the 11-22 medium-as-role fixed), purpose a typed row (reminder) ✓; no status ✗; (b) medium EMAIL and SENDER, RECIPIENT ✓, a new event row with its own date and purpose row unsaid ~ (stays 3).
+  - 2026-11-22 round Q5, short (Agencia Viento, cold): start, end, medium in person ✓ and status completed ✓ (both fixed); purpose "planning" ~ (a label, not a named type); roles typed "in person meeting" ✗ (unasked); (b) the medium ✓, the purpose and roles unsaid (stays 3).
+  - 2026-11-21 round Q6, short (Seguros Delta, maintenance): start and end, the relationship as context, Nuria CALLER and Pedro CALLEE (people) ✓ cold; (b) many participants and the roles per medium ✓; the medium left off the event ✗, no status, the purpose as free text, not SALES_FOLLOW_UP ~ (4 → 3).
+  - 2026-11-08 round Q7, short (Gestoría Llano, maintenance): medium, Teresa CALLER and Raúl CALLEE, a purpose row cold, (b) who spoke lost and the bakery reached through the contact ✓ (holds 4); the status and the purpose type not given.
+  - 2026-10-30 round Q6 (Clínica Sol, Medisur): call and e-mail roles, purposes, media and persons-not-orgs cold (4 kept); the relationship context only as optional, the e-mail left off the case.
+  - 10-25 FitZone: caller/callee and sender/recipient ✓ cold.
+  - 10-21: event role tied to a party role, self-caught (2), then 4 cold in a later session (Q12).
+  - 10-09 Q1 cold (vet call): caller/callee/attendee right; put a per-event row in valid_contact_mechanism_role, then fixed (Q2 right). Q7: role types right again (missed in Q6).
+  - Earlier 10-09 cold: all participants given one role type (read event role type as "type of event"); fixed after explanation, Tom/Maria/Lucy meeting right.
+  - Earlier: Item 51 with hints;
+  - 10-08 dental call: role + purpose rows right after the role pattern was explained; first put participants in party relationship;
+  - 10-08 Q4 (VIDEO): reuse-a-kind reasoning and valid-role inserts right, but kind name and event → type (not mechanism) needed showing;
+  - 10-08 own-words definition: what/who/how/why with role, role type, purpose, medium and the role rule (said "party role types" for the rule; context and status left out)
+- **Case and work effort**
+  - 2026-12-02 round Q5, short (Seguros Olmo, cold): the case by a column on the event, one case at most ✓ (the 11-22 junction fixed), efforts through the junction ✓; described as rules, no rows for the two events and three links ~; the case status answered with the event's ✗; (b) one case per event ✓, the efforts shared across events only (the call booking two jobs unsaid) ~ (stays 3).
+  - 2026-11-22 round Q6, short (Telecom Ría, maintenance): the case, OWNER Marta and Bar Puerto the interested party ✓, the effort linked to the call through communication_event_work_effort ✓ cold; events joined to the case by a junction ✗, no case status ~; (b) the junction justified by many efforts per event only ~ (4 → 3).
+  - 2026-11-08 round Q7 (Gestoría Llano): a case and its roles unprompted (owner, interested party); the event linked through "its own table" for the FK.
+  - 2026-11-04 round Q3 (Informática Pinar and Hostal Mirlo: router replacement booked on a call, reported by e-mail; a terrace extender asked on a later call, installed 12 Nov): three events with medium, roles and purpose on the case ✓; one effort per job, the e-mail pointing at the router effort, the install folded into the extender effort (two efforts, not four) ✓ after a wording clash ("a work effort row is created", read literally first; Claude had read the router twin generously, 50/50); case roles both "interest party" (OWNER, CUSTOMER) ~; two cases defended, convenience overruled ✓; the link first put as an FK on work_effort ✗ (after grading): 3 → 4.
+  - 2026-11-03 round Q7 (Taller Ruedas, maintenance): three events with medium, roles and purpose, each on the case ✓; Marta CUSTOMER on the case ✓; the job hung on the 5 Nov e-mail ✓; the case ends with a status, no thru ✓; but a second work effort hung on the 12 Nov confirmation call ✗ (the same replacement twice): 4 → 3.
+  - 10-27 round Q2 (Óptica Clara, Marta's loose frame): the 5 Nov e-mail onto the open case, the screw as a work effort off that e-mail, the end as CLOSED status, all cold (3 → 4).
+  - 10-26 Hostal Lumbre (Marta, noise, reopened): the end as status cold ✓, reopen the same case ✓, a dated status history invented cold (Ch 4's ORDER STATUS) ✓; the 12 Mar e-mail not put on the case.
+  - 10-25 FitZone (Iker's double charge): one case over three events, work efforts on the 5 Mar e-mail ✓ cold, Lola as owner and Iker as customer ✓; Sara (one call) made a case participant ~; how the case ends not given.
+  - 10-21 Acme pens: case 3, a work effort off the last call with the case as bait ✓ cold (4 for that part).
+  - 10-12 Lucía leak: work efforts on events, not the case (fixed); missed a work effort and Omar as OWNER again; medium mistaken for trigger, then right.
+  - 10-09 Q5–Q7 (vet clinic, medication issue): grouping and case roles (stakeholders differ from event participants) right; said a case "allows follow-ups" (that's work effort, from events); Q6 left out the work efforts Ruiz decided on, Q7 the check-up exam; case end as status right in Q7 (Q6 still said thru date).
+  - Earlier 10-09: case 0 → 1 (claim scenario)
+- **Type / fact / rule layers**
+  - Earlier: Spotted unprompted, but "type enforces a rule" needed correcting;
+  - 10-08: said rule rows "enforce at creation time" (they only feed a DQ query)
+- **Subtype vs type row**
+  - 10-08 cold, new domain (payment methods): sorted all nine names into three shapes, test "a grouping of types that share the same shape" (first wording still called the kinds "types")
+- **Effectivity (as-of, exclusive thru)**
+  - 2026-12-09b round Q7 (Viveros Prado, last day 31 Dec): thru stored as 31 Dec ✗, an hour after Q2 had it right;
+  - 2026-12-09b round Q2 (Hornos Lume, last day 30 Nov): thru 1 Dec ✓ cold, the row kept and closed;
+  - 10-24 round Q2 (Paula's work mobile, last day 31 Aug): thru 1 Sep, cold, first time without the inclusive slip;
+  - 10-12 Q1: split the link to date the opt-out (unprompted), but new from = old thru + 1 and the old purpose left open, fixed after one question each;
+  - 10-07: Contoso rows right except inclusive thru (fixed after one guiding question); asked why exclusive;
+  - 10-09 Q4: "thru = 2026-06-01 minus a day" again
+
 ## Section 0 answers
 
 ### Item 1
@@ -1378,34 +1475,3 @@ Misunderstandings and reinforce attempts, oldest first.
   supplier without being ours ✓ cold; leaving the trade ends the role and the relationship
   both ✓ (unasked). The relationship's ends being foreign keys to the roles, unsaid ~.
 - Party role + role type **holds 4**; effectivity stays 3.
-
-### 2026-12-10b: question round, pending (wording in `docs/round-2026-12-10b.md`; order in TODO)
-- **Q1 key (priority and status types; Náutica Bruma, Talleres Mistral; retest from 3).** (a)
-  **Two `party_relationship` rows**: the supplier one (Mistral's SUPPLIER → our
-  INTERNAL_ORGANIZATION) from 2025-02-01, priority HIGH, and the customer one (Mistral's
-  CUSTOMER → our INTERNAL_ORGANIZATION) from 2026-06-01, priority LOW, status on hold (shape
-  only: any sensible names from the two lookups pass). On the party ✗ (one value can't say
-  first and last at once); on the role rows ✗ (the model hangs them on the relationship). A
-  thru date for the hold ✗: the relationship hasn't ended. (b) **No**: priority and status
-  are current values, overwritten with no dates; the relationship's own dates say when it
-  began and ended, not when it was on hold. Full: (c) a dated status table per relationship.
-- **Q2 key (type / fact / rule layers; Teatro Luna; retest from 3).** (a) **Types**
-  (`contact_mechanism_type` TEXT_MESSAGE; `communication_event_role_type` SENDER, RECIPIENT,
-  ATTENDEE) and the **rule** (`valid_contact_mechanism_role`: TEXT_MESSAGE + SENDER,
-  TEXT_MESSAGE + RECIPIENT), set up once; the **facts** (`communication_event`, and
-  `communication_event_role`: Carla SENDER, Bruno ATTENDEE), new rows per contact. Exact
-  table names not needed; the three layers are. Number, relationship and status rows
-  optional. No rule table, or the rule as a type row, ✗. (b) **No**: ATTENDEE is a real role
-  type, so the foreign key is satisfied and the insert succeeds; the rule row is only data.
-  A data-quality query finds it, comparing the event's medium + the role's type against the
-  allowed pairs. "The rule table blocks it" ✗ (the 10-08 slip). Full: (c) a rule row
-  TEXT_MESSAGE + CC (plus the CC type if missing); no schema change.
-- **Q3 key (organization type; Red Alma; retest from 3).** (a) Two wrong. Hilos Alba: LEGAL
-  is a grouping, so it should be the leaf, CORPORATION. The choir: an informal organization
-  with a tax id. The tax office is fine (a missing tax id is only not captured). Accepted
-  because the types are rows: the foreign key only checks the type exists, and the tax id
-  column sits on every organization; data-quality queries catch both. (b) Gain:
-  **enforcement**, the tax id only on the legal tables, and no grouping to pick by mistake.
-  Lose: **a new kind is a new table** (a schema change) instead of a row, and most tables
-  hold nothing but a key. "Fewer nulls" as the only gain ~ (the 12-08b answer). Full: (c)
-  ours: one row COOPERATIVE under LEGAL; the colleague's: a new table.

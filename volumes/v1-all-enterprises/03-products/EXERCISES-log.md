@@ -3,6 +3,141 @@
 History behind the tracker in `EXERCISES.md`: answers to section 0 items and the dated gaps
 log. Append new entries; read only when a row's evidence is needed.
 
+## Older tracker evidence (moved from EXERCISES.md, 2026-12-10)
+
+Newest first under each concept; the tracker keeps only the latest entry.
+
+- **PRODUCT (what we offer) + good/service**
+  - 2026-11-13 round Q6, short (Jardines Musgo, maintenance): olive tree and compost goods, the workshop a service, the large pot a feature (OPTIONAL; a product only if sold alone), the van an asset ✓ cold (holds 4); (b) the van would sit in the catalogue where it doesn't belong ✓ (the rule "what we offer, not what we own" implied, not said); delivery called a work effort ~.
+  - 2026-11-01 round Q5 (Imprenta Sol): cards and paper goods, logo design a service, bought-in paper still a product (the mill a supplier_product row), gloss a feature, the press not a product, flatly, all cold (3 → 4).
+  - 2026-10-31 round Q6 (Horno Lino): loaf good, class service, bought-in flour a product, seeds a feature, cold; the wood oven hedged ("if considered a product… I don't know"), not called not-a-product (4 → 3).
+  - 10-25 Pedalia: the bought, shelved bell a product (stocked) ✓ cold, a later day, no slip.
+  - 10-24 Tostado: the bought, shelved valve a product "because it gets stocked" ✓ cold.
+  - 10-19 Q9: toner powder as a feature ✗ (the third product squeezed into one); engraving talk: the feature-or-product test agreed, card 6's W.
+  - 10-17 associations: modelled a kit's contents, a substitute and a replacement as features ✗ (each is a product: its own stock, price and code). Q1: put GOOD under category; fixed after a prompt.
+  - 10-12 soft ball: kinds right, invented a `service` table; why `good` exists (identification FK) after a hint
+- **Category classification (dated, primary)**
+  - 10-19 drill: the gel pen under two categories, one primary ✓ unprompted; the seasonal thru date not mentioned. 10-14 neighbourhood (product, category; rollup and market interest beside it) ✓.
+  - 10-14 reinforce (rose): primary, dates and why (double count / dropped; history), unprompted.
+  - 10-12 Q6: exclusive thru right; primary missed again, then put "on coffee" (it's the classification row). Q4: primary unprompted; Q5: missed dates + primary on the link even with a hint
+- **Category rollup (network, not tree)**
+  - 2026-11-14 round Q6, short, maintenance (Vinoteca Lía, Rioja gift box): two parents for Wine gift packs ✓, the box in Wine gift packs primary and in Christmas thru 2027-01-07 exclusive ✓ cold; Christmas also marked primary with "no thru date", copied from row 1 (slip, not counted); (b) a parent's row would count it twice ✓, "must go on the leaves" ~ (any category, the ancestors come through the rollup): holds 4.
+  - 2026-11-02 round Q7 (Tienda Raíz): kombucha under the leaf only, two parents for Organic drinks, Gifts dated 1 Dec to 1 Jan exclusive, primary on one, cold (holds 4).
+  - 10-27 round Q3 (Ferretería Roble): the hedge trimmer under Cordless and Garden tools, no Power tools or Tools row, primary on one, cold (2 → 4).
+  - 10-26 Librería Faro: ancestors left out ✓, Gifts dated with exclusive thru ✓ cold, primary reasoned ✓; Crime left out as 'same subtree' as Children's ✗.
+  - 10-25 Pedalia: two parents for Kids' bikes ✓ cold; the Rolla Junior classified under the leaf and both parents ✗ (10-12 again).
+  - 10-19 drill: "Writing instruments" read as one category over products; subcategories not seen (the item was ambiguous).
+  - 10-12 Q6: classified under parents, rollup rows right after prompt; made a service a child category. Q2: unprompted; Q5: read a single parent column as "no multiple descendants"
+- **Identification codes as rows**
+  - 10-12 Q6: EAN-13 + SKU rows typed by identification_type, names right, no dates, unprompted. Q1: shape unprompted; Q3: invented dates; Q4: put the format rule on the code, not the type; names forgotten
+- **Feature + applicability**
+  - 2026-11-11 round Q4, short (Bicis Ría, Ría 7): battery REQUIRED, rack STANDARD, mudguards OPTIONAL, frame M and L SELECTABLE ✓ cold; an order with no word gets the rack, not the mudguards, read off the applicability type ✓: 3 → 4 (later session the same day as D23).
+  - 2026-11-11 round 2026-11-10 Q6, short (Muebles Olmo, Olmo 3 sofa, maintenance): oak legs REQUIRED, fabrics SELECTABLE, footstool a product with a COMPLEMENT association, cold ✓; cushions (in unless left out) OPTIONAL ✗, STANDARD missed twice running (4 → 3).
+  - 2026-10-31 round Q4 (Arco 14): both tables named right, applicability types cold (STANDARD said as "required") (3 → 4).
+  - 2026-10-30 round Q7 (Brío 2): SELECTABLE ×3, OPTIONAL frother, STANDARD grinder, travel case a product, all cold; but the rows filed under interaction and "comes with every machine" read as a dependency (4 → 3; retest applicability vs interaction cold).
+  - 10-25 Pedalia: frame size SELECTABLE (no standard), the €15 factory-fitted kickstand a feature (not stocked, sold alone or worked on; the price doesn't decide it), the bell a product, all cold on a later day.
+  - 10-24 Tostado: grind SELECTABLE (must pick one, so not OPTIONAL) and the valve a product, cold, the morning slip corrected unprompted.
+  - 10-14 Commuter bike: all types and layers right, unprompted. Warm-up: red pen row as a sentence; SELECTABLE vs OPTIONAL after a concrete prompt (order with no colour), saw OPTIONAL is wrong for a pen.
+  - 10-24 Spokes: "not sold but part of something = feature" ✗, the 10-19 slip back (lowered)
+- **Feature interaction (rule as data)**
+  - 2026-11-11 round Q6, short (Ópticas Brisa, maintenance): blue-light → thin one way and tinted vs blue-light both ways, scoped to the Brisa; polarized → tinted with no product; no product = every product ✓ cold (holds 4); INCOMPATIBILITY typed "clashing (interoperability)", the name slipped again.
+  - 2026-10-31 round Q4 (Arco 14): touchscreen needs 16 GB one way, matte vs touchscreen both ways, scoped to the product, cold; INCOMPATIBILITY said as "clash" (3 → 4).
+  - 10-14 laptops: rows, scope, direction and symmetry unprompted; second flag after "is that all?". Commuter: layers right; rule backwards, fixed on reread; null product after a reminder. LaserNet: thought rules check against applicability, put an optional feature in interaction (layers mixed).
+  - Earlier 10-14: why a row ✓; product context after the BigOffice prompt; unprompted, challenged the global rule and proposed splitting the feature (valid trade-off)
+- **Unit of measure + conversion**
+  - 10-20 paper: PACK_250's cost (a unit explosion) ✓ unprompted; dimension feature after a hint, its unit first EACH ✗ (SHEET); sheets = Σ quantity × number specified ✓.
+  - 10-14 reels: conversion is per unit pair, not product, unprompted. Hose: both rows right; why two places only half there, unsure
+- **Manufacturer vs supplier (supplier product)**
+  - 10-14 bike shop: supplier rows ✓; Ana's Garage as manufacturer, fixed after the Johnson prompt
+- **Reorder guideline (scoped rule)**
+  - 2026-11-04 round Q2 (Ferretería Duna, screws 4×40: Calle Mayor reorders at 60 → 150 from 1 Dec, Alicante and any new Elche shop chain-wide): the new row scoped to the Calle Mayor facility, from 1 Dec, thru null, the chain-wide row untouched ✓ cold; Calle Mayor at 60 reorders 150, Alicante at 41 over 40 doesn't, "40 or less" ✓ cold; why facility, not boundary or internal org, given generically ("most specific wins") ✗, then right after discussion (a new shop would fall into a boundary or division rule silently): 3 → 4.
+  - 2026-11-03 round Q6 (Papelería Mar, maintenance): the old chain-wide row ended on 1 Dec and a new one started, not updated ✓; most specific wins ✓; but Valencia scoped by geographic boundary, not the shop's facility ✗, its level written 50 for 40, current rows given a thru date; Sagunto at 25 under a level of 30 said not to reorder ("5 short") ✗: 4 → 3.
+  - 10-27 Ribera: 60 at the store over 30 chain-wide, "the facility wins over the whole chain", cold (3 → 4).
+  - 10-26 Nevada: two rows, one scoped to the Granada facility ✓, Granada at 5 → 12 from Nieve ✓ cold; 'most specific wins' not named, the general row's reach worded muddled.
+  - 10-14 helmets: two scoped rows unprompted; Madrid level misread, fixed on prompt. Bike shop: read two scoped levels as one row (level + quantity) twice; given
+- **Inventory item (good vs physical stock, subtypes, status)**
+  - 2026-12-07b round Q6, short (Electro Delta, 5 of 25 kettles to Castellón, TV L-102 damaged): Valencia left at 25 and no Castellón row ✗, the damage put on L-103 ✗ (misread); three TV rows, no quantity, status updated in place ✓; (b) links would go stale ✓, the history in the movements not named ~: 4 → 3.
+  - 2026-11-13 round Q4, short (Ferretería Duna, screws 4×40, 30 of 80 to Alicante): row 1 updated 80 → 50 in place, a new Alicante row at 30, NON_SERIALIZED, no dates ✓ cold (3 → 4); (b) the history in shipments (and production runs ~), dated rows would state the fact twice and could disagree ✓; split ids and rows pointing at a closed item not named.
+  - 2026-11-11 round Q2, short (Miel Sierra, lot H-03): from and thru dates put on both items, and the move from P4 to Zaragoza ended item 1 and opened two new items instead of updating the quantities ✗ (the item is the current stock record; receipts, issuances and variances point at it): 4 → 3.
+  - 2026-11-08 round Q7 (Ópticas Sauce, short): one row per serial with no quantity, the sprays split 36 GOOD / 4 DEFECTIVE because a row holds one status; status and facility unprompted, cold (holds 4).
+  - 10-28 Vinoteca Duero: the bottles in container R2 only, the cabinet at the facility, the arc named and its why (the container knows its facility, a second link could disagree) cold ✓; the cabinet's serial not written.
+  - 10-27 Ribera: one row per lot, one per serial, no quantity on serialized ✓ cold; the kind first called "container" (self-caught); no location given ✗.
+  - 10-14 Valencia: serialized vs counted, status choice with a new status, unprompted; phone count misread
+- **Where stock is (facility XOR container) + lot**
+  - 2026-12-02 round Q7, short (Vinos Roca, lot R-12, maintenance): the lot's own columns, no product ✓; P7's 400 in the container with the lot ✓; the Logroño 200 given container P7 and the facility ✗ (a copy slip, the user said), no lot ✗; no kind or status ~; (b) the pallet sits in a facility, both could disagree ✓ (4 → 3).
+  - 2026-11-11 round Q2, short (Miel Sierra, lot H-03: 250 on pallet P4 in Teruel, 150 on the Zaragoza shelf; 100 move): the lot's own columns, no product ✓; both items NON_SERIALIZED, one in container P4, one at the Zaragoza facility, **both on H-03 ✓ cold** (missed three rounds running); the lot untouched by the move ✓; P4's facility misread (not counted): 3 → 4.
+  - 2026-11-10 round Q2, short, live (Conservas Brava, lot T-08): the lot row and the items right ✓, the recall walk (lot → items → container → facility) ✓ cold; the item rows again without the lot ✗: stays 3.
+  - 2026-11-08 round Q3, short (Quesería Valle, lot Q-12): the lot's own columns and no product ✓ cold, container vs facility ✓, the why (two copies drift) ✓ cold; neither item linked to the lot ✗: stays 3.
+  - 2026-11-07 round Q3 (Almazara Olivar, lot L-27: 450 on pallet P7 in Martos, 150 on the Jaén shop floor): no product on the lot ✓ cold, the item points at the lot ✓, both items with one place each ✓ cold; the lot's creation date and quantity 600 missed ✗; the recall through the items ✓, "every item has a facility" ~, the arrow worded backwards ~; (c) "repeated lot rows per product" ~, "products expire differently" ✗, the two copies disagreeing missed: stays 3.
+  - 2026-11-04 round Q4 (Lácteos Sierra, yogurt lot Y-118, 400 packs: 300 on shelf F2, 100 on the dock floor): two NON_SERIALIZED items, one on the container, one on the facility, both on the lot ✓ cold; the lot as a batch with creation and expiry dates and its size ✓ (the 10-14 "origin" fixed); product put on the lot ✗; the recall by lot_id, the building through container.facility_id for shelved items ✓; the arc's why (the container knows its facility, a second link could disagree) ✓ cold: 2 → 3.
+  - 10-14 Valencia: looked through the container to the facility unprompted; lot first read as origin, not yet applied
+- **Price built from components (no price on product)**
+  - 2026-11-15 round Q5, short (Cafeteras Lume, E5): base, feature and boundary surcharge rows ✓ cold; the snapshot's why ✓; the place only implied ~, the column's cost unsaid ~: stays 3.
+  - 10-19 Q1: the price paid lives on the order ✓, and on the component ✗ (the rule, not the receipt).
+  - 10-17 own model: components that add up, on a product or a feature ✓; then a final price on product ✗ (it belongs to the sale, frozen on the order line)
+- **Base prices compete, most specific wins**
+  - 2026-11-11 round Q7, short (Kayaks Delta, K2, maintenance): Rosa (club, Vigo) 740, Ana (club, Madrid) 800 ✓ cold; not a sum because the prices compete by how specific they are ✓ (holds 4); Ana's "no condition matches" loose (her club does; the row needs Galicia too).
+  - 2026-11-01 round Q7 (Bicis Alba, Marta in Girona): 1,140 Catalonia over 1,200, cold (holds 4).
+  - 10-26 Nevada (Lucía, Granada): 320 Andalusia over 300, cold.
+  - 10-19 Q2: 40 Midwest over 42, "most specific wins", cold ✓.
+  - 10-17: primary flag ✗, LIFO ✗; "more conditions match" after a strong hint. Mexico check: 45 over 42 unprompted
+- **Conditions ("based on"), empty = any, activation**
+  - 2026-11-14 round Q5, short (Bicis Lezo, Escuela Txirrin in Donostia): the Gipuzkoa base a geographic boundary, SCHOOL a party type ✓ cold (the 11-13 slip fixed); the Gipuzkoa base applied to a Donostia school (containment) ✓, 470 − 5% = 446.50 ✓; "one base, discounts stack" ✓; which base wins (most specific) not said: 3 → 4.
+  - 2026-11-13 round Q7 (Sillas Nogal): the TRADE condition called "a geographic boundary" ✗ (a party type; the 11-01 slip called CLUB "customer").
+  - 2026-10-31 round Q5 (Red Faro): the Sierra Alta region left off the €5 surcharge, so it would hit every customer: retest.
+  - 10-25 Pedalia: "the Basque Country inside Bilbao" ✗ (reversed), most specific wins not said.
+  - 10-19 Q3: a bare 5% reaches every line ✓ cold. Q5: listed five conditions (not sale type or organization); one customer's price not known (a party type, given).
+  - 10-17: category as a condition with a guiding question; quantity range as columns on the discount (place wrong, content right). Activation: Springfield ✗ twice (US geography, closest box), Mexico ✓, AND check ✓ unprompted
+- **Feature prices add on top of the base**
+  - 2026-12-08 round Q6, short (Colchones Vela, Duo 150, maintenance): four BASE_PRICE rows, product 400 and 360 HOTEL, feature 90 and 70 HOTEL ✓ cold, dates acknowledged, not written ~; the feature linked through product feature applicability as OPTIONAL, and on the order as its own line pointing at the product line ✓ (neighbourhood, unasked); (b) product and feature priced separately ✓; the two totals (430, 490) not given and "added on top" not said ✗ (the part the row is named for skipped): 4 → 3.
+  - 2026-11-13 round Q7, short (Sillas Nogal, maintenance): 120 + 25 = 145 ✓, the €25 and €30 compete only within the leather feature, most specific wins, added on top of the chair's base ✓ cold (holds 4); TRADE called "a geographic boundary" ✗ (a party type; logged on conditions).
+  - 2026-11-01 round Q7 (Bicis Alba): the rack's €45 Club over €60, added on top, 1,185, cold (holds 4); the condition written as "customer" (a role, not the CLUB party type).
+  - 10-26 Nevada: the mount's 15 over 20 competing only with the mount's, added on top, 310 ✓ cold.
+  - 10-25 Pedalia (offline): the three rows ✓, the total (435) not given, the kickstand branched because the question leaned on Q1 (Claude's wording).
+  - 10-19 Q4: a product + feature row, shape ✓, no business case; per-product engraving rows after asking.
+  - 10-17: "not additive, must agree" ✗; then "just components, combined" ✓
+- **Charge kind (one-time, recurring, utilization)**
+  - 2026-10-31 round Q5 (Red Faro): one-time base beside the recurring one, surcharge recurring, cold; utilization called "quantity based", no "per" columns (2 → 3).
+  - 2026-10-30 random (Gimnasio Roble): three kinds applied cold, but only ONE_TIME named, "monthly" given as the kind (RECURRING + per month), UTILIZATION forgotten, the sign-up filed as a surcharge (1 → 2).
+  - 10-17: discriminator + own attributes ✓; mandatory on base prices (agreed); discounts parked by the user
+- **Estimated cost (product or feature arc)**
+  - 2026-11-08 round Q4, short (Carpintería Haya): Burgos's labour on the chair, not a feature, the cushion on its feature, the supplier off, 77 with the most specific labour, all cold (3 → 4); slips: labour 40 for 30, a component name column, the scope as a facility.
+  - 2026-11-07 round Q1 (Bicicletas Júcar, city bike + e-assist kit, Júcar Norte): estimates table, supplier kept off ✓, a type on every row ✓, the kit's rows on the feature once ✓, the frame rise ✓, 165 as of 10 Apr ✓, 55 most specific ✓; "the assembly feature" and "the feature frame" ✗, Júcar Norte's from date blank ~, no total (560) ✗; (c) scope and kit have nowhere to go, a supplier row is another fact ✓, a second supplier and margin missed; 2 → 3.
+  - 2026-11-04 round Q5 (Mesas Aliso, oak table + leaf, Aliso Portugal): all estimates put on supplier_product ✗, carpentry made a feature ✗, leaf rows hung off the product row ✗, no component type ✗; Feb 2027 read off the ended 120 row ✗, a needless Porto leaf row, no total (265); the dated change ✓, Porto scoped by organization and preferred ✓; history and components ✓, per-org missed; stays 2.
+  - 10-19 Q6: "cost by supplier" ✗ (not on the row); components and history ✓ once the columns were listed; geography and organization missed
+- **Product-to-product link (recursive, from/to, dated)**
+  - 2026-11-08 round Q5 (Papelería Cobre): from the 1 L → to the 0.5 L, quantity 2, cold (the 11-07 reversal fixed).
+  - 10-24 Greenleaf compost: the from date unprompted for the first time (1 Oct for 1 Nov, a misread).
+  - 10-20 X200 → X300: successor row with its from date ✓ unprompted, and the as-of reading on 1 Nov (stored, not yet in effect) ✓.
+  - 10-20 paper: the date missed a third time.
+  - 10-19 drill: the successor's from date missed again.
+  - 10-19: engraving as a service with a complement ✓ (a valid alternative); "an association is suggested on an order item" ✗ (catalogue data only).
+  - 10-17 office shop: all five facts first as features ✗. Replacement as a from → to row ✓ unprompted (no column on product), the date only when asked. Kit: wired product → type ✗; read from/to as a chain needing a root ✗; "a product linked to a product?" settled by the recursive pattern (party relationship, category rollup); kit as `from` ✓, but three rows for two products
+- **One typed table vs one entity per kind**
+  - 2026-11-08 round Q5, short (Papelería Cobre): per kind readable, a new table per kind, ours flexible, when to pick each ✓; ours' own cost (from/to per type, nullable type-only columns) missed a third time: stays 2.
+  - 2026-11-07 round Q5, short (Tinta Roble): successor row ✓; the substitute A5 → A4 ~ (A4 → A5) and no quantity 2 ✗; per kind "readable, quantity only where it applies" ✓ unprompted, ours "new kinds as rows" ✓, "reuse quantity and quantity_used" ✗ (a cost taken for a gain), named ends missed: stays 2.
+  - 10-17: chose the typed table, "like party relationship", unprompted ✓. Its cost (from/to mean something different per type) hit as confusion; explained by Claude
+- **Type-only attributes on the link**
+  - 10-20 paper: substitute quantity 2 on the right column ✓ unprompted (second in a row).
+  - 10-19 drill: the bundle's 3 and 2 ✓ unprompted; 5 on a complement ✗, "complement uses quantity" ✗ (the substitute's).
+  - 10-19 Q9: the powder's 3 kg as a feature ✗; the redo lost the 2 cartridges (fourth lost quantity).
+  - 10-17 kit: the 2 reams lost three times. "A rule about the subtype": the column sits on the package subtype ✓, the 2 is this row's value ✗; rows given
+- **Direction per type (substitute one way, incompatibility both)**
+  - 10-24 Greenleaf compost: from = the 20 L wanted ✓ cold; the why concrete (reversed, a 10 L request gets 40 L), the rule-per-direction half not named.
+  - 10-20 paper: from = the 500 ream wanted ✓ unprompted; the why circular ("that is what it means"), given.
+  - 10-19 drill: pen and pack backwards ~; X100 → X200 ✓ once asked to fill the row.
+  - 10-19 Q7: SUBSTITUTE, one row ✓, direction backwards ✗ (from = the product wanted). Q8: incompatibility, one row, no direction ✓ unprompted.
+  - 10-17: paper question (a/b/c) asked, not answered
+- **A kit is priced as its own product (the link carries no price)**
+  - 10-19 Q10: "from the starter kit only" ✓ cold. 10-17, the user's question: do the parts' prices stack? Then "kit and parts prices ideally match" ✗ (one fact stored twice; the parts' prices are conditional). Claude laid out own / derived / both
+- **Components explode level by level (BOM, good_kind)**
+  - 10-28 Jabonería Clara: build and package per row cold ✓, `good_kind` named cold ✓; the table after a nudge, the child's (not the parent's) from an a/b choice, with the right why.
+  - 10-27 Panal: the five kinds cold again (Miel sold and a component: finished) ✓; build vs package per row not answered, the lever not named ✗.
+  - 10-26 Mecha: all six kinds cold, the matchbox too ✓; build vs package half.
+  - 10-25 Molina: all goods products ✓, kinds not recalled, "the kind has the inventory mechanism" ✗, the BOM-vs-package reading missed; taught (1).
+  - 10-19 Q9: two rows ✓, summed instead of multiplied ✗ (2 × 3 kg = 6), the cartridge a standalone product ✓, "package" for an assembly ~.
+  - 10-24 Spokes: five COMPONENT rows, whole → part, each with its own quantity, three levels kept apart ✓ cold; the spare needs no extra row ✓, unsure why; Q3 explosion 768 spokes, 48 bearings, multiplied down ✓ cold
+
 ## Section 0 answers
 
 ## Gaps log
@@ -1679,36 +1814,3 @@ Scores: price components 2 → 3; feature prices stay at 2.
 - (b) Restaurant 17 (18 and the discount), office 20 (the plain base only) ✓ cold. Why 18
   beats 20 and Gijón matching through Asturias left implied ~.
 - Price conditions **holds 4**.
-
-### 2026-12-10b: question round, pending (wording in `docs/round-2026-12-10b.md`; order in TODO)
-- **Q4 key (category classification; Papelería Sur, Nomad backpack; retest from 3).** (a) Two
-  `product_category_classification` rows: Nomad → "Bags" from 2026-03-01, thru null,
-  **primary true**; Nomad → "Back to school" from 2027-08-15 thru **2027-10-01**
-  (exclusive), primary false. Category on the product ✗. (b) It tells us only that the
-  product has a main category (or, worse, nothing), and leaves out **which one**: main is a
-  fact about the product in a category, so it belongs on the link. Full: (c) the backpack
-  counts once per category; count the primary row only.
-- **Q5 key (market interest; Equipos Duna; from 3, untested since October).** (a) One
-  `market_interest` row: party type RESTAURANT → category Cold rooms, from 2026-01-01, thru
-  null. A type and a category, not Mesón Lirio and not one product ✗. (b) From the row's
-  party type to the **current `party_classification`** rows with that type, to their
-  parties. Roles don't do it (not all are customers yet). The purchase changes **nothing**:
-  the row is knowledge about a kind of party; the sale is a fact about one party (an order,
-  Ch 4). Full: (c) the row gets thru 2028-04-01 (exclusive); it isn't deleted.
-- **Q6 key (variance; Mercería Arco; from 3, untested since October).** (a) One
-  `inventory_item_variance` on the blue spools' stock row: 2027-11-30, **−4**, reason
-  THEFT; and the stock row's quantity on hand **updated 40 → 36** (no new stock row).
-  **Nothing for red**: no gap, no row. 36 as the variance's quantity ✗ (the gap, not the
-  count; the October slip); on the product ✗. (b) **36**, read from the stock row alone; the
-  variance is the why, already in the 36. Taking the 4 off again (32) ✗. Leaving the stock
-  row at 40 and subtracting on read: 36, but ~ (the convention the user argued for in
-  October, not adopted). Full: (c) every reader must subtract; one that forgets reads 40,
-  and mixing the two subtracts twice.
-- **Q7 key (a kit's own price; Jabones Lino; retest from 3).** (a) Three `price_component`
-  BASE_PRICE rows: soap 6 and brush 9 from 2027-01-01, **box 18** from 2027-05-01, on the box
-  product. A price on the association rows, or 6 + 6 + 9 = 21, ✗. (b) The soap's 6 row closes
-  thru **2027-09-01** and a new soap 7 row starts that day; the brush and the **box don't
-  change**: the box's price is its own, a **business decision** (here a bundle discount),
-  while the parts' prices are for each one sold alone. The soap's price overwritten ✗ (the
-  history). Full: (c) when the business wants the box always to follow its parts (sum, or
-  sum less a percentage); then it's computed, not stored as well.

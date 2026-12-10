@@ -25,9 +25,9 @@ Below 3 = gap: reinforce in a loop until the evidence reaches 3, the neighbourho
 (which entities it connects to, and what each connection means) is answered, and we agree
 it's understood.
 
-| Concept | Fig | Tables | Level | Evidence |
-|---|---|---|---|---|
-|  |  |  | 0 | |
+| Concept | Fig | Tables | Level | Next | Evidence |
+|---|---|---|---|---|---|
+|  |  |  | 0 | — |  |
 
 ### Open threads
 -

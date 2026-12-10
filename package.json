@@ -9,7 +9,8 @@
     "queries": "node scripts/queries.js",
     "explore": "node tools/explorer/server.js",
     "cards:anki": "node scripts/cards-anki.js",
-    "check": "node scripts/check.js"
+    "check": "node scripts/check.js",
+    "round": "node scripts/round.js"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.5.8"
