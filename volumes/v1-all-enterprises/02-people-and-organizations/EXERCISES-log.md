@@ -1475,3 +1475,13 @@ Misunderstandings and reinforce attempts, oldest first.
   supplier without being ours ✓ cold; leaving the trade ends the role and the relationship
   both ✓ (unasked). The relationship's ends being foreign keys to the roles, unsaid ~.
 - Party role + role type **holds 4**; effectivity stays 3.
+
+### 2026-12-10: round 2026-12-10b Q1, priority and status types, short (Náutica Bruma; key above)
+- (a) Two relationships, supplier and customer, Mistral's role → us, both dated ✓ cold. The
+  engines' first place as a HIGH preference on the supplier product ~: a fair reading, since
+  "for engines, before anyone else" also describes Ch 3's preference (Claude's wording). The
+  berth's low priority and its hold written nowhere ✗: both are columns on the customer
+  relationship.
+- (b) "No" ✓, the reason ✗: "we have no client product table". The hold has a home (the
+  relationship's status); it's a current value with no dates, so it keeps no history.
+- Priority / status types **3 → 2**.
