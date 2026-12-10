@@ -1655,3 +1655,12 @@ Scores: price components 2 → 3; feature prices stay at 2.
   the 20 base only (8 bags miss the break) → **20**. Gijón matches through containment in
   Asturias. Full: (c) an empty condition means any, so every order of 10 or more, anywhere,
   gets €1 off.
+
+### 2026-12-10: round 2026-12-10 Q4, unit of measure + conversion, short (Semillas Vega; key above)
+- (a) Keeps only the kilo row ✓; the two sachets aren't comparable and each new packaged
+  product would need its own sachet unit ✓ (the unit explosion, cold). The replacement ✗: a
+  tomato sachet and a sunflower sachet "of 100", with each product a fraction of it. That
+  is still a unit per product (the PACK_250 trap on card 6), and nobody sells sachets of
+  100. The DIMENSION feature (50 and 20 SEED) and its applicability not reached.
+- (b) Not answered ✗ (2,300).
+- Unit of measure + conversion **3 → 2**.

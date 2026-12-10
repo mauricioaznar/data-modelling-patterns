@@ -186,7 +186,7 @@ the oldest 4s (2026-11-14).
 - [x] Q1 · Ch 2 · party supertype (3) · another shot at the 4 (Hotel Balcón) · 3 → 4: the party and person rows, the missing link, cold
 - [x] Q2 · Ch 2 · person details (2) · retest (Viajes Norte) · 2 → 3: passports under their citizenships, cold; the SINGLE row missing
 - [x] Q3 · Ch 2 · party relationship + type (3) · retest (Bodega Alcor) · 3 → 4: the contact → the organization, Iker's row closed, cold
-- [ ] Q4 · Ch 3 · unit of measure + conversion (3) · untested since October (Semillas Vega)
+- [x] Q4 · Ch 3 · unit of measure + conversion (3) · untested since October (Semillas Vega) · 3 → 2: the diagnosis right, the fix still a unit per pack, no dimension
 - [ ] Q5 · Ch 3 · components level by level (3) · untested since October (Luces Nube)
 - [ ] Q6 · Ch 2 · party role + role type (4) · maintenance (Estudio Palma)
 - [ ] Q7 · Ch 3 · price conditions (4) · maintenance (Cafés Brezo)
