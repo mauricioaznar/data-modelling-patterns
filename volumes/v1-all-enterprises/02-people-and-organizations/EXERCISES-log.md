@@ -1339,3 +1339,13 @@ Misunderstandings and reinforce attempts, oldest first.
   party is on its own, with its own dates, and can stand with no relationship or outlive
   one. Either half with a clear reason passes; the first alone ~. Full: (c) one value at a
   time, so supplier and customer can't both hold, and no dates.
+
+### 2026-12-10: round 2026-12-10 Q1, party supertype, short (Hotel Balcón; key above)
+- (a) One party, the person on the same primary key, FIRST and LAST name rows, CUSTOMER from
+  10 Jan 2026 and EMPLOYEE from 1 Mar 2027, both open, on that one party ✓ cold (the 12-09b
+  miss fixed). The party's kind (PERSON) and the names' from dates not written ~ (the dates
+  weren't given).
+- (b) Nothing links the rows that stand for one real Raúl ✓ cold; the phone in two places
+  can disagree ✓ cold. A third, the old phone lost when changed ~: true, but one
+  table with a phone column loses it too, so not from the split (second time, 12-09b).
+- Party supertype **3 → 4**.
