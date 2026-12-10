@@ -49,7 +49,7 @@ it before grading**. Read each answer back, grade, log and update the trackers, 
 
 - [x] Q1 · Ch 2 · priority / status types (3) · retest (Náutica Bruma) · 3 → 2: both relationships cold; the priority and the hold not put on them
 - [x] Q2 · Ch 2 · type / fact / rule layers (3) · untested since October (Teatro Luna) · stays 3: the rule and its query cold; no rows, the event left out
-- [ ] Q3 · Ch 2 · organization type (3) · retest (Red Alma)
+- [x] Q3 · Ch 2 · organization type (3) · retest (Red Alma) · stays 3: the trade-off cold; the grouping as a type missed
 - [ ] Q4 · Ch 3 · category classification (3) · retest (Papelería Sur)
 - [ ] Q5 · Ch 3 · market interest (3) · untested since October (Equipos Duna)
 - [ ] Q6 · Ch 3 · variance (3) · untested since October (Mercería Arco)

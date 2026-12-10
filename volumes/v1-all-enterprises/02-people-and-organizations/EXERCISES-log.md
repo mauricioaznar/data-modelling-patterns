@@ -1500,3 +1500,13 @@ Misunderstandings and reinforce attempts, oldest first.
   ambiguity (Claude's wording), so the event left out doesn't count. The score stays 3 on
   the missing rows and the medium. "The event has a rule table" read too strictly by Claude:
   the user put the rule in `valid_contact_mechanism_role`, right; also dropped.
+
+### 2026-12-10: round 2026-12-10b Q3, organization type, short (Red Alma; key above)
+- (a) The choir's tax id ✓ cold. The tax office's missing one called wrong ✗ (optional: not
+  captured yet). Hilos Alba's LEGAL, a grouping and not a leaf, missed ✗. Why the database
+  accepted them, not answered ✗.
+- (b) Gain: columns of each kind's own that can be required ✓ (the enforcement, missed on
+  12-08b). Lose: flexibility ✓ (a new kind as a new table, unsaid ~), and whatever points at
+  organizations must point at every kind ✓ (beyond the key). Supertype + subtype tables as
+  the hybrid ✓ unasked: NOTES' own alternative.
+- Organization type **stays 3**.
