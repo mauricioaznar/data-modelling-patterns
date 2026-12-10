@@ -161,6 +161,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   the same way, and from memory employment and the contact both pointed at us. Emma Clarke
   married: her surname and marital status overwritten as values on the person, and her
   passport hung on the person, not the citizenship (2026-12-08).
+  Noa, student and then teacher: the two roles hung on a name, with no party or person row
+  for both to point at (2026-12-09).
 - **D:** party ← party_role → role_type; party_relationship → party_role twice;
   party_relationship → party_relationship_type → role_type twice; person ← person_name,
   marital_status, citizenship ← passport.
@@ -196,6 +198,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **T:** the purpose and the do-not-solicit flag belong to the **link** (party + mechanism),
   not to the mechanism or the party. The same number can be fine to call for one party and
   off-limits for another.
+  Iria's promotions opt-out on the home phone shared with Bruno: the flag put on the link,
+  but not why: on the number it silences Bruno too, on Iria every way to reach Iria
+  (2026-12-09).
 - **D:** party ← party_contact_mechanism → contact_mechanism (→ postal / telecom / electronic);
   party_contact_mechanism ← purpose → purpose_type; contact_mechanism_link → contact_mechanism
   twice.
@@ -292,6 +297,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   good/service and identification are still unpractised; expect this card to be shaky.
   Wok 30 in "Christmas gifts" to 6 Jan inclusive stored thru 6 Jan, not 2027-01-07 (the
   thru is exclusive: +1 day) (2026-12-08).
+  Martillo Pro's EAN and SKU rows written without their product, and "13 digits" left to the
+  check alone: the type's row stores the pattern, the query reads it (2026-12-09).
 - **D:** product ← classification → category; category ← rollup → category (parent, child);
   category ← market_interest → party_type; good (= product) ← good_identification →
   identification_type.

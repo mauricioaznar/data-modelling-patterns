@@ -21,13 +21,14 @@ and any decisions made.
   facility 3 → 4; non-solicitation, party supertype and identification codes stay 3; Q5
   (subtype vs type row) not counted, as it left the submodels. Card 8's mantra reworded by
   the user: the most specific base wins per charge.
+  Distinctions: no new card; Traps on cards 1, 2 and 5.
 
 **Decisions**
 - An addendum's text holds the old and the new value (the user's call, on Claude's
   recommendation; was old only, 12-04): a draft's new value is stored nowhere else. Card 15.
 
 **Next**
-- Re-import the Anki export (cards 1, 8 and 15 changed).
+- Re-import the Anki export (cards 1, 2, 5, 8 and 15 changed).
 - First next round: party supertype (the party and person rows first), the user asked for
   another shot at the 4.
 - Progress: 49 of 71 concepts at 4 (Ch 2 10/19, Ch 3 16/25, Ch 4 23/27). 14 of Ch 2 and Ch 3's
