@@ -1664,3 +1664,11 @@ Scores: price components 2 → 3; feature prices stay at 2.
   100. The DIMENSION feature (50 and 20 SEED) and its applicability not reached.
 - (b) Not answered ✗ (2,300).
 - Unit of measure + conversion **3 → 2**.
+
+### 2026-12-10: round 2026-12-10 Q5, components level by level, short (Luces Nube; key above)
+- (a) Five COMPONENT rows, whole → part, each with its quantity used, three build and two
+  package ✓ cold. What decides: the kind of the part (raw, subassembly, finished), read from
+  whether it's sold on its own ✓ cold; the bought-in bulb a package line ✓ (the 10-30 slip
+  gone). "Or counted" as a second test ~ (raw materials are counted too).
+- (b) 10 sets = 10 lamps = 20 arms = 60 tubes ✓ cold (the 10-19 slip, adding, gone).
+- Components level by level **3 → 4**.
