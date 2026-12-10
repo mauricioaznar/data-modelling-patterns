@@ -1498,4 +1498,5 @@ Misunderstandings and reinforce attempts, oldest first.
 - Type / fact / rule layers **stays 3**.
 - The user read "log a contact" as adding a phone contact, not contacting someone: a fair
   ambiguity (Claude's wording), so the event left out doesn't count. The score stays 3 on
-  the missing rows, the medium and the event holding the rule.
+  the missing rows and the medium. "The event has a rule table" read too strictly by Claude:
+  the user put the rule in `valid_contact_mechanism_role`, right; also dropped.
