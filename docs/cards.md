@@ -363,8 +363,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **Hook:** the price recipe
 - **Mantra:** Price components are conditional rules on **CROPS** (Category, Region,
   Organization, Party type, Sale type), quantity and order value, empty = any: the most
-  specific base wins, and each base says its charge: once, every or per use; matching
-  discounts and surcharges stack on it per unit.
+  specific base wins per charge (once, every, per use); matching discounts and surcharges
+  stack on it per unit.
 
   Cost hangs on what the customer picks (a product or a feature), split into the components
   we spend (materials, labour, other), narrowed by place or org.
@@ -382,8 +382,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **W:** a `price` column on the product: one number, so no discounts, regions, quantity breaks
   or history. One `cost` number gives no margin by materials or labour.
 - **T:** *(the naive-model trap until practice gives yours)* looking up "the price" of a
-  product: there isn't one. A price is computed per order line: base prices compete (one wins,
-  plus one per chosen feature), every matching discount and surcharge adjusts it per unit, and
+  product: there isn't one. A price is computed per order line: base prices compete within a charge kind (one wins
+  per kind, plus one per chosen feature; different kinds add up), every matching discount and surcharge adjusts it per unit, and
   the suggested price never enters. Yours: the order line's agreed price explained as the
   rule "still applying" on the order date. The line stores what was agreed
   (`order_item.unit_price`) and nothing reads the components again: delete the rule, or
