@@ -1530,3 +1530,12 @@ Misunderstandings and reinforce attempts, oldest first.
   citizenship, the country kept twice) unsaid ~. "with a country column" was ambiguous
   (Claude's wording), so not counted against it.
 - Person details **stays 3**.
+
+### 2026-12-11: round Q3, subtype vs type row, short (Refugio Alud; key in docs/keys/round-2026-12-11.md)
+- (a) A type row for each ✓, the satellite phone under the phone number kind ✓, the radio's own
+  table with frequency and call sign ✓ cold. A subtype table for the satellite phone too ✗ (it
+  has no column of its own), by a stated rule: "a new type earns a subtype table" ✗. The radio
+  as a phone number kind ✗ (it's a new kind).
+- (b) "No" ✓, though (a) did the same for both. Read as one shared table, its nulls as the
+  cost ✓ (a fair reading); the rule that tells the two apart unsaid.
+- Subtype vs type row **3 → 2** (the October gap back).

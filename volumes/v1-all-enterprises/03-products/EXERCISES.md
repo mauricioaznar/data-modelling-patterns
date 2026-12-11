@@ -77,7 +77,7 @@ it's understood.
 
 | Concept | Fig | Tables | Level | Next | Evidence |
 |---|---|---|---|---|---|
-| Subtype vs type row | all | every `*_type` here (product_kind, product_feature_type…) | 3 (Ch 2) | in scenarios |  |
+| Subtype vs type row | all | every `*_type` here (product_kind, product_feature_type…) | 2 (Ch 2) | in scenarios |  |
 | Type / fact / rule layers | 3.2, 3.4 | market_interest, product_feature_interaction, identification_type.value_pattern | 3 (Ch 2) | in scenarios |  |
 | Effectivity (as-of, exclusive thru) | all | every from/thru; product discontinuation dates | 3 (Ch 2) | in scenarios |  |
 
