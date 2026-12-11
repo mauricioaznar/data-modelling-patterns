@@ -1510,3 +1510,12 @@ Misunderstandings and reinforce attempts, oldest first.
   organizations must point at every kind ✓ (beyond the key). Supertype + subtype tables as
   the hybrid ✓ unasked: NOTES' own alternative.
 - Organization type **stays 3**.
+
+### 2026-12-11: round Q1, priority and status types, short (Alarmas Tajo; key in docs/keys/round-2026-12-11.md)
+- (a) Two relationships, supplier and customer, priority and status as columns on each ✓
+  cold (the 12-10 miss fixed); the hold on the supplier row, no thru date ✓. The supplier's
+  from date 2026 instead of 2025 (slip). The first draft had the rows swapped; the user
+  fixed it alone after Claude explained two unclear sentences (Claude's wording).
+- (b) Changing the status loses the old one, with no way back ✓. Why (a current value, no
+  dates) and what is done on 20 Nov (the same row overwritten) unsaid ~.
+- Priority / status types **2 → 3**.

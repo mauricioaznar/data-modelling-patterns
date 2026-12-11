@@ -47,7 +47,7 @@ Scope Ch 2 and Ch 3, seven gaps, no maintenance (the user's call). All seven are
 The keys are in [docs/keys/round-2026-12-11.md](docs/keys/round-2026-12-11.md): **don't open
 it before grading**. Read each answer back, grade, log and update the trackers, then tick here.
 
-- [ ] Q1 · Ch 2 · priority / status types (2) · retest (Alarmas Tajo)
+- [x] Q1 · Ch 2 · priority / status types (2) · retest (Alarmas Tajo) · 2 → 3: priority and hold on the relationship rows, the old status lost, cold; no dates as the reason unsaid
 - [ ] Q2 · Ch 2 · person details (3) · retest (Moda Cierzo)
 - [ ] Q3 · Ch 2 · subtype vs type row (3) · retest (Refugio Alud)
 - [ ] Q4 · Ch 3 · identification codes (3) · retest (Droguería Nube)
