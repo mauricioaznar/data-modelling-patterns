@@ -1520,3 +1520,13 @@ Misunderstandings and reinforce attempts, oldest first.
   not saying why, or the 20 Nov step; the user pushed back, rightly: the why wasn't asked, and
   the lifting is the same change.
 - Priority / status types **2 → 4**.
+
+### 2026-12-11: round Q2, person details, short (Moda Cierzo, Vera Kim; key in docs/keys/round-2026-12-11.md)
+- (a) SINGLE closed on 10 Jan 2026 and MARRIED from that day, two dated citizenships, XY12 on
+  the Spanish one with its printed dates ✓ cold. The 12-10 miss (SINGLE unwritten) fixed.
+- (b) Answered as if the country went on the person row (two countries, the person repeated,
+  keys that must choose): good reasoning for that design, but the colleague's column was on the
+  passport, where the person isn't repeated. The real risks (a passport with no such
+  citizenship, the country kept twice) unsaid ~. "with a country column" was ambiguous
+  (Claude's wording), so not counted against it.
+- Person details **stays 3**.
