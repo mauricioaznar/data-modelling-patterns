@@ -165,6 +165,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   for both to point at (2026-12-09).
   Nadia, single until the wedding: only the married row written. No row means unknown, so a
   known SINGLE gets its own row, closed that day.
+  Talleres Mistral's low priority and hold left unwritten: both are columns on the customer
+  relationship. Hilos Alba typed LEGAL, a grouping, passed unnoticed (2026-12-10).
 - **D:** party ← party_role → role_type; party_relationship → party_role twice;
   party_relationship → party_relationship_type → role_type twice; person ← person_name,
   marital_status, citizenship ← passport.
@@ -271,7 +273,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   they cause** (your open gap). Also `valid_contact_mechanism_role`: a rule stored as rows.
   The event's status given when the case's was asked (the case has its own: CASE_OPEN); the
   event-to-effort junction justified from one side only (it takes both: one call booked two
-  jobs, one job needed two events).
+  jobs, one job needed two events). The event's medium read off a contact mechanism, and
+  the event said to hold the rule: it points at the medium's type itself, and only a query
+  compares it with the rule rows (2026-12-10).
 - **D:** communication_event ← event_role → party; event → case; event ← event_work_effort →
   work_effort; event → party_relationship (optional).
 </details>
@@ -301,6 +305,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   thru is exclusive: +1 day) (2026-12-08).
   Martillo Pro's EAN and SKU rows written without their product, and "13 digits" left to the
   check alone: the type's row stores the pattern, the query reads it (2026-12-09).
+  Market interest to names: "by the party type", but a type lists nobody; the parties come
+  through their current `party_classification` rows (2026-12-10).
 - **D:** product ← classification → category; category ← rollup → category (parent, child);
   category ← market_interest → party_type; good (= product) ← good_identification →
   identification_type.
@@ -364,6 +370,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   Yours: a move written as ending the item and opening new ones, with dates on the items
   (2026-11-11); a move of 5 of 25 kettles left out entirely (2026-12-08). A move is two
   changes: the old row updated in place (25 → 20) and a new row where the stock went (5).
+  Mercería Arco's 40 blue spools counted at 36, its 25 red at 25: variances of 36 and 25. A
+  variance is the gap (−4), not the count, and no gap means no row (2026-12-10).
 - **D:** product ← supplier_product → organization; good ← reorder_guideline → facility /
   boundary / organization; good ← inventory_item → facility | container, → lot, → status;
   inventory_item ← variance → reason.

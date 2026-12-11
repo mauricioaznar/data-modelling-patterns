@@ -3,6 +3,22 @@
 Archive, moved out of TODO.md. Nothing here is pending, whatever its box says: don't read it
 at session start. A round joins it once its last question is graded, newest first.
 
+## Question round 2026-12-10b (short)
+
+Scope Ch 2 and Ch 3, seven gaps, no maintenance, all cold (the user's call). All seven are in
+[docs/round-2026-12-10b.md](docs/round-2026-12-10b.md), short versions first, with no keys.
+The keys are in [docs/keys/round-2026-12-10b.md](docs/keys/round-2026-12-10b.md): **don't open
+it before grading**. Read each answer back, grade, log and update the trackers, then tick here.
+
+- [x] Q1 · Ch 2 · priority / status types (3) · retest (Náutica Bruma) · 3 → 2: both relationships cold; the priority and the hold not put on them
+- [x] Q2 · Ch 2 · type / fact / rule layers (3) · untested since October (Teatro Luna) · stays 3: the rule and its query cold; no rows, the event left out
+- [x] Q3 · Ch 2 · organization type (3) · retest (Red Alma) · stays 3: the trade-off cold; the grouping as a type missed
+- [x] Q4 · Ch 3 · category classification (3) · retest (Papelería Sur) · 3 → 4: the rows, the exclusive thru and why the link, cold
+- [x] Q5 · Ch 3 · market interest (3) · untested since October (Equipos Duna) · stays 3: the row and the sale as a separate fact cold; party_classification not named
+- [x] Q6 · Ch 3 · variance (3) · untested since October (Mercería Arco) · 3 → 2: the stock row updated and read alone cold; the variance took the count, not the gap, with a row for red
+- [x] Q7 · Ch 3 · a kit priced as its own product (3) · retest (Jabones Lino) · 3 → 4: the rows and the box's price its own, cold
+- [x] Distinctions for the round (practice.md) · no new card: Traps on cards 1, 4, 5 and 7
+
 ## Question round 2026-12-10 (short)
 
 Scope Ch 2 and Ch 3 (the user's call). All seven are in

@@ -133,6 +133,7 @@ Newest first under each concept; the tracker keeps only the latest entry.
   - 10-19 Q7: SUBSTITUTE, one row ✓, direction backwards ✗ (from = the product wanted). Q8: incompatibility, one row, no direction ✓ unprompted.
   - 10-17: paper question (a/b/c) asked, not answered
 - **A kit is priced as its own product (the link carries no price)**
+  - 2026-12-08b round Q5, short (Tés Monte): COMPONENT rows, quantities, dates ✓; kit's price a separate row ~ (not written); sum as 25+8 ✗; (b) "more than its parts" ✗ (it's cheaper).
   - 10-19 Q10: "from the starter kit only" ✓ cold. 10-17, the user's question: do the parts' prices stack? Then "kit and parts prices ideally match" ✗ (one fact stored twice; the parts' prices are conditional). Claude laid out own / derived / both
 - **Components explode level by level (BOM, good_kind)**
   - 10-28 Jabonería Clara: build and package per row cold ✓, `good_kind` named cold ✓; the table after a nudge, the child's (not the parent's) from an a/b choice, with the right why.
@@ -1841,3 +1842,11 @@ Scores: price components 2 → 3; feature prices stay at 2.
 - (b) The stock row read, the variance only the why ✓ cold; 36 not said outright ~. Receipts
   and issuances named as the rest of the history ✓ (they explain the number, not needed to read it).
 - Variance **3 → 2**.
+
+### 2026-12-10: round 2026-12-10b Q7, a kit's own price, short (Jabones Lino; key in docs/keys)
+- Q6 follow-up (discussion, no score): −4 for blue once asked; red not answered.
+- (a) Three base rows, the box 18 on its own product ✓ cold. The soap's 7 row belongs to (b),
+  harmless; "jan26" for jan27 a slip.
+- (b) The soap's 6 closed thru 2027-09-01 (exclusive) and a 7 row from that day; brush and box
+  unchanged ✓. The box is the product, the ingredients are priced apart ✓ cold.
+- A kit priced as its own product **3 → 4**.
