@@ -1857,3 +1857,10 @@ Scores: price components 2 → 3; feature prices stay at 2.
 - (b) The pattern on the identification type, one per type, compared with each code by a
   data-quality query ✓ cold. The ISBN type row implied, not written.
 - Identification codes as rows **3 → 4**.
+
+### 2026-12-11: round Q5, unit of measure + conversion, short (Especias Zafra; key in docs/keys/round-2026-12-11.md)
+- (a) The unit on each product (jar, bag), a dimension feature for what's inside (50 grams, 1
+  kg), each applied to its product ✓ cold: the 12-10 miss fixed, no unit per pack.
+- (b) 40 × 50 g converted by 1/1000, plus 3 × 1 kg ✓ cold; the total (5 kg) not said ~ (slip).
+  "per jar" in the description ties a feature other products could share (a nit).
+- Unit of measure + conversion **2 → 4**.
