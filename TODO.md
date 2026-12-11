@@ -51,7 +51,7 @@ it before grading**. Read each answer back, grade, log and update the trackers, 
 - [x] Q2 · Ch 2 · type / fact / rule layers (3) · untested since October (Teatro Luna) · stays 3: the rule and its query cold; no rows, the event left out
 - [x] Q3 · Ch 2 · organization type (3) · retest (Red Alma) · stays 3: the trade-off cold; the grouping as a type missed
 - [x] Q4 · Ch 3 · category classification (3) · retest (Papelería Sur) · 3 → 4: the rows, the exclusive thru and why the link, cold
-- [ ] Q5 · Ch 3 · market interest (3) · untested since October (Equipos Duna)
+- [x] Q5 · Ch 3 · market interest (3) · untested since October (Equipos Duna) · stays 3: the row and the sale as a separate fact cold; party_classification not named
 - [ ] Q6 · Ch 3 · variance (3) · untested since October (Mercería Arco)
 - [ ] Q7 · Ch 3 · a kit priced as its own product (3) · retest (Jabones Lino)
 - [ ] Distinctions for the round (practice.md)

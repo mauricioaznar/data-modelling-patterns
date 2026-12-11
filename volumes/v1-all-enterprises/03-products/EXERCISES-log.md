@@ -28,6 +28,8 @@ Newest first under each concept; the tracker keeps only the latest entry.
   - 10-25 Pedalia: two parents for Kids' bikes ✓ cold; the Rolla Junior classified under the leaf and both parents ✗ (10-12 again).
   - 10-19 drill: "Writing instruments" read as one category over products; subcategories not seen (the item was ambiguous).
   - 10-12 Q6: classified under parents, rollup rows right after prompt; made a service a child category. Q2: unprompted; Q5: read a single parent column as "no multiple descendants"
+- **Market interest**
+  - 10-14 neighbourhood: links category to party type, dated ✓ (verb loose). Q4: type-level vs a real sale, unprompted
 - **Identification codes as rows**
   - 10-12 Q6: EAN-13 + SKU rows typed by identification_type, names right, no dates, unprompted. Q1: shape unprompted; Q3: invented dates; Q4: put the format rule on the code, not the type; names forgotten
 - **Feature + applicability**
@@ -1821,3 +1823,10 @@ Scores: price components 2 → 3; feature prices stay at 2.
 - (b) A flag on the product says "main", but not in which category; it means something only
   on the link ✓ cold.
 - Category classification **3 → 4**.
+
+### 2026-12-10: round 2026-12-10b Q5, market interest, short (Equipos Duna; key in docs/keys)
+- (a) RESTAURANT → Cold rooms, from 2026-01-01, thru null ✓ cold.
+- (b) The purchase changes nothing: two separate facts ✓ cold (written "no, it does", read as
+  doesn't, from the reason). Row to names: "by the party type" only; the hop through the
+  current `party_classification` rows not named ✗.
+- Market interest **stays 3**.
