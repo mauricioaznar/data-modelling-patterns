@@ -3,6 +3,18 @@
 One entry per working session, newest first. Each entry covers what was studied, what was built,
 and any decisions made.
 
+## 2026-12-11
+
+**Built**
+- Round 2026-12-11 written (short, Ch 2 and Ch 3): seven gaps, no maintenance. Wording in
+  `docs/round-2026-12-11.md`, keys in `docs/keys/round-2026-12-11.md`, order in TODO.
+
+**Decisions**
+- No maintenance this round (the user's call).
+
+**Next**
+- Grade round 2026-12-11 as the answers come in.
+
 ## 2026-12-10
 
 **Built**
