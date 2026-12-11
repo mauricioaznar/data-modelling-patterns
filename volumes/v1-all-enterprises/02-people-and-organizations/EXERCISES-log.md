@@ -1516,6 +1516,7 @@ Misunderstandings and reinforce attempts, oldest first.
   cold (the 12-10 miss fixed); the hold on the supplier row, no thru date ✓. The supplier's
   from date 2026 instead of 2025 (slip). The first draft had the rows swapped; the user
   fixed it alone after Claude explained two unclear sentences (Claude's wording).
-- (b) Changing the status loses the old one, with no way back ✓. Why (a current value, no
-  dates) and what is done on 20 Nov (the same row overwritten) unsaid ~.
-- Priority / status types **2 → 3**.
+- (b) Changing the status column loses the old value, with no way back ✓. First graded 3 for
+  not saying why, or the 20 Nov step; the user pushed back, rightly: the why wasn't asked, and
+  the lifting is the same change.
+- Priority / status types **2 → 4**.
