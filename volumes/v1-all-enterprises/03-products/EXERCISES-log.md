@@ -1850,3 +1850,10 @@ Scores: price components 2 → 3; feature prices stay at 2.
 - (b) The soap's 6 closed thru 2027-09-01 (exclusive) and a 7 row from that day; brush and box
   unchanged ✓. The box is the product, the ingredients are priced apart ✓ cold.
 - A kit priced as its own product **3 → 4**.
+
+### 2026-12-11: round Q4, identification codes as rows, short (Droguería Nube; key in docs/keys/round-2026-12-11.md)
+- (a) The EAN row, typed and on its product ✓ cold (the 12-09b miss fixed). The stock code
+  SH-20 skipped ~: a slip, since both rows were written cold on 12-09b.
+- (b) The pattern on the identification type, one per type, compared with each code by a
+  data-quality query ✓ cold. The ISBN type row implied, not written.
+- Identification codes as rows **3 → 4**.

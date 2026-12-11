@@ -50,7 +50,7 @@ it before grading**. Read each answer back, grade, log and update the trackers, 
 - [x] Q1 · Ch 2 · priority / status types (2) · retest (Alarmas Tajo) · 2 → 4: priority and hold on the relationship rows, the old status lost for good, cold (graded 3 first, corrected by the user)
 - [x] Q2 · Ch 2 · person details (3) · retest (Moda Cierzo) · stays 3: every row right, SINGLE closed, cold; (b) answered for a country on the person, not the passport (wording partly to blame)
 - [x] Q3 · Ch 2 · subtype vs type row (3) · retest (Refugio Alud) · 3 → 2: both type rows and the radio table cold; "a new type earns a subtype table", so the satellite phone got one too
-- [ ] Q4 · Ch 3 · identification codes (3) · retest (Droguería Nube)
+- [x] Q4 · Ch 3 · identification codes (3) · retest (Droguería Nube) · 3 → 4: the product on the row, the pattern on the type and its query, cold; the stock code row skipped
 - [ ] Q5 · Ch 3 · unit of measure + conversion (2) · retest (Especias Zafra)
 - [ ] Q6 · Ch 3 · variance (2) · retest (Tornillos Duero)
 - [ ] Q7 · Ch 3 · one typed table (3) and type-only columns (3) · untested since October / November (Barcos Nerea)
