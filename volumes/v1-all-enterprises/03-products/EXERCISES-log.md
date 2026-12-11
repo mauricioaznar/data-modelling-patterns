@@ -73,6 +73,8 @@ Newest first under each concept; the tracker keeps only the latest entry.
   - 2026-11-07 round Q3 (Almazara Olivar, lot L-27: 450 on pallet P7 in Martos, 150 on the Jaén shop floor): no product on the lot ✓ cold, the item points at the lot ✓, both items with one place each ✓ cold; the lot's creation date and quantity 600 missed ✗; the recall through the items ✓, "every item has a facility" ~, the arrow worded backwards ~; (c) "repeated lot rows per product" ~, "products expire differently" ✗, the two copies disagreeing missed: stays 3.
   - 2026-11-04 round Q4 (Lácteos Sierra, yogurt lot Y-118, 400 packs: 300 on shelf F2, 100 on the dock floor): two NON_SERIALIZED items, one on the container, one on the facility, both on the lot ✓ cold; the lot as a batch with creation and expiry dates and its size ✓ (the 10-14 "origin" fixed); product put on the lot ✗; the recall by lot_id, the building through container.facility_id for shelved items ✓; the arc's why (the container knows its facility, a second link could disagree) ✓ cold: 2 → 3.
   - 10-14 Valencia: looked through the container to the facility unprompted; lot first read as origin, not yet applied
+- **Variance (count adjustments)**
+  - 10-14 Valencia: −2 THEFT row ✓; argued reported + correction = derived and saw the convention isn't in the table
 - **Price built from components (no price on product)**
   - 2026-11-15 round Q5, short (Cafeteras Lume, E5): base, feature and boundary surcharge rows ✓ cold; the snapshot's why ✓; the place only implied ~, the column's cost unsaid ~: stays 3.
   - 10-19 Q1: the price paid lives on the order ✓, and on the component ✗ (the rule, not the receipt).
@@ -1830,3 +1832,12 @@ Scores: price components 2 → 3; feature prices stay at 2.
   doesn't, from the reason). Row to names: "by the party type" only; the hop through the
   current `party_classification` rows not named ✗.
 - Market interest **stays 3**.
+
+### 2026-12-10: round 2026-12-10b Q6, variance, short (Mercería Arco; key in docs/keys)
+- Q5 follow-up (discussion, no score): party_classification named when asked for the table;
+  the current-rows test still left out.
+- (a) A variance row for each stock row, quantities 36 and 25: the count, not the gap ✗
+  (the 10-15 slip again); a red row, stolen, with nothing missing ✗. Stock row updated ✓.
+- (b) The stock row read, the variance only the why ✓ cold; 36 not said outright ~. Receipts
+  and issuances named as the rest of the history ✓ (they explain the number, not needed to read it).
+- Variance **3 → 2**.
