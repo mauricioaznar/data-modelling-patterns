@@ -1864,3 +1864,12 @@ Scores: price components 2 → 3; feature prices stay at 2.
 - (b) 40 × 50 g converted by 1/1000, plus 3 × 1 kg ✓ cold; the total (5 kg) not said ~ (slip).
   "per jar" in the description ties a feature other products could share (a nit).
 - Unit of measure + conversion **2 → 4**.
+
+### 2026-12-11: round Q6, variance, short (Tornillos Duero; key in docs/keys/round-2026-12-11.md)
+- (a) Locks −3 (broken), handles +2 (typing), dated, no row for the hinges ✓ cold: the gap,
+  signed, not the count (the 12-10b miss fixed). The locks' variance "linked to the hinges
+  row" (slip). The stock rows not updated ✗: still 60 and 30.
+- (b) The before read straight off the untouched stock rows: consistent with (a), but that's
+  the October convention (leave qoh, add the variances on read), not ours; on 12-10b the stock
+  row was updated and read alone, right. Ours: 57 − (−3) = 60, 32 − 2 = 30.
+- Variance **2 → 3**.
