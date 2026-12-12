@@ -40,6 +40,23 @@ blockers, but each one unlocks something:
 - [x] Card status (the user's call, 2026-10-18): draft / reviewed / done from each chapter's STATUS.md, tagged `dm::status::…`; Submodels and Architecture split into *Drafts* (look up only) and *Settled*; a card joins the study loop at its chapter's overview, which settles it (cards.md, CLAUDE.md, the three skills)
 - [ ] Anki, once, after the next re-import: create *Data Models::Submodels::Settled*, *::Architecture::Drafts* and *::Architecture::Settled* if the import didn't; give both Drafts an options preset with *New cards/day* 0 and *Maximum reviews/day* 0; move the existing cards: `"deck:Data Models::Submodels" tag:dm::status::draft` → *Submodels::Drafts*, `"deck:Data Models::Submodels" -tag:dm::status::draft` → *Submodels::Settled*, and both Architecture cards → *Architecture::Drafts*
 
+## Question round 2026-12-12 (short)
+
+Scope Ch 2 and Ch 3, seven gaps, no maintenance (the user's call). All seven are in
+[docs/round-2026-12-12.md](docs/round-2026-12-12.md), short versions first, with no keys.
+The keys are in [docs/keys/round-2026-12-12.md](docs/keys/round-2026-12-12.md): **don't open
+it before grading**. Read each answer back, grade, log and update the trackers, then tick here.
+
+- [ ] Q1 · Ch 2 · subtype vs type row (2) · retest (Paquetería Garza)
+- [ ] Q2 · Ch 2 · non-solicitation on the link (3) · the why (Clínica Rosal)
+- [ ] Q3 · Ch 2 · organization type (3) · retest (Cooperativa Lino)
+- [ ] Q4 · Ch 2 · type / fact / rule layers (3) · retest (Fisioterapia Nácar)
+- [ ] Q5 · Ch 3 · market interest (3) + effectivity (3) · retest (Viveros Acebo)
+- [ ] Q6 · Ch 3 · variance (3) · retest (Mermeladas Tilo)
+- [ ] Q7 · Ch 3 · one typed table (3) and type-only columns (3) · retest (Ciclos Arga)
+- [ ] Distinctions for the round (practice.md)
+- [ ] Trim the evidence of Person details and Subtype vs type row (Ch 2) under 650 characters (round script PROBLEMS)
+
 ## Comparisons (`comparisons/`, kept apart from the chapters)
 
 - [x] 01 Vendor Price Catalog: source and comparison drafted (2026-11-05)
