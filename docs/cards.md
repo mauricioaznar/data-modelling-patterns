@@ -205,6 +205,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   Iria's promotions opt-out on the home phone shared with Bruno: the flag put on the link,
   but not why: on the number it silences Bruno too, on Iria every way to reach Iria
   (2026-12-09).
+  Refugio Alud's satellite phone and radio both given a type and a table, by "a new type earns a
+  subtype table": own columns earn the table (the radio's frequency and call sign), the same
+  columns earn only a type row (the satellite phone) (2026-12-11).
 - **D:** party ← party_contact_mechanism → contact_mechanism (→ postal / telecom / electronic);
   party_contact_mechanism ← purpose → purpose_type; contact_mechanism_link → contact_mechanism
   twice.
@@ -372,6 +375,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   changes: the old row updated in place (25 → 20) and a new row where the stock went (5).
   Mercería Arco's 40 blue spools counted at 36, its 25 red at 25: variances of 36 and 25. A
   variance is the gap (−4), not the count, and no gap means no row (2026-12-10).
+  Tornillos Duero's −3 and +2 right, but the stock rows left at 60 and 30 and read as the
+  before: the count updates the stock row (57, 32); before = now − the variance (2026-12-11).
 - **D:** product ← supplier_product → organization; good ← reorder_guideline → facility /
   boundary / organization; good ← inventory_item → facility | container, → lot, → status;
   inventory_item ← variance → reason.
@@ -440,6 +445,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   (2026-11-07). Tés Monte's €36 kit "costs more for its packaging", when its parts sell
   for 25 + 2×8 = €41 alone: it's €5 cheaper. Price isn't cost: the kit's own price is a
   business decision, and a derived one would be a fact stored twice (2026-12-08).
+  Two 10 m chains for one 20 m written with quantity 1 (it's 2); and gas → solar not read
+  per type: OBSOLESCENCE says solar replaces gas, INCOMPATIBILITY has no direction, so in one
+  table the type tells you what from and to mean (2026-12-11).
 - **D:** product ← association (from), association (to) → product; association → type; good
   (= product) carries good_kind. Not built: 3.10b's PART, the physical side of a product,
   which would take the assemblies and leave the component link only the packages.

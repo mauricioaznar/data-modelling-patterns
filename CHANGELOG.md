@@ -9,11 +9,18 @@ and any decisions made.
 - Round 2026-12-11 written (short, Ch 2 and Ch 3): seven gaps, no maintenance. Wording in
   `docs/round-2026-12-11.md`, keys in `docs/keys/round-2026-12-11.md`, order in TODO.
 
+- Round 2026-12-11 graded live: priority / status types 2 → 4 (first graded 3, corrected by
+  the user: the why wasn't asked), identification codes 3 → 4, unit of measure 2 → 4,
+  variance 2 → 3; person details, one typed table and type-only columns stay 3; subtype vs
+  type row 3 → 2 ("a new type earns a subtype table"). Traps on cards 2, 7 and 9.
+
 **Decisions**
 - No maintenance this round (the user's call).
 
 **Next**
-- Grade round 2026-12-11 as the answers come in.
+- Re-import the Anki export (cards 2, 7 and 9 changed).
+- Next round: subtype vs type row (2) first; then variance (update the stock row), person
+  details (the passport's why, worded clearly), the substitute's quantity and from / to per type.
 
 ## 2026-12-10
 

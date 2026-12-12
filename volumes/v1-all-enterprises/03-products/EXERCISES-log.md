@@ -1873,3 +1873,13 @@ Scores: price components 2 → 3; feature prices stay at 2.
   the October convention (leave qoh, add the variances on read), not ours; on 12-10b the stock
   row was updated and read alone, right. Ours: 57 − (−3) = 60, 32 − 2 = 30.
 - Variance **2 → 3**.
+
+### 2026-12-11: round Q7, one typed table and type-only columns, short (Barcos Nerea; key in docs/keys/round-2026-12-11.md)
+- (a) COMPONENT Alba set → ropes, quantity_used 4; SUBSTITUTE 20 m chain → 10 m chain in the
+  quantity column; both dated, the right way round ✓ cold. The substitute's quantity 1 ✗: two
+  chains stand in for one, so 2.
+- (b) The question asked what gas → solar says under each type; not answered ✗ (OBSOLESCENCE:
+  solar replaces gas; INCOMPATIBILITY: they don't go together, and the direction means
+  nothing). The nulls of the type-only columns for the other types ✓; "a single subtype table
+  for those two" ~ (unclear which two).
+- One typed table **stays 3**; type-only attributes on the link **stays 3**.
