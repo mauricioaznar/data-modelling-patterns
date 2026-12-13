@@ -11,13 +11,17 @@ and any decisions made.
   type / fact / rule layers 3 → 4, market interest stays 3 (the as-of filter on the
   classification), effectivity 3 → 4, variance 3 → 4, one typed table and type-only columns
   3 → 4. Round done: 64 of 71 at 4. Traps on cards 1 and 5.
+- Round 2026-12-13 written (short, cold, harder): the seven rows still below 4, no
+  maintenance, to answer later on the phone. Wording in `docs/round-2026-12-13.md`, keys in
+  `docs/keys/round-2026-12-13.md`, order in TODO.
 
 **Decisions**
 - Communication event role type names are graded from now on, and rounds get harder to push
   learning further (the user's call); Q4's CALLER / CALLEE kept at 4, the call came after.
 
 **Next**
-- The distinction card for the round (caller or organizer?), then archive the round; trim Person details' evidence (round script PROBLEMS).
+- Grade round 2026-12-13 when the answers come in.
+- The distinction card for round 2026-12-12 (caller or organizer?), then archive it; trim Person details' evidence (round script PROBLEMS).
 
 ## 2026-12-12
 
