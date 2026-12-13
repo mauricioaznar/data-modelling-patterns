@@ -20,7 +20,11 @@ and any decisions made.
   learning further (the user's call); Q4's CALLER / CALLEE kept at 4, the call came after.
 
 **Next**
-- Grade round 2026-12-13 when the answers come in.
+- Round 2026-12-13 Q1–Q5 graded (the cold ones): person details stays 3, pricing programs
+  3 → 4, agreement to order 3 → 4, quote item product or work effort stays 3 (labour isn't
+  the test), acceptance 3 → 4. 67 of 71 at 4.
+- Next: Q6 and Q7 of round 2026-12-13 on 2026-12-14 or later (warm today), then its
+  distinctions; the Ch 5 overview resumes in its own session.
 - The distinction card for round 2026-12-12 (caller or organizer?), then archive it; trim Person details' evidence (round script PROBLEMS).
 
 ## 2026-12-12
