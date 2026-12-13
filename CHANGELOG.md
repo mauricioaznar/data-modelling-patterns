@@ -3,6 +3,15 @@
 One entry per working session, newest first. Each entry covers what was studied, what was built,
 and any decisions made.
 
+## 2026-12-13
+
+**Built**
+- Round 2026-12-12 graded so far (Q1–Q3): subtype vs type row 2 → 4, non-solicitation 3 → 4,
+  organization type stays 3 (why the FK takes a grouping: one table, existence only).
+
+**Next**
+- Q4–Q7 of round 2026-12-12; trim Person details' evidence (round script PROBLEMS).
+
 ## 2026-12-12
 
 **Built**
