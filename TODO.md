@@ -51,7 +51,7 @@ it before grading**. Grade them together once all are in, log and update the tra
 tick here.
 
 - [x] Q1 · Ch 2 · person details (3) → stays 3 · the passport's why (Lavandería Brote)
-- [ ] Q2 · Ch 4 · pricing programs (3) · how only its customer gets it (Catering Almendro)
+- [x] Q2 · Ch 4 · pricing programs (3) → 4 · how only its customer gets it (Catering Almendro)
 - [ ] Q3 · Ch 4 · agreement to order with no line (3) · a verdict per line (Panadería Espiga)
 - [ ] Q4 · Ch 4 · quote item, product or work effort (3) · the why (Cristalería Tejo)
 - [ ] Q5 · Ch 4 · acceptance (3) · binds the vendor only (Óptica Lumbral)

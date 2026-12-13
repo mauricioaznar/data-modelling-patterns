@@ -2599,3 +2599,8 @@ Misunderstandings and reinforce attempts, oldest first.
   depth ✓ cold: the 12-07b miss (the walk) fixed. The last step, clause 1's price component
   giving the line its €2.10, not said ~.
 - Applicability **3 → 4**.
+
+### 2026-12-13: round 2026-12-13 Q2, pricing programs, short, cold (Catering Almendro, Colegio Prado; key in docs/keys/round-2026-12-13.md)
+- (a) A price_component BASE €4.50 for the menu, from 2027-01-01 thru 2028-01-01, on the program ✓; the agreement_item of type PRICING_PROGRAM with its key-only subtype row, which the component points at ✓; the €6 list component apart, no program ✓. Not written: the agreement row (SALES) and the agreement_role rows (Colegio Prado CUSTOMER, us SUPPLIER), the rows that tie the €4.50 to the school (~; the role used in (b)).
+- (b) Both pay €6 ✓: Hospital Luz plays no role in the agreement; the school's 5 Jan 2028 order falls outside the agreement's dates ✓ cold (the watch: how the program reaches only its customer). Called "a data-quality query": it is the view order_item_agreement_item that lists the governing items; data-quality queries flag lines that disagree with it (vocabulary).
+- Pricing programs **3 → 4**.
