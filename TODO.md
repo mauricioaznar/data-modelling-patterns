@@ -50,7 +50,7 @@ it before grading**. Read each answer back, grade, log and update the trackers, 
 - [x] Q1 · Ch 2 · subtype vs type row (2) → 4 · retest (Paquetería Garza)
 - [x] Q2 · Ch 2 · non-solicitation on the link (3) → 4 · the why (Clínica Rosal)
 - [x] Q3 · Ch 2 · organization type (3) → stays 3 · retest (Cooperativa Lino)
-- [ ] Q4 · Ch 2 · type / fact / rule layers (3) · retest (Fisioterapia Nácar)
+- [x] Q4 · Ch 2 · type / fact / rule layers (3) → 4 · retest (Fisioterapia Nácar)
 - [ ] Q5 · Ch 3 · market interest (3) + effectivity (3) · retest (Viveros Acebo)
 - [ ] Q6 · Ch 3 · variance (3) · retest (Mermeladas Tilo)
 - [ ] Q7 · Ch 3 · one typed table (3) and type-only columns (3) · retest (Ciclos Arga)
