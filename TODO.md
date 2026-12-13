@@ -47,7 +47,7 @@ Scope Ch 2 and Ch 3, seven gaps, no maintenance (the user's call). All seven are
 The keys are in [docs/keys/round-2026-12-12.md](docs/keys/round-2026-12-12.md): **don't open
 it before grading**. Read each answer back, grade, log and update the trackers, then tick here.
 
-- [ ] Q1 · Ch 2 · subtype vs type row (2) · retest (Paquetería Garza)
+- [x] Q1 · Ch 2 · subtype vs type row (2) → 4 · retest (Paquetería Garza)
 - [ ] Q2 · Ch 2 · non-solicitation on the link (3) · the why (Clínica Rosal)
 - [ ] Q3 · Ch 2 · organization type (3) · retest (Cooperativa Lino)
 - [ ] Q4 · Ch 2 · type / fact / rule layers (3) · retest (Fisioterapia Nácar)
@@ -55,7 +55,7 @@ it before grading**. Read each answer back, grade, log and update the trackers, 
 - [ ] Q6 · Ch 3 · variance (3) · retest (Mermeladas Tilo)
 - [ ] Q7 · Ch 3 · one typed table (3) and type-only columns (3) · retest (Ciclos Arga)
 - [ ] Distinctions for the round (practice.md)
-- [ ] Trim the evidence of Person details and Subtype vs type row (Ch 2) under 650 characters (round script PROBLEMS)
+- [ ] Trim the evidence of Person details (Ch 2) under 650 characters (round script PROBLEMS)
 
 ## Comparisons (`comparisons/`, kept apart from the chapters)
 

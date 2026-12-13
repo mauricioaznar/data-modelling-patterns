@@ -1539,3 +1539,9 @@ Misunderstandings and reinforce attempts, oldest first.
 - (b) "No" ✓, though (a) did the same for both. Read as one shared table, its nulls as the
   cost ✓ (a fair reading); the rule that tells the two apart unsaid.
 - Subtype vs type row **3 → 2** (the October gap back).
+
+### 2026-12-12: round Q1, subtype vs type row, short (Paquetería Garza; key in docs/keys/round-2026-12-12.md)
+- (a) WhatsApp: the existing telecommunications number table, a new type row, the number as a new row ✓ ("a new type for the mobile number": loose wording for a WHATSAPP type). Drone drop point: a new kind, its own subtype table with latitude, longitude and pad code ✓ cold. Party links with dates, purposes and the do-not-call flag added unasked ✓.
+- (b) Own attributes earn a new kind and a subtype table; same attributes earn a type row on the existing table ✓ cold (the 12-11 slip fixed).
+- Watch, not graded: the WhatsApp number is often the same digits as the mobile already on file; a second row with the same number is a duplicate to think about.
+- Subtype vs type row **2 → 4**.
