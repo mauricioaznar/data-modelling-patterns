@@ -1550,3 +1550,8 @@ Misunderstandings and reinforce attempts, oldest first.
 - (a) The e-mail as an electronic address, a dated party_contact_mechanism link each for Paula and Iván, non_solicitation_ind true on Iván's link only ✓ cold.
 - (b) On Iván it would cover all his links; on the address it would silence Paula and anyone else on it ✓ cold, both halves (the 12-09b gap closed).
 - Non-solicitation on the link **3 → 4**.
+
+### 2026-12-12: round Q3, organization type, short (Cooperativa Lino; key in docs/keys/round-2026-12-12.md)
+- (a) Row 1 wrong, LEGAL is the parent of the leaves and an organization points at a leaf ✓; row 3 fine, the tax id is optional ✓; rows 2 and 3 on leaves ✓, all cold.
+- (b) Read the organization types as subtype tables sharing the id, "points to both?"; the user said they didn't know ✗. Taught: the types are rows of one organization_type table, LEGAL included (parent_type_id makes the hierarchy); the FK only checks the value exists there, so it can't tell a grouping from a leaf; keys kept simple, a data-quality query catches a type that has children.
+- Organization type **stays 3** (the why to retest).
