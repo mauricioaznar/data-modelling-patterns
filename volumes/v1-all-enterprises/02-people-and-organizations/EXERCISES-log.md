@@ -1563,3 +1563,8 @@ Misunderstandings and reinforce attempts, oldest first.
 
 ### 2026-12-13: round 2026-12-12 Q5, effectivity, short (Viveros Acebo; graded in Ch 3's log)
 - Last day 31 May 2027 stored as thru 2027-06-01 ✓ cold (the 12-10 Cristales Roa slip fixed). Effectivity **3 → 4**.
+
+### 2026-12-13: round 2026-12-13 Q1, person details, short, cold (Lavandería Brote, Ahmed; key in docs/keys/round-2026-12-13.md)
+- (a) Two citizenship rows, Morocco from 1988-06-03 thru 2027-03-01 (the change on 1 Mar is that thru), France from 2020-09-01 open ✓ cold. Passports M77 and F12 with the printed dates ✓, but written with no citizenship: which citizenship each hangs on not shown ✗ (the row's core; said in general in (b)).
+- (b) Read the colleague's design as dropping the citizenship table (the question said only "point at Ahmed directly, with a country column": blame shared, the wording didn't say the citizenship stays). Under that reading: citizenship dates lost ✓, the country repeated per passport ✓. Our design: a passport belongs to an existing citizenship and can't live without one ✓. Not said: with the citizenship kept, a passport from a country he isn't a citizen of goes in, and the country sits in two places that can disagree (M77 still "Morocco" after the citizenship ends).
+- Person details **stays 3**.

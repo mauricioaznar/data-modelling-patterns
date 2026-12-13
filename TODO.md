@@ -50,7 +50,7 @@ The keys are in [docs/keys/round-2026-12-13.md](docs/keys/round-2026-12-13.md): 
 it before grading**. Grade them together once all are in, log and update the trackers, then
 tick here.
 
-- [ ] Q1 · Ch 2 · person details (3) · the passport's why (Lavandería Brote)
+- [x] Q1 · Ch 2 · person details (3) → stays 3 · the passport's why (Lavandería Brote)
 - [ ] Q2 · Ch 4 · pricing programs (3) · how only its customer gets it (Catering Almendro)
 - [ ] Q3 · Ch 4 · agreement to order with no line (3) · a verdict per line (Panadería Espiga)
 - [ ] Q4 · Ch 4 · quote item, product or work effort (3) · the why (Cristalería Tejo)
