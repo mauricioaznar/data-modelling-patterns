@@ -7,10 +7,15 @@ and any decisions made.
 
 **Built**
 - Round 2026-12-12 graded so far (Q1–Q3): subtype vs type row 2 → 4, non-solicitation 3 → 4,
-  organization type stays 3 (why the FK takes a grouping: one table, existence only).
+  organization type stays 3 (why the FK takes a grouping: one table, existence only),
+  type / fact / rule layers 3 → 4.
+
+**Decisions**
+- Communication event role type names are graded from now on, and rounds get harder to push
+  learning further (the user's call); Q4's CALLER / CALLEE kept at 4, the call came after.
 
 **Next**
-- Q4–Q7 of round 2026-12-12; trim Person details' evidence (round script PROBLEMS).
+- Q5–Q7 of round 2026-12-12; trim Person details' evidence (round script PROBLEMS).
 
 ## 2026-12-12
 
