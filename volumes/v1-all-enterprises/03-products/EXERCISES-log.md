@@ -1893,3 +1893,8 @@ Scores: price components 2 → 3; feature prices stay at 2.
 - (a) Two inventory_item_variance rows on the fig jam stock row, 2027-02-28: −3 broken, −1 lost with no explanation ✓; the stock row's quantity on hand updated 50 → 46 ✓ cold (the 12-11 slip fixed). Facility left as "not mentioned" though the scenario named the main store (~; the check needs a facility or a container).
 - (b) Before = the stock row with the variances backed out, 46 + 1 + 3 = 50 ✓ cold. "The variance rows pointing at the row" takes all of them, not only that count's (~), and movements after the count unsaid (fine at short level).
 - Variance **3 → 4**.
+
+### 2026-12-13: round 2026-12-12 Q7, one typed table + type-only columns, short (Ciclos Arga; key in docs/keys/round-2026-12-12.md)
+- (a) One Candado Z is a component of the Kit Urbano ✓; Luz L2 succeeds Luz L1 from 1 Mar 2027 ✓; two Cámara 28" Fina substitute one Cámara 28" ✓ (the 12-11 quantity retest); Portabultos P and Sillín Carbono S incompatible, either way round ✓; all cold.
+- (b) Readability: a row means something only through its type; the schema doesn't enforce it, data-quality queries catch a column used on the wrong type ✓ cold.
+- One typed table **3 → 4**; type-only attributes **3 → 4**.

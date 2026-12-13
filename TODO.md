@@ -53,7 +53,7 @@ it before grading**. Read each answer back, grade, log and update the trackers, 
 - [x] Q4 · Ch 2 · type / fact / rule layers (3) → 4 · retest (Fisioterapia Nácar)
 - [x] Q5 · Ch 3 · market interest (3) + effectivity (3) → stays 3, effectivity → 4 · retest (Viveros Acebo)
 - [x] Q6 · Ch 3 · variance (3) → 4 · retest (Mermeladas Tilo)
-- [ ] Q7 · Ch 3 · one typed table (3) and type-only columns (3) · retest (Ciclos Arga)
+- [x] Q7 · Ch 3 · one typed table (3) and type-only columns (3) → 4, 4 · retest (Ciclos Arga)
 - [ ] Distinctions for the round (practice.md)
 - [ ] Trim the evidence of Person details (Ch 2) under 650 characters (round script PROBLEMS)
 

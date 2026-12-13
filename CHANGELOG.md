@@ -8,14 +8,16 @@ and any decisions made.
 **Built**
 - Round 2026-12-12 graded so far (Q1–Q3): subtype vs type row 2 → 4, non-solicitation 3 → 4,
   organization type stays 3 (why the FK takes a grouping: one table, existence only),
-  type / fact / rule layers 3 → 4.
+  type / fact / rule layers 3 → 4, market interest stays 3 (the as-of filter on the
+  classification), effectivity 3 → 4, variance 3 → 4, one typed table and type-only columns
+  3 → 4. Round done: 64 of 71 at 4. Traps on cards 1 and 5.
 
 **Decisions**
 - Communication event role type names are graded from now on, and rounds get harder to push
   learning further (the user's call); Q4's CALLER / CALLEE kept at 4, the call came after.
 
 **Next**
-- Q5–Q7 of round 2026-12-12; trim Person details' evidence (round script PROBLEMS).
+- The distinction card for the round (caller or organizer?), then archive the round; trim Person details' evidence (round script PROBLEMS).
 
 ## 2026-12-12
 

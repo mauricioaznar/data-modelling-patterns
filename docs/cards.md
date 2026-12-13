@@ -167,6 +167,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   known SINGLE gets its own row, closed that day.
   Talleres Mistral's low priority and hold left unwritten: both are columns on the customer
   relationship. Hilos Alba typed LEGAL, a grouping, passed unnoticed (2026-12-10).
+  Cooperativa Lino's LEGAL spotted, but "why did the database take it?" read as subtype
+  tables: the types are rows of one table, and an FK checks only that the row exists, never
+  that it is a leaf (2026-12-13).
 - **D:** party ← party_role → role_type; party_relationship → party_role twice;
   party_relationship → party_relationship_type → role_type twice; person ← person_name,
   marital_status, citizenship ← passport.
@@ -310,6 +313,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   check alone: the type's row stores the pattern, the query reads it (2026-12-09).
   Market interest to names: "by the party type", but a type lists nobody; the parties come
   through their current `party_classification` rows (2026-12-10).
+  Viveros Acebo: party_classification named, but not filtered to the rows current on the
+  mailing date, so past and future landscapers get the mail too (2026-12-13).
 - **D:** product ← classification → category; category ← rollup → category (parent, child);
   category ← market_interest → party_type; good (= product) ← good_identification →
   identification_type.
