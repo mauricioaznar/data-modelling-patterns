@@ -1888,3 +1888,8 @@ Scores: price components 2 → 3; feature prices stay at 2.
 - (a) A party_type (landscapers) and a product_category (fruit tree) as set-up rows; the market_interest row, fruit tree → landscapers, from 2027-02-01, thru 2027-06-01 ✓ cold (exclusive thru).
 - (b) market_interest → party_type → party_classification → party, and a view to give persons and organizations one name column (party_display_name) ✓ cold, party_classification named (the 12-10b slip fixed). The classification rows not filtered to those current on 10 Mar (from ≤ d, thru null or > d) ✗: a landscaper who stopped being one in 2026 would get the mailing.
 - Market interest **stays 3** (the as-of filter). Effectivity 3 → 4 (Ch 2 tracker).
+
+### 2026-12-13: round 2026-12-12 Q6, variance, short (Mermeladas Tilo; key in docs/keys/round-2026-12-12.md)
+- (a) Two inventory_item_variance rows on the fig jam stock row, 2027-02-28: −3 broken, −1 lost with no explanation ✓; the stock row's quantity on hand updated 50 → 46 ✓ cold (the 12-11 slip fixed). Facility left as "not mentioned" though the scenario named the main store (~; the check needs a facility or a container).
+- (b) Before = the stock row with the variances backed out, 46 + 1 + 3 = 50 ✓ cold. "The variance rows pointing at the row" takes all of them, not only that count's (~), and movements after the count unsaid (fine at short level).
+- Variance **3 → 4**.
