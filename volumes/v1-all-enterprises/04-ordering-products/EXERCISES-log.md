@@ -2614,3 +2614,8 @@ Misunderstandings and reinforce attempts, oldest first.
 - (a) Item 1 on a work effort, quantity 1, €1,800 ✓; item 2 the spare pane product, quantity 5, unit price written 4 (a slip for €40, not counted) ✓; the request item column noted as empty ✓. PAYMENT_DUE_DAYS 30 on the quote, WARRANTY_MONTHS 60 on item 1, no dates on either term ✓ cold (the 12-07b slip fixed). Term type names shape-only.
 - (b) "Not in the catalogue as a product" and "priced as a whole" ✓; "human labour" and "it can't be quantified" ✗: a labour service we offer to everyone at a list price is a product (product_kind SERVICE), and this job has a clear quantity (12 windows). The decider: a one-off job for this customer, priced whole.
 - Quote item product or work effort **stays 3**.
+
+### 2026-12-13: round 2026-12-13 Q5, acceptance, short, cold (Óptica Lumbral, Clínica Sauce; key in docs/keys/round-2026-12-13.md)
+- (a) The 15 Mar and 25 Mar lines at €25, inside the validity, the supplier's rise not reaching them ✓; past 40 frames we may price differently ✓. Not said: that those lines are tied to the quote item (order_item.quote_item_id), and a verdict for the 2 Apr line (after the validity: not tied, our current price) ~.
+- (b) The quote binds us, the issuer, to the price for that quantity within the validity ✓; the clinic is bound to nothing and may ask for anything ✓ cold (the 12-07b slip fixed; "order less or nothing" said loosely). Called it "a mini agreement": close, but an agreement binds both sides, a quote only its issuer (a firm offer).
+- Acceptance **3 → 4**.

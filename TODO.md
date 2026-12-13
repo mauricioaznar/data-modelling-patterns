@@ -54,7 +54,7 @@ tick here.
 - [x] Q2 · Ch 4 · pricing programs (3) → 4 · how only its customer gets it (Catering Almendro)
 - [x] Q3 · Ch 4 · agreement to order with no line (3) → 4 · a verdict per line (Panadería Espiga)
 - [x] Q4 · Ch 4 · quote item, product or work effort (3) → stays 3 · the why (Cristalería Tejo)
-- [ ] Q5 · Ch 4 · acceptance (3) · binds the vendor only (Óptica Lumbral)
+- [x] Q5 · Ch 4 · acceptance (3) → 4 · binds the vendor only (Óptica Lumbral)
 - [ ] Q6 · Ch 2 · organization type (3) · the why (Fontanería Cierzo) · warm if answered on 2026-12-13
 - [ ] Q7 · Ch 3 · market interest (3) · the as-of filter (Granja Abeto) · warm if answered on 2026-12-13
 - [ ] Distinctions for the round (practice.md)
