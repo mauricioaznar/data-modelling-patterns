@@ -2604,3 +2604,8 @@ Misunderstandings and reinforce attempts, oldest first.
 - (a) A price_component BASE €4.50 for the menu, from 2027-01-01 thru 2028-01-01, on the program ✓; the agreement_item of type PRICING_PROGRAM with its key-only subtype row, which the component points at ✓; the €6 list component apart, no program ✓. Not written: the agreement row (SALES) and the agreement_role rows (Colegio Prado CUSTOMER, us SUPPLIER), the rows that tie the €4.50 to the school (~; the role used in (b)).
 - (b) Both pay €6 ✓: Hospital Luz plays no role in the agreement; the school's 5 Jan 2028 order falls outside the agreement's dates ✓ cold (the watch: how the program reaches only its customer). Called "a data-quality query": it is the view order_item_agreement_item that lists the governing items; data-quality queries flag lines that disagree with it (vocabulary).
 - Pricing programs **3 → 4**.
+
+### 2026-12-13: round 2026-12-13 Q3, agreement to order with no line, short, cold (Panadería Espiga, Hotel Duna; key in docs/keys/round-2026-12-13.md)
+- (a) Line 1 (20 Feb): outside the agreement, €0.80 wrong, list €1.00 ✓; line 2 (15 Apr): inside, €1.00 wrong, €0.80 ✓; line 3 (1 Sep): one day after the end, €1.00 right ✓; all cold (the 12-03b miss of a date before the agreement fixed; the exclusive thru read right).
+- (b) The line stores the program that priced it (priced_under_agreement_item_id) ✓; a data-quality query flags lines and agreement items that don't match ✓; the line's own price is independent of the program's ✓ (the retest point). The stored unit price €1.00 not said explicitly (~), and only one of the two checks named (fine).
+- Agreement to order with no line **3 → 4**.
