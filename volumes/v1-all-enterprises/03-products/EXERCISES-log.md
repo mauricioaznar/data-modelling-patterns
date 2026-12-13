@@ -1883,3 +1883,8 @@ Scores: price components 2 → 3; feature prices stay at 2.
   nothing). The nulls of the type-only columns for the other types ✓; "a single subtype table
   for those two" ~ (unclear which two).
 - One typed table **stays 3**; type-only attributes on the link **stays 3**.
+
+### 2026-12-13: round 2026-12-12 Q5, market interest, short (Viveros Acebo; key in docs/keys/round-2026-12-12.md)
+- (a) A party_type (landscapers) and a product_category (fruit tree) as set-up rows; the market_interest row, fruit tree → landscapers, from 2027-02-01, thru 2027-06-01 ✓ cold (exclusive thru).
+- (b) market_interest → party_type → party_classification → party, and a view to give persons and organizations one name column (party_display_name) ✓ cold, party_classification named (the 12-10b slip fixed). The classification rows not filtered to those current on 10 Mar (from ≤ d, thru null or > d) ✗: a landscaper who stopped being one in 2026 would get the mailing.
+- Market interest **stays 3** (the as-of filter). Effectivity 3 → 4 (Ch 2 tracker).
