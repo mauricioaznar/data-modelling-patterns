@@ -1545,3 +1545,8 @@ Misunderstandings and reinforce attempts, oldest first.
 - (b) Own attributes earn a new kind and a subtype table; same attributes earn a type row on the existing table ✓ cold (the 12-11 slip fixed).
 - Watch, not graded: the WhatsApp number is often the same digits as the mobile already on file; a second row with the same number is a duplicate to think about.
 - Subtype vs type row **2 → 4**.
+
+### 2026-12-12: round Q2, non-solicitation on the link, short (Clínica Rosal, Bombas Cauce; key in docs/keys/round-2026-12-12.md)
+- (a) The e-mail as an electronic address, a dated party_contact_mechanism link each for Paula and Iván, non_solicitation_ind true on Iván's link only ✓ cold.
+- (b) On Iván it would cover all his links; on the address it would silence Paula and anyone else on it ✓ cold, both halves (the 12-09b gap closed).
+- Non-solicitation on the link **3 → 4**.

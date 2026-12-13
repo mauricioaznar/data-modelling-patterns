@@ -48,7 +48,7 @@ The keys are in [docs/keys/round-2026-12-12.md](docs/keys/round-2026-12-12.md): 
 it before grading**. Read each answer back, grade, log and update the trackers, then tick here.
 
 - [x] Q1 · Ch 2 · subtype vs type row (2) → 4 · retest (Paquetería Garza)
-- [ ] Q2 · Ch 2 · non-solicitation on the link (3) · the why (Clínica Rosal)
+- [x] Q2 · Ch 2 · non-solicitation on the link (3) → 4 · the why (Clínica Rosal)
 - [ ] Q3 · Ch 2 · organization type (3) · retest (Cooperativa Lino)
 - [ ] Q4 · Ch 2 · type / fact / rule layers (3) · retest (Fisioterapia Nácar)
 - [ ] Q5 · Ch 3 · market interest (3) + effectivity (3) · retest (Viveros Acebo)
