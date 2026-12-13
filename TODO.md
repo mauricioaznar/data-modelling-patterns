@@ -43,19 +43,20 @@ blockers, but each one unlocks something:
 ## Question round 2026-12-13 (short, cold)
 
 Scope: every row still below 4 (two Ch 2, one Ch 3, four Ch 4), no maintenance, answered
-later on the phone, so all cold (the user's call). All seven are in
+later on the phone, so all cold (the user's call); the cold rows first, organization type and market interest
+last (taught on 2026-12-12/13: cold only on a later day). All seven are in
 [docs/round-2026-12-13.md](docs/round-2026-12-13.md), short versions first, with no keys.
 The keys are in [docs/keys/round-2026-12-13.md](docs/keys/round-2026-12-13.md): **don't open
 it before grading**. Grade them together once all are in, log and update the trackers, then
 tick here.
 
-- [ ] Q1 · Ch 2 · organization type (3) · the why (Fontanería Cierzo)
-- [ ] Q2 · Ch 2 · person details (3) · the passport's why (Lavandería Brote)
-- [ ] Q3 · Ch 3 · market interest (3) · the as-of filter (Granja Abeto)
-- [ ] Q4 · Ch 4 · pricing programs (3) · how only its customer gets it (Catering Almendro)
-- [ ] Q5 · Ch 4 · agreement to order with no line (3) · a verdict per line (Panadería Espiga)
-- [ ] Q6 · Ch 4 · quote item, product or work effort (3) · the why (Cristalería Tejo)
-- [ ] Q7 · Ch 4 · acceptance (3) · binds the vendor only (Óptica Lumbral)
+- [ ] Q1 · Ch 2 · person details (3) · the passport's why (Lavandería Brote)
+- [ ] Q2 · Ch 4 · pricing programs (3) · how only its customer gets it (Catering Almendro)
+- [ ] Q3 · Ch 4 · agreement to order with no line (3) · a verdict per line (Panadería Espiga)
+- [ ] Q4 · Ch 4 · quote item, product or work effort (3) · the why (Cristalería Tejo)
+- [ ] Q5 · Ch 4 · acceptance (3) · binds the vendor only (Óptica Lumbral)
+- [ ] Q6 · Ch 2 · organization type (3) · the why (Fontanería Cierzo) · warm if answered on 2026-12-13
+- [ ] Q7 · Ch 3 · market interest (3) · the as-of filter (Granja Abeto) · warm if answered on 2026-12-13
 - [ ] Distinctions for the round (practice.md)
 
 ## Question round 2026-12-12 (short)
