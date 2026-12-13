@@ -2609,3 +2609,8 @@ Misunderstandings and reinforce attempts, oldest first.
 - (a) Line 1 (20 Feb): outside the agreement, €0.80 wrong, list €1.00 ✓; line 2 (15 Apr): inside, €1.00 wrong, €0.80 ✓; line 3 (1 Sep): one day after the end, €1.00 right ✓; all cold (the 12-03b miss of a date before the agreement fixed; the exclusive thru read right).
 - (b) The line stores the program that priced it (priced_under_agreement_item_id) ✓; a data-quality query flags lines and agreement items that don't match ✓; the line's own price is independent of the program's ✓ (the retest point). The stored unit price €1.00 not said explicitly (~), and only one of the two checks named (fine).
 - Agreement to order with no line **3 → 4**.
+
+### 2026-12-13: round 2026-12-13 Q4, quote item product or work effort, short, cold (Cristalería Tejo, Hotel Faro; key in docs/keys/round-2026-12-13.md)
+- (a) Item 1 on a work effort, quantity 1, €1,800 ✓; item 2 the spare pane product, quantity 5, unit price written 4 (a slip for €40, not counted) ✓; the request item column noted as empty ✓. PAYMENT_DUE_DAYS 30 on the quote, WARRANTY_MONTHS 60 on item 1, no dates on either term ✓ cold (the 12-07b slip fixed). Term type names shape-only.
+- (b) "Not in the catalogue as a product" and "priced as a whole" ✓; "human labour" and "it can't be quantified" ✗: a labour service we offer to everyone at a list price is a product (product_kind SERVICE), and this job has a clear quantity (12 windows). The decider: a one-off job for this customer, priced whole.
+- Quote item product or work effort **stays 3**.
