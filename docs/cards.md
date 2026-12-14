@@ -748,10 +748,12 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 
 ### Card 17 · V1 Ch 5 · Shipments, items and status (Figs 5.1–5.2)
 - **Cue:** "What is being shipped, from whom and where to whom and where, which way does it go, and did it leave and arrive as planned?"
-- **Hook:** a delivery van with the planned times written on its side in marker, and a log
-  beside it stamped with the real ones
-- **Mantra:** Shipments run party to party, address to address; the type is the direction;
-  plans on the header, facts in the history.
+- **Hook:** a van with plans in marker and a stamped log
+- **Mantra:** A shipment runs from party and address to party and address; its type is the
+  direction, OUTGOING or INCOMING, with flags for which ends are ours that the parties must
+  match; its lines carry a good or a description, and may answer a line of another shipment;
+  the plan sits on the header as estimates, and the facts land in a status history, one
+  milestone per type.
 
 <details><summary>Key</summary>
 
