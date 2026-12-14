@@ -76,6 +76,14 @@ join shipment_end e    on e.shipment_id = s.shipment_id
 where t.from_internal is not null   -- grouping rows are the check above's
   and (t.from_internal <> e.from_internal or t.to_internal <> e.to_internal);
 
+-- name: 5.1 — Data-quality check: shipment types whose flags disagree with their group: outgoing is ours → theirs, incoming theirs → ours (should be empty)
+-- Only the two group codes the book fixes are named; every other rule reads
+-- the flags (point 2).
+select c.shipment_type_id, c.parent_type_id, c.from_internal, c.to_internal
+from shipment_type c
+where (c.parent_type_id = 'OUTGOING' and (c.from_internal is distinct from true  or c.to_internal is distinct from false))
+   or (c.parent_type_id = 'INCOMING' and (c.from_internal is distinct from false or c.to_internal is distinct from true));
+
 -- name: 5.1 — Data-quality check: shipments from or to an address the party didn't have on file on the estimated ship date (should be empty)
 select s.shipment_id, x.end_name, n.name as party, a.display_name as address
 from shipment s

@@ -958,11 +958,16 @@ the literal drawing.
   whether each end of that type of shipment is one of our own organizations. The view
   `shipment_end` works out the same from the parties' INTERNAL_ORGANIZATION roles on the
   estimated ship date, and a data-quality query compares the two (seed: 9800, a "transfer"
-  to ACME).
+  to ACME). Another catches flags that disagree with their group, OUTGOING children ours →
+  theirs, INCOMING children theirs → ours (point 2; seed: CONSIGNMENT_OUT under OUTGOING with
+  incoming flags); it names only the two group codes, every other rule reads the flags.
 - **Parties `not null`; the addresses and both mechanisms nullable** (point 1). The address
   FKs point at `postal_address` and the receiving number's at `telecommunications_number`,
   the subtype tables, so a plain FK keeps the kind (as 4.8 did with the order item
-  subtypes). The inquiry line takes any contact mechanism.
+  subtypes). The inquiry line takes any contact mechanism. Optional addresses let a
+  scheduled shipment exist before its docks are known (seed: 9970); one past SCHEDULED with
+  an address missing is a data-quality query in 5.2, since it reads the statuses (seed:
+  9960 shipped with no destination).
 - **An address must be on file for its party** (Ch 2's `party_contact_mechanism`, current on
   the estimated ship date): a data-quality query (seed: 9900, ACME at General Goods's
   address).
@@ -971,7 +976,8 @@ the literal drawing.
   days before it ships).
 - `last_updated` is a `timestamptz`; the two costs are `numeric`, in USD.
 - **Seed:** Table 5.1's eight shipments, then ours: 9600, a customer return (ACME sends back
-  some pens, used in 5.2), and four with deliberate mistakes. New parties and mechanisms:
+  some pens, used in 5.2), 9970 still scheduled with no addresses, and five with deliberate
+  mistakes. New parties and mechanisms:
   General Goods Corporation (party 49); 300 Main Street (ABC Subsidiary), 300 Jennifer
   Street (General Goods) and 400 Benny Street (Sellers Assistance), with cities of ours;
   ACME's receiving dock phone and ABC Subsidiary's shipping desk e-mail. The estimated

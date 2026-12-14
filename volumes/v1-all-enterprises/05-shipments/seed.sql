@@ -16,7 +16,8 @@ insert into shipment_type (shipment_type_id, parent_type_id, from_internal, to_i
   ('PURCHASE_SHIPMENT', 'INCOMING', false, true,  'Purchase shipment'),
   ('CUSTOMER_RETURN',   'INCOMING', false, true,  'Customer return'),
   ('TRANSFER',          null,       true,  true,  'Transfer'),
-  ('DROP_SHIPMENT',     null,       false, false, 'Drop shipment');
+  ('DROP_SHIPMENT',     null,       false, false, 'Drop shipment'),
+  ('CONSIGNMENT_OUT',   'OUTGOING', false, true,  'Consignment out');   -- ours. DATA ERROR: flags of an incoming type under OUTGOING (caught by a query)
 
 -- Table 5.1's supplier, new to the seed.
 insert into party (party_id, party_kind) values
@@ -87,7 +88,9 @@ insert into shipment (shipment_id, shipment_type_id, estimated_ship_date, estima
   (9700, 'OUTGOING',          '2001-04-02', '2001-04-04', null,         null,   null,   null,         null,       null,                  13, 40, 16, 32, null, null),   -- DATA ERROR: a grouping row, not a type of shipment (caught by a query)
   (9800, 'TRANSFER',          '2001-04-16', '2001-04-18', null,         null,   null,   null,         null,       null,                  12, 33, 16, 32, null, null),   -- DATA ERROR: a "transfer" to ACME, an outside party (caught by a query)
   (9900, 'CUSTOMER_SHIPMENT', '2001-04-20', '2001-04-23', null,         null,   null,   null,         null,       null,                  13, 40, 16, 41, null, null),   -- DATA ERROR: ACME at General Goods's address (caught by a query)
-  (9950, 'CUSTOMER_SHIPMENT', '2001-05-10', '2001-05-08', null,         null,   null,   null,         null,       null,                  13, 40, 16, 34, null, null);   -- DATA ERROR: due to arrive two days before it ships (caught by a query)
+  (9950, 'CUSTOMER_SHIPMENT', '2001-05-10', '2001-05-08', null,         null,   null,   null,         null,       null,                  13, 40, 16, 34, null, null),   -- DATA ERROR: due to arrive two days before it ships (caught by a query)
+  (9960, 'CUSTOMER_SHIPMENT', '2001-05-14', '2001-05-16', null,         null,   null,   null,         null,       null,                  13, 40, 16, null, null, null),   -- DATA ERROR: shipped (5.2) with no destination (caught by a query)
+  (9970, 'CUSTOMER_SHIPMENT', '2001-06-04', null,         null,         null,   null,   null,         null,       null,                  13, null, 16, null, null, null);   -- scheduled, docks not known yet: fine (point 1)
 
 select setval(pg_get_serial_sequence('shipment', 'shipment_id'), (select max(shipment_id) from shipment));
 
