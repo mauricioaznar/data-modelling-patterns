@@ -704,33 +704,106 @@ the literal drawing.
 1. **5.1, optionality:** the photo can't settle which halves are dashed. Read as sender and
    receiver mandatory (`not null`), the two addresses, the inquiry mechanism and the
    receiving number optional. If the addresses are drawn mandatory, the columns tighten.
+   - **Outcome (2026-12-13): kept, plus a check.** Optional addresses let a SCHEDULED
+     shipment exist before its docks are known: the draft meaning comes free (the user's
+     reason). Refactor adds a data-quality query: a shipment past SCHEDULED with a null
+     from or to address. The alternative (`not null`) wins when a shipment row is only
+     created once goods move. Concept: a rule that depends on status is a query, not a
+     constraint. **Cards:** 17 (candidate Trap: addresses `not null` lose the scheduled
+     shipment).
 2. **5.1, the subtypes as type rows:** no SHIPMENT TYPE is drawn. Built as a `shipment_type`
    hierarchy (OUTGOING and INCOMING as grouping rows over their pairs), with two flags of
    ours, `from_internal` and `to_internal`, saying whose organizations sit at each end. The
    alternative is a flat discriminator with the direction rules in a query.
+   - **Outcome (2026-12-13): kept, plus an agreement check.** The parent rows are the
+     drawing, and the flags are what the direction checks read. Refactor adds a query that
+     catches flags disagreeing with the parent: OUTGOING children (✓, –), INCOMING
+     children (–, ✓). Concept, from the user's question "don't both hard-code?": both are
+     queries, but the flags keep the per-type facts in the type rows, so the rule query
+     names no type code and a new type is just a row. The agreement check hard-codes only
+     the two group codes the book fixes. Alternatives: hard-coded type lists win with a few
+     types that never change; flags alone (no parent rows) win when we don't need to stay
+     close to the drawing. **Cards:** 17 (the key's shipment-type line names the flags as
+     ours).
 3. **5.1, no facility:** a shipment goes between parties and postal addresses, not between
    facilities (Ch 2's warehouse or plant). Fig 5.7 adds facilities on the route segment,
    not on the shipment, and Fig 5.8 keeps it that way.
+   - **Outcome (2026-12-13): kept.** The facility is found from the route segment's
+     ship-from, or from the goods (issuance → inventory item → located at facility); a
+     header column would be a third place saying it, free to disagree. A header facility
+     wins when every shipment is one leg from one warehouse and no segments are recorded.
+     Concept: a postal address (contact mechanism, where trucks go) isn't a facility (a
+     place owned or used, with possibly several addresses). **Cards:** none (17 already
+     says ends are parties and addresses).
 4. **Table 5.1, 4800's drop ship:** ACME, our customer everywhere else, ships to Sellers
    Assistance. Read as a drop ship ABC arranged, with ACME as the supplier this time.
    Nothing records that hat, since the shipment points at parties, not roles.
+   - **Outcome (2026-12-13): kept, parties only.** The hat is derived through the deal:
+     shipment item → order shipment → purchase order item → the order's supplier role (Ch
+     4). A SHIPMENT ROLE table would be a second copy of the order's roles, and none is
+     drawn (Fig 5.4 shows Silverston used the role pattern on the receipt, not the header).
+     Shipment roles win when shipments often fill no order (samples, loans) and the hat
+     still matters. Concept: a party wears many hats, and the hat lives on the deal, not on
+     the party or the movement. Point 18 (Table 5.8 calls 4800 a transfer) may still shake
+     the drop-ship reading. **Cards:** none.
 5. **5.2, the GOOD line optional:** an item names a good or describes what it carries. An
    item with neither is a data-quality query. If the line is drawn mandatory, the contents
    description is only a note beside the good.
+   - **Outcome (2026-12-13): kept.** Optional good, with the neither-check that's already
+     built. Not everything shipped is a catalogue good (papers, a prototype sample, a
+     customer's machine back for repair). A required good wins when only catalogue goods
+     ever move; otherwise it forces a fake MISC good into the catalogue (a fake row to
+     satisfy a `not null`). **Cards:** none.
 6. **5.2, SHIPMENT STATUS identified by shipment + type:** one row per status type, built as
    a surrogate key plus a data-quality query, as for Ch 4's identifiers. It can't record a
    status twice (out for delivery, back, out again). Was that Silverston's intention, or are
    the bars a slip, since ORDER STATUS has an id of its own?
+   - **Outcome (2026-12-13): kept, one per type (intentional).** The shape makes it a
+     milestone log: when did the shipment first reach each stage, one row per stage, no
+     `min()`. The repeating part (out, back, out again) is movement, and movement lives on
+     route segments (Fig 5.7), each leg with its own actual dates; orders have no legs, so
+     ORDER STATUS needs repeats. Repeats win (own id, an event log) when no route segments
+     are recorded and attempts must be counted. Concept: an identifying bar puts the parent
+     in the child's identity; (shipment, type) unique = milestone log, own id = event log.
+     **Cards:** 17 (the key's status line can say "milestone log, one per type").
 7. **5.2, status types in Ch 2's `status_type`:** a SHIPMENT_STATUS group beside Ch 4's
    ORDER_STATUS. Settle with Ch 4's point 15 (shared status table vs a lookup per kind).
+   - **Outcome (2026-12-13): kept, the shared table** (confirms Ch 4's point 15: one table
+     per kind of lookup, generic within a kind, specific between kinds). The group check
+     catches a shipment status pointing at another group's code (an order's RECEIVED). A
+     lookup of its own wins when the FK alone must guarantee the group. No SQL change.
+     **Cards:** none.
 8. **Table 5.3, 4800's year:** printed 2002, read as 2001: Table 5.1 expects the shipment to
    leave on July 12, 2001, three days after it was scheduled.
+   - **Outcome (2026-12-13): kept, 2001.** 2002 stands alone against every other date in
+     the chapter, and in 2002 the statuses would come a year after the estimated ship date.
+     4800 is the plan-beside-the-facts case where the plan never came true: an estimated
+     ship date and no SHIPPED row. No SQL change. **Cards:** none.
 9. **Table 5.3, received or delivered:** the text lists "delivered", the table uses
    "received". Both kept as types: delivered when the carrier hands it over, received when
    the receiver takes it in. If Silverston meant one thing, one goes.
+   - **Outcome (2026-12-13): changed, one status, DELIVERED** (the user's call). The text's
+     list is the deliberate one; the table's "received" sits on 9000, an outgoing shipment,
+     where we can only know it arrived; and taking goods in is SHIPMENT RECEIPT's job (Fig
+     5.4), so a RECEIVED status would be a one-word summary free to disagree with the
+     receipt rows. Refactor: RECEIVED leaves the SHIPMENT_STATUS group, and 9000's third
+     status becomes DELIVERED on 2001-03-07. Both win when a business disputes shortages
+     with carriers and tracks "at the dock" and "checked in" as shipment milestones.
+     Concept: a status says where the shipment is, a receipt says what we got. Book silent
+     on the difference (about 65% one thing). **Cards:** 17 (key's status values, if
+     listed).
 10. **5.2, what "in response to" may join:** read as an item answering one item on another
     shipment (a return, a replacement). Nothing drawn says which kinds may answer which;
     the only check is that an item doesn't answer an item of its own shipment.
+    - **Outcome (2026-12-13): changed, a rule table** (the user's call), as Ch 4's point 16
+      designed for order item links. Refactor adds `shipment_response_rule` (answering
+      shipment type, answered shipment type): customer return → customer shipment, purchase
+      return → purchase shipment, and the two replacements back (customer shipment →
+      customer return, purchase shipment → purchase return). A data-quality query checks
+      each response pair against it, beside the not-its-own-shipment check, plus a bad seed
+      row (a customer return answering a purchase shipment). The rules are ours; the book
+      draws only the self-link. The single check wins when few kinds answer and nobody
+      enters nonsense. **Cards:** 17 (key's self-link line: typed by a rule table, ours).
 11. **5.3, ORDER SHIPMENT identified by order item + shipment item:** built as a surrogate
     key plus a data-quality query (the pair twice), as elsewhere.
 12. **5.3, the text's "same place, same product" as checks:** the book leaves them to
