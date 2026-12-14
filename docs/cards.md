@@ -763,8 +763,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   `to_internal` flags, ours) · the view `shipment_end` (whose ends are ours, from
   INTERNAL_ORGANIZATION roles) · `shipment_item` (a `good` or a contents description, a
   quantity, numbered within its shipment, maybe in response to another line) ·
-  `shipment_status` (SHIPMENT_STATUS group in Ch 2's `status_type`, a datetime; one row per
-  type).
+  `shipment_response_rule` (ours: which shipment type may answer which) ·
+  `shipment_status` (SHIPMENT_STATUS group in Ch 2's `status_type`: scheduled, shipped, in
+  route, delivered, cancelled; a datetime; a milestone log, one row per type).
 - **W:** a ship date, a carrier and a "quantity shipped" on the order: no room for a line in
   two trucks or a truck for two orders, for returns and transfers with no order, or for a
   drop ship we never touch. And the real ship date typed over the estimate: "was it late?"
@@ -772,13 +773,16 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **T:** *(the naive-model trap until practice gives yours)* pointing the shipment line at
   the order line: a line of pens filling two orders, or a return with no order, has nowhere
   to go. And trusting the type alone for the direction, when the parties at each end say
-  otherwise.
+  otherwise. And making the addresses `not null`: the scheduled shipment, docks not known
+  yet, can't exist.
 - **D:** shipment → shipment_type (→ its group); shipment → party ×2 (sender, receiver;
   Ch 2), → postal_address ×2 (source, destination), → contact_mechanism (inquiry), →
   telecommunications_number (receiving); shipment ← shipment_item → good (Ch 3), →
   shipment_item (in response to); shipment ← shipment_status → status_type (Ch 2,
-  SHIPMENT_STATUS group). Rules: the type's flags match the parties' INTERNAL_ORGANIZATION
-  roles; each address is one its party has on file.
+  SHIPMENT_STATUS group); shipment_type ← shipment_response_rule ×2 (answering, answered).
+  Rules: the type's flags match the parties' INTERNAL_ORGANIZATION roles and agree with
+  their group; each address is one its party has on file, and both are set once past
+  SCHEDULED; a response pair is one the rule table lists, never within one shipment.
 </details>
 
 ---
