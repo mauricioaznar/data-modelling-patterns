@@ -14,10 +14,17 @@ and any decisions made.
 - Round 2026-12-13 written (short, cold, harder): the seven rows still below 4, no
   maintenance, to answer later on the phone. Wording in `docs/round-2026-12-13.md`, keys in
   `docs/keys/round-2026-12-13.md`, order in TODO.
+- Ch 5 overview resumed: card 17's points 1–10 settled (outcomes in NOTES). Card 18's
+  reading doc (https://claude.ai/artifact/2yuL4vRd1C9ccUfvEKQtrn) and its PDF in
+  `docs/reading/v1-ch05-card18-shipments-orders.pdf`.
 
 **Decisions**
 - Communication event role type names are graded from now on, and rounds get harder to push
   learning further (the user's call); Q4's CALLER / CALLEE kept at 4, the call came after.
+- Ch 5 points 1–10: kept 1–8 (1 adds a past-SCHEDULED address check, 2 a flags-agree
+  check, 6 read as a milestone log with repeats on route segments); changed 9 (one status,
+  DELIVERED; RECEIVED goes, receiving is SHIPMENT RECEIPT's job) and 10 (a
+  `shipment_response_rule` table). Refactor waits for the doc pass.
 
 **Next**
 - Round 2026-12-13 Q1–Q5 graded (the cold ones): person details stays 3, pricing programs
@@ -25,6 +32,7 @@ and any decisions made.
   the test), acceptance 3 → 4. 67 of 71 at 4.
 - Next: Q6 and Q7 of round 2026-12-13 on 2026-12-14 or later (warm today), then its
   distinctions; the Ch 5 overview resumes in its own session.
+- Ch 5: the user's calls on card 18's points 11–16, then cards 19–21 (reading doc each).
 - The distinction card for round 2026-12-12 (caller or organizer?), then archive it; trim Person details' evidence (round script PROBLEMS).
 
 ## 2026-12-12
