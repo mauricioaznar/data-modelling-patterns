@@ -3,6 +3,27 @@
 One entry per working session, newest first. Each entry covers what was studied, what was built,
 and any decisions made.
 
+## 2026-12-14
+
+**Built**
+- Ch 5 overview: card 18's points 11–16 settled, all kept (whys in NOTES). Doc entries for
+  submodels 1–2 revised from points 1–16.
+- Refactor, Fig 5.1: a flags-agree-with-group check (point 2; seed CONSIGNMENT_OUT) and
+  9970, a scheduled shipment with no addresses. Fig 5.2: one arrival status, DELIVERED
+  (point 9); `shipment_response_rule` and its check (point 10; seed 9600 line 3); a
+  past-SCHEDULED address check (point 1; seed 9960). Card 17's key updated.
+- Warm walk-through (ungraded, tracked in Ch 5's EXERCISES-log): W1–W5 on card 17 done,
+  W6 (card 18) asked.
+
+**Decisions**
+- Warm walk-through after the overview: a tracked questionnaire, ungraded, to speed
+  comprehension; tracker rows still start at 0 (the user's call).
+- Shipment type names count in grading (the user's call).
+
+**Next**
+- Answer W6, then W7–W9 (card 18); then tracker rows for submodels 1–2, the Overview ticks
+  for them and `npm run cards:anki`.
+
 ## 2026-12-13
 
 **Built**
