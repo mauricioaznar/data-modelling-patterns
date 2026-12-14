@@ -806,26 +806,58 @@ the literal drawing.
       enters nonsense. **Cards:** 17 (key's self-link line: typed by a rule table, ours).
 11. **5.3, ORDER SHIPMENT identified by order item + shipment item:** built as a surrogate
     key plus a data-quality query (the pair twice), as elsewhere.
+    - **Outcome (2026-12-14): kept, the pair once** (the user's call). A second row for the
+      same two lines carries no fact of its own: the same 700 cut in two. Repeats win only
+      when the row gets an attribute of its own (a loading time, a batch), which turns it
+      into an event log, as point 6. No SQL change. **Cards:** none.
 12. **5.3, the text's "same place, same product" as checks:** the book leaves them to
     business processes; we check them in the data (the line's ship-to against the
     shipment's destination, the line's product against the shipment line's good). Should
     they stay checks, or is a mismatch sometimes legitimate (a substitute product, a
     redirected truck)?
+    - **Outcome (2026-12-14): kept, errors** (the user's call). A legitimate mismatch has a
+      proper home, so the error points at the fix: a substitute colour goes on the shipped
+      features (the product still matches), a substitute product is Ch 3's PRODUCT
+      SUBSTITUTE agreed on the order (amend the line), and a redirected truck means the order
+      line's ship-to changes (amend Ch 4's SHIPPING row). Review items win when the order
+      can't be amended after the fact (a closed or archived order). Over-quantity and
+      unclaimed lines stay review. No SQL change. **Cards:** none.
 13. **Table 5.5's 9200 line 3:** read from a skewed photo as 1,500 pencils on 9200 and 500 on
     9400. Table 5.6 claims 9400's 500 but nothing of 9200's 1,500. A slip in the book, or a
     line meant to fill no order? Seeded as read; a review query shows it unclaimed. Table
     5.9 prints the same 1,500 (point 28), so the reading holds; the question stays.
+    - **Outcome (2026-12-14): kept, as the book prints it** (the user's call, on Claude's
+      recommendation). Printed in two tables, so not a misread; about 70% a slip in the
+      example, but the model is the same either way (a shipment line may fill no order), and
+      the row gives the review query a real case: unclaimed is review, not error, since the
+      data can't tell a slip from business. Dropping wins if the text ever says 9200 carried
+      only erasers and diskettes. No SQL change. **Cards:** none.
 14. **Table 5.7, ordered features as Ch 4's feature lines:** orders 100 and 200 get a blue
     line under their pen lines (lines 4 and 3), which Table 5.4 doesn't list. If Ch 4's point
     2 settles that a feature may sit on its product's own line, these become columns there.
+    - **Outcome (2026-12-14): kept, feature lines** (the user's call). Ch 4's point 2
+      (2026-10-22) kept the strict arc: a line names a product, a feature or neither, never
+      both, so blue is its own line ordered for the pen line. No SQL change. **Cards:** none.
 15. **5.3, which shipments fill which order lines:** sales lines on customer shipments,
     purchase lines on purchase shipments, either kind on a drop shipment; returns and
     transfers fill none. Ours, from what the types mean, built as a data-quality query. The
     text only says the example sticks to customer shipments.
+    - **Outcome (2026-12-14): kept, the check** (the user's call). The rule follows from what
+      the types mean: a sales line filled by a purchase shipment would count goods coming in
+      as goods sent out. A drop ship fills both, since one movement answers our purchase from
+      the supplier and our sale to the customer. No rule wins only where types are loose
+      labels nobody relies on. No SQL change. **Cards:** none.
 16. **5.3, shipped features on the shipment line** (as drawn), not on ORDER SHIPMENT (the
     text's alternative). Kept as drawn: one line of black pens answers both blue orders the
     same way. On ORDER SHIPMENT, each order line could get its own answer (black for one,
     blue for the other) on one shipment line, at the cost of repeating them.
+    - **Outcome (2026-12-14): kept, on the shipment line** (the user's call). A shipment
+      line is one batch of one good, exactly alike: two colours on a truck are two lines,
+      each order line hooked to the one that answers it. On ORDER SHIPMENT, the line
+      wouldn't know its own colours (unclaimed goods have none), the normal case repeats the
+      feature per order, and one line could claim two colours. The alternative wins when the
+      feature describes the delivery to each customer, not the goods. Concept: put a fact on
+      the thing that physically carries it. No SQL change. **Cards:** none.
 17. **5.4, no line from SHIPMENT PACKAGE to SHIPMENT:** a package's shipment is worked out
     from its contents' shipment lines. A package holding lines of two shipments is a
     data-quality query (ours). If Silverston meant a package to belong to one shipment, a
