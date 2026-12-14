@@ -749,11 +749,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 ### Card 17 · V1 Ch 5 · Shipments, items and status (Figs 5.1–5.2)
 - **Cue:** "What is being shipped, from whom and where to whom and where, which way does it go, and did it leave and arrive as planned?"
 - **Hook:** a van with plans in marker and a stamped log
-- **Mantra:** A shipment runs from party and address to party and address; its type is the
-  direction, OUTGOING or INCOMING, with flags for which ends are ours that the parties must
-  match; its lines carry a good or a description, and may answer a line of another shipment;
-  the plan sits on the header as estimates, and the facts land in a status history, one
-  milestone per type.
+- **Mantra:** Party and address to party and address; the type is the direction, its flags
+  match the parties; a line is a good or a description, and may answer another; estimates
+  on the header, one milestone per status.
 
 <details><summary>Key</summary>
 
@@ -788,11 +786,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 ### Card 18 · V1 Ch 5 · Shipments and orders (Fig 5.3)
 - **Cue:** "Which order lines does a shipment line fill, how much of each, and did what went out match what was ordered?"
 - **Hook:** a packing slip stapled to two orders
-- **Mantra:** Order lines and shipment lines meet in pairs, each pair with its own quantity,
-  so one order line spreads over trucks and one truck line fills many orders; the orders on
-  a shipment come through its lines; shipped in full is a sum, never a flag; the pair must
-  match on good and destination, never overdraw the shipment line, and fit the shipment's
-  kind; the features shipped sit on the shipment line, beside the feature lines ordered.
+- **Mantra:** Lines meet in pairs with their own quantity: one order line over many trucks,
+  one truck line for many orders; full is a sum; same good, same place, no overdraw, right
+  kind; shipped features beside ordered ones.
 
 <details><summary>Key</summary>
 
