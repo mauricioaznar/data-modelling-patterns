@@ -140,9 +140,18 @@ insert into shipment_item (shipment_item_id, shipment_id, shipment_item_seq_id, 
   (12, 1578, 2, null, 5,    null, null),   -- DATA ERROR: no good and no description (caught by a query)
   (14, 4800, 1, null, 12,   'Promotional display stands', null),   -- not a catalogue good
   (15, 9600, 1, 2,    50,   null, 2),      -- ACME returns 50 of 9000's pens (the wrong colour: Fig 5.3)
-  (16, 9600, 2, 2,    10,   null, 15);     -- DATA ERROR: answers a line of its own shipment (caught by a query)
+  (16, 9600, 2, 2,    10,   null, 15),     -- DATA ERROR: answers a line of its own shipment (caught by a query)
+  (50, 9600, 3, 20,   20,   null, 8);      -- DATA ERROR: a customer return answering a purchase shipment's line (caught by a query)
 
 select setval(pg_get_serial_sequence('shipment_item', 'shipment_item_id'), (select max(shipment_item_id) from shipment_item));
+
+-- Which type may answer which (ours, point 10): returns answer what was
+-- shipped, replacements answer returns.
+insert into shipment_response_rule (answering_shipment_type_id, answered_shipment_type_id) values
+  ('CUSTOMER_RETURN',   'CUSTOMER_SHIPMENT'),
+  ('PURCHASE_RETURN',   'PURCHASE_SHIPMENT'),
+  ('CUSTOMER_SHIPMENT', 'CUSTOMER_RETURN'),
+  ('PURCHASE_SHIPMENT', 'PURCHASE_RETURN');
 
 -- Shipment statuses, a new group in Ch 2's shared status_type.
 insert into status_type (status_type_id, parent_type_id, description) values
@@ -151,38 +160,39 @@ insert into status_type (status_type_id, parent_type_id, description) values
   ('SHIPMENT_SHIPPED',   'SHIPMENT_STATUS', 'Shipped'),
   ('SHIPMENT_IN_ROUTE',  'SHIPMENT_STATUS', 'In route'),
   ('SHIPMENT_DELIVERED', 'SHIPMENT_STATUS', 'Delivered'),
-  ('SHIPMENT_RECEIVED',  'SHIPMENT_STATUS', 'Received'),
   ('SHIPMENT_CANCELLED', 'SHIPMENT_STATUS', 'Cancelled');
 
--- Table 5.3 (4800 read as 2001: NOTES, point 8), then ours. The times are ours.
+-- Table 5.3 (4800 read as 2001: NOTES, point 8; its "received" read as
+-- delivered: point 9), then ours. The times are ours.
 insert into shipment_status (shipment_status_id, shipment_id, status_type_id, status_datetime) values
   (1,  9000, 'SHIPMENT_SCHEDULED', '2001-03-04 09:00+00'),
   (2,  9000, 'SHIPMENT_SHIPPED',   '2001-03-07 10:00+00'),   -- a day after the estimate (time: Table 5.11's first truck)
-  (3,  9000, 'SHIPMENT_RECEIVED',  '2001-03-07 20:30+00'),   -- a day before the estimate (after Table 5.11's second truck)
+  (3,  9000, 'SHIPMENT_DELIVERED', '2001-03-07 20:30+00'),   -- a day before the estimate (after Table 5.11's second truck)
   (4,  4800, 'SHIPMENT_SCHEDULED', '2001-07-09 10:00+00'),
   (5,  4800, 'SHIPMENT_CANCELLED', '2001-07-10 11:00+00'),   -- on its latest cancel date
   (6,  9200, 'SHIPMENT_SCHEDULED', '2001-03-09 09:00+00'),
   (7,  9200, 'SHIPMENT_SHIPPED',   '2001-03-12 13:00+00'),   -- Table 5.10's leg starts at 1 p.m.
   (8,  9200, 'SHIPMENT_IN_ROUTE',  '2001-03-13 07:00+00'),
-  (9,  9200, 'SHIPMENT_DELIVERED', '2001-03-14 10:00+00'),   -- the carrier hands it over ...
-  (10, 9200, 'SHIPMENT_RECEIVED',  '2001-03-14 11:30+00'),   --   ... and ACME takes it in
+  (9,  9200, 'SHIPMENT_DELIVERED', '2001-03-14 10:00+00'),
   (11, 9200, 'SHIPMENT_SHIPPED',   '2001-03-12 15:00+00'),   -- DATA ERROR: shipped twice, keyed again that afternoon (caught by a query)
   (12, 9400, 'SHIPMENT_SCHEDULED', '2001-03-20 09:00+00'),
   (13, 9400, 'SHIPMENT_SHIPPED',   '2001-03-23 08:00+00'),   -- a day late ...
-  (14, 9400, 'SHIPMENT_RECEIVED',  '2001-03-26 14:00+00'),   --   ... and still a day late
+  (14, 9400, 'SHIPMENT_DELIVERED', '2001-03-26 14:00+00'),   --   ... and still a day late
   (15, 1146, 'SHIPMENT_SCHEDULED', '2001-03-15 09:00+00'),
   (16, 1146, 'SHIPMENT_SHIPPED',   '2001-03-19 16:00+00'),   -- Table 5.10's flight leaves at 4 p.m.
-  (17, 1146, 'SHIPMENT_RECEIVED',  '2001-03-18 15:00+00'),   -- DATA ERROR: received the day before it shipped (caught by a query)
+  (17, 1146, 'SHIPMENT_DELIVERED', '2001-03-18 15:00+00'),   -- DATA ERROR: delivered the day before it shipped (caught by a query)
   (18, 1149, 'SHIPMENT_SCHEDULED', '2001-03-20 09:00+00'),
   (19, 1149, 'ORDER_SHIPPED',      '2001-03-25 08:00+00'),   -- DATA ERROR: an order status on a shipment (caught by a query)
   (20, 1578, 'SHIPMENT_SCHEDULED', '2001-04-05 09:00+00'),
   (21, 1578, 'SHIPMENT_SHIPPED',   '2001-04-09 08:00+00'),
   (22, 3485, 'SHIPMENT_SCHEDULED', '2001-06-20 09:00+00'),
   (23, 3485, 'SHIPMENT_SHIPPED',   '2001-06-23 08:00+00'),
-  (24, 3485, 'SHIPMENT_RECEIVED',  '2001-06-25 10:00+00'),
+  (24, 3485, 'SHIPMENT_DELIVERED', '2001-06-25 10:00+00'),
   (25, 9600, 'SHIPMENT_SCHEDULED', '2001-03-15 09:00+00'),
   (26, 9600, 'SHIPMENT_SHIPPED',   '2001-03-16 08:00+00'),
-  (27, 9600, 'SHIPMENT_RECEIVED',  '2001-03-19 10:00+00');
+  (27, 9600, 'SHIPMENT_DELIVERED', '2001-03-19 10:00+00'),
+  (30, 9960, 'SHIPMENT_SCHEDULED', '2001-05-10 09:00+00'),
+  (31, 9960, 'SHIPMENT_SHIPPED',   '2001-05-14 08:00+00');   -- with no destination: the 5.1 row's mistake
 
 select setval(pg_get_serial_sequence('shipment_status', 'shipment_status_id'), (select max(shipment_status_id) from shipment_status));
 

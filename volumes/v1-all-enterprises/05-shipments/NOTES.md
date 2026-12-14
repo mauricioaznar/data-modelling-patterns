@@ -179,7 +179,8 @@ STATUS records the dates (and times, when needed) things actually happened.
   STATUS TYPE, as Ch 4 did for order statuses (point 7).
 - Table 5.3 dates 4800's statuses in 2002, while Table 5.1 expects it to ship on July 12,
   2001: read as 2001 (point 8).
-- Table 5.3 says "received" where the text lists "delivered": both kept (point 9).
+- Table 5.3 says "received" where the text lists "delivered": read as delivered, one status
+  (point 9).
 - Table 5.2's "inventory item" column holds products: read as the good.
 
 **Discussion**
@@ -193,10 +194,10 @@ STATUS records the dates (and times, when needed) things actually happened.
   9000's pens; 1578 returns 100 of 1146's pencils.
 - **The plan on the header, the facts in a history.** Comparing the estimated ship date with
   the "shipped" status answers "did it leave on time?", and the estimated arrival with
-  "delivered" or "received" answers "did it arrive on time?" The current status is the
+  "delivered" answers "did it arrive on time?" The current status is the
   latest row. (Ponder 3.)
 - **One status of each type per shipment.** The two bars make shipment + type the
-  identifier: a shipment is shipped once, received once. Ch 4's ORDER STATUS had an id of its
+  identifier: a shipment is shipped once, delivered once, a milestone log (point 6). Ch 4's ORDER STATUS had an id of its
   own and could repeat a status. A truck sent back to the depot and out again can't record
   "in route" twice here. (Ponder 4.)
 - **Status on the shipment only, never on one item,** unlike Ch 4's order or item status.
@@ -992,17 +993,24 @@ the literal drawing.
   description is a data-quality query (seed: 1578's line 2).
 - **`quantity` is `not null` and positive,** in the good's unit of measure.
 - **`in_response_to_shipment_item_id`,** a nullable self-reference. An item answering an item
-  of its own shipment is a data-quality query (point 10; seed: 9600's line 2).
+  of its own shipment is a data-quality query (seed: 9600's line 2). Which type may answer
+  which is `shipment_response_rule` (ours, point 10): customer returns answer customer
+  shipments, purchase returns purchase shipments, and replacements answer returns. A pair
+  it doesn't list is a data-quality query (seed: 9600's line 3 answering 1146, a purchase
+  shipment).
 - **`shipment_status` has a surrogate key** (point 6): one status type twice on a shipment
   is a data-quality query (seed: 9200 shipped twice, the second keyed a few hours later).
 - **SHIPMENT STATUS TYPE → a SHIPMENT_STATUS group in Ch 2's `status_type`** (point 7), as
-  Ch 4's order statuses: scheduled, shipped, in route, delivered, received and cancelled. A
+  Ch 4's order statuses: scheduled, shipped, in route, delivered and cancelled (no received,
+  point 9: taking goods in is SHIPMENT RECEIPT's job). A
   status from another group is a data-quality query (seed: Ch 4's ORDER_SHIPPED on 1149).
 - **`status_datetime` is a `timestamptz`** (STATUS DATE in the book), as `order_status`: the
   text allows times. The current status is the latest row.
 - **The events in order** is a data-quality query: a later step (shipped, in route,
-  delivered, received) dated before an earlier one, or anything after a cancellation (seed:
-  1146 received the day before it shipped).
+  delivered) dated before an earlier one, or anything after a cancellation (seed: 1146
+  delivered the day before it shipped).
+- **A shipment past SCHEDULED needs both addresses** (point 1): a data-quality query, since
+  the rule depends on the status (seed: 9960 shipped with no destination).
 - **Seed:** Table 5.2's lines on 9000, and Table 5.5's (shared with Fig 5.3) on 9200 and 9400;
   Table 5.3's statuses on 9000 and 4800 (read as 2001, point 8); since Fig 5.4, Table 5.8's
   lines on 1146, 1149 and 3485 (points 18–19), which replaced ours. The other lines and

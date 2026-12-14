@@ -39,6 +39,13 @@ erDiagram
   SHIPMENT                  ||--o{ SHIPMENT_ITEM     : "composed of"
   GOOD                      |o--o{ SHIPMENT_ITEM     : "shipped via (Ch 3)"
   SHIPMENT_ITEM             |o--o{ SHIPMENT_ITEM     : "generating (in response to)"
+  SHIPMENT_RESPONSE_RULE {
+    int  shipment_response_rule_id PK
+    text answering_shipment_type_id FK
+    text answered_shipment_type_id FK
+  }
+  SHIPMENT_TYPE             ||--o{ SHIPMENT_RESPONSE_RULE : "may answer (ours)"
+  SHIPMENT_TYPE             ||--o{ SHIPMENT_RESPONSE_RULE : "may be answered by (ours)"
   SHIPMENT                  ||--o{ SHIPMENT_STATUS   : "tracked using"
   STATUS_TYPE               ||--o{ SHIPMENT_STATUS   : "used to define (Ch 2, SHIPMENT_STATUS group)"
 

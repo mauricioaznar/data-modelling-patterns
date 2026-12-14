@@ -139,11 +139,11 @@ order by sh.shipment_id;
 
 -- name: 5.2 — Planned against actual: did each shipment leave and arrive when its header said it would?
 -- The plan is on the header, the facts in the history; arriving means
--- delivered or received, whichever came first.
+-- delivered (point 9: receiving is the receipt's job, Fig 5.4).
 with actual as (
   select shipment_id,
          min(status_datetime) filter (where status_type_id = 'SHIPMENT_SHIPPED')                           as shipped_at,
-         min(status_datetime) filter (where status_type_id in ('SHIPMENT_DELIVERED', 'SHIPMENT_RECEIVED')) as arrived_at,
+         min(status_datetime) filter (where status_type_id = 'SHIPMENT_DELIVERED')                         as arrived_at,
          bool_or(status_type_id = 'SHIPMENT_CANCELLED')                                                   as cancelled
   from shipment_status
   group by shipment_id
@@ -200,7 +200,7 @@ having count(*) > 1;
 -- name: 5.2 — Data-quality check: events out of order: a later step dated before an earlier one, or anything after a cancellation (should be empty)
 with step as (
   select s.*, array_position(array['SHIPMENT_SCHEDULED', 'SHIPMENT_SHIPPED', 'SHIPMENT_IN_ROUTE',
-                                   'SHIPMENT_DELIVERED', 'SHIPMENT_RECEIVED'], s.status_type_id) as n
+                                   'SHIPMENT_DELIVERED'], s.status_type_id) as n
   from shipment_status s
 )
 select a.shipment_id, a.status_type_id as earlier_step, a.status_datetime as dated,
@@ -218,6 +218,30 @@ select r.shipment_item_id, r.shipment_id, r.shipment_item_seq_id as line, o.ship
 from shipment_item r
 join shipment_item o on o.shipment_item_id = r.in_response_to_shipment_item_id
 where o.shipment_id = r.shipment_id;
+
+-- name: 5.2 — Data-quality check: lines answering a type of shipment their own type may not answer (should be empty)
+select r.shipment_item_id, r.shipment_id, rs.shipment_type_id as answering_type,
+       o.shipment_id as answers_shipment, os.shipment_type_id as answered_type
+from shipment_item r
+join shipment_item o   on o.shipment_item_id = r.in_response_to_shipment_item_id
+join shipment rs       on rs.shipment_id = r.shipment_id
+join shipment os       on os.shipment_id = o.shipment_id
+where o.shipment_id <> r.shipment_id   -- the check above's
+  and not exists (select 1 from shipment_response_rule x
+                  where x.answering_shipment_type_id = rs.shipment_type_id
+                    and x.answered_shipment_type_id  = os.shipment_type_id);
+
+-- name: 5.2 — Data-quality check: shipments past SCHEDULED with an address still missing (should be empty)
+-- A rule that depends on status is a query, not a constraint (point 1).
+select s.shipment_id, s.shipped_from_contact_mechanism_id as from_address, s.shipped_to_contact_mechanism_id as to_address,
+       string_agg(x.status_type_id, ', ' order by x.status_datetime) as statuses
+from shipment s
+join shipment_status x on x.shipment_id = s.shipment_id
+where (s.shipped_from_contact_mechanism_id is null or s.shipped_to_contact_mechanism_id is null)
+  and exists (select 1 from shipment_status y
+              where y.shipment_id = s.shipment_id
+                and y.status_type_id in ('SHIPMENT_SHIPPED', 'SHIPMENT_IN_ROUTE', 'SHIPMENT_DELIVERED'))
+group by s.shipment_id;
 
 -- ============================================================
 -- Fig 5.3 — Shipment-to-order relationship
