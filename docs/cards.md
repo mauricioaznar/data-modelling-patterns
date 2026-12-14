@@ -787,10 +787,12 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 
 ### Card 18 · V1 Ch 5 · Shipments and orders (Fig 5.3)
 - **Cue:** "Which order lines does a shipment line fill, how much of each, and did what went out match what was ordered?"
-- **Hook:** a packing slip stapled to two orders, "700" and "300" pencilled beside its one
-  line of pens, and "black, not blue" circled
-- **Mantra:** Order lines and shipment lines meet in pairs with quantities; full is a sum;
-  shipped features beside ordered ones.
+- **Hook:** a packing slip stapled to two orders
+- **Mantra:** Order lines and shipment lines meet in pairs, each pair with its own quantity,
+  so one order line spreads over trucks and one truck line fills many orders; the orders on
+  a shipment come through its lines; shipped in full is a sum, never a flag; the pair must
+  match on good and destination, never overdraw the shipment line, and fit the shipment's
+  kind; the features shipped sit on the shipment line, beside the feature lines ordered.
 
 <details><summary>Key</summary>
 
