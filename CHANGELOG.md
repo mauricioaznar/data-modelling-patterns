@@ -12,8 +12,10 @@ and any decisions made.
   9970, a scheduled shipment with no addresses. Fig 5.2: one arrival status, DELIVERED
   (point 9); `shipment_response_rule` and its check (point 10; seed 9600 line 3); a
   past-SCHEDULED address check (point 1; seed 9960). Card 17's key updated.
-- Warm walk-through (ungraded, tracked in Ch 5's EXERCISES-log): W1–W5 on card 17 done,
-  W6 (card 18) asked.
+- Warm walk-through (ungraded, tracked in Ch 5's EXERCISES-log): W1–W9 done (W1–W5 card 17,
+  W6–W9 card 18; W6 asked anew, its first wording lost). Gaps for the round: the
+  junction's own quantity, overdraw is against the shipment line, shipped features as rows,
+  cached balance beside its movements.
 
 **Decisions**
 - Warm walk-through after the overview: a tracked questionnaire, ungraded, to speed
@@ -21,8 +23,8 @@ and any decisions made.
 - Shipment type names count in grading (the user's call).
 
 **Next**
-- Answer W6, then W7–W9 (card 18); then tracker rows for submodels 1–2, the Overview ticks
-  for them and `npm run cards:anki`.
+- Tracker rows for submodels 1–2 (all at 0), the Overview ticks for them and
+  `npm run cards:anki`; then shipments join the round of seven.
 
 ## 2026-12-13
 

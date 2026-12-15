@@ -46,3 +46,41 @@ doesn't count for the tracker; every row still starts at 0.
   shipment_response_rule (a customer return answers a customer shipment; 1146 is a purchase
   shipment). Missed: part 2 skipped (the good is optional because not everything shipped is
   a catalogue good; `not null` forces a fake MISC good).
+- **W6 · 18, order line and shipment line meet as a pair (Understand, Apply).** Asked anew
+  2026-12-14 (the first wording was lost): Acme's 7001/1 (100 pens) out as 60 on 9500 and
+  40 on 9510, whose 70-pen line also fills 7002/1 (30). Got: the order-level link can't
+  allocate; the line-level link is better but all-or-nothing; the junction lets one
+  shipment line serve several orders; 7001/1 is shipped in full. Partly: "allocation" for
+  what's missing (one column holds one shipment; no line; no quantity); "all items
+  allocated" for the sum. Missed: the 70-pen line can't point at two order lines; the
+  junction's own quantity (the point of the pattern); part 2's rows not written (7001/1–9500
+  60, 7001/1–9510 40, 7002/1–9510 30); part 3's rule named (sum 60 + 40 = 100 against the
+  line's quantity, derived, not stored).
+- **W7 · 18, the four checks on a pair (Analyze, Understand).** Bad pairs on 9500's pen line
+  (60): a staplers, b Denver ship-to vs Chicago, c 60 + 25, d a purchase line. Got: a same
+  good, b ship-to vs destination, d purchase line on a customer shipment; FKs only check
+  existence. Wrong: c read as "more than requested" (the order line); the rule is no
+  overdraw of the shipment line (85 against the 60 it carries). Missed: d's either-way
+  case (DROP_SHIPMENT takes both kinds); why not keys: each rule compares values reached
+  through two parents (or a sum over rows), which needs a composite FK we rule out, and no
+  FK can sum.
+- **W8 · 18, shipped features beside ordered ones (Understand, Apply).** 7001/1 ordered
+  blue; 9500 went out black, 9510 blue. Got: substitutions as the reason. Partly: the
+  shipped ink "on the shipment item" (it's rows in shipment_item_feature, not a column).
+  Wrong: the query through product association (Ch 3's product-to-product links; this is
+  ordered vs shipped features). Missed: part 1's second reason (a shipment line serves
+  several order lines, or none, so there's no one order line to read from); where blue
+  lives (the Ch 4 feature line under 7001/1); the query (order_shipment sets the order
+  line's feature lines beside the shipment line's features; differs = blue vs black, the
+  "ordered against shipped" query in queries.sql).
+  Discussion: the user asked how a feature gets substituted. Nothing in the model says so
+  (Ch 3 has product substitutes and feature interactions only); Silverston records the
+  difference (Table 5.7, mistake or accepted substitute in prose) but doesn't govern it.
+- **W9 · 18, derived vs stored (Apply, Evaluate).** Got: order_shipment → order_item →
+  order; a cached `quantity_shipped` gains a faster read and needs a data-quality query
+  against the sum. Partly: the path starts mid-way (9510 → its shipment_items → ...), no
+  answer given (7001 and 7002, distinct); "instead of making joins" (it's a sum over one
+  table, no join). Missed: the cost (every insert, correction, delete or return must update
+  it, or it drifts); a verdict with its condition (allow only if the sum is shown slow, the
+  pairs stay the truth, the check compares); the pattern's name (cached balance beside its
+  movements, Ch 5's quantity on hand).
