@@ -48,10 +48,10 @@ shipments last, no maintenance (the user's call). All seven are in
 The keys are in [docs/keys/round-2026-12-15.md](docs/keys/round-2026-12-15.md): **don't open
 it before grading**. Grade, log and update the trackers, then tick here.
 
-- [ ] Q1 · Ch 2 · person details (3) · the passport's citizenship and the why (Escuela de Vela Garbí)
-- [ ] Q2 · Ch 4 · quote item, product or work effort (3) · the why (Lámparas Ocaso)
-- [ ] Q3 · Ch 2 · organization type (3) · the why (Persianas Levante)
-- [ ] Q4 · Ch 3 · market interest (3) · the as-of filter (Azulejos Darro)
+- [x] Q1 · Ch 2 · person details (3) → 4 · the passport's citizenship and the why (Escuela de Vela Garbí)
+- [x] Q2 · Ch 4 · quote item, product or work effort (3) → stays 3 · the why (Lámparas Ocaso)
+- [x] Q3 · Ch 2 · organization type (3) → 4 · the why (Persianas Levante)
+- [x] Q4 · Ch 3 · market interest (3) → stays 3 · the as-of filter (Azulejos Darro)
 - [ ] Q5 · Ch 5 · the type is a direction (0) · first graded (Sombreros Tejeda)
 - [ ] Q6 · Ch 5 · the pair and its quantity (0), shipped in full derived (0), the checks on a pair (0) · first graded (Guitarras Albéniz)
 - [ ] Q7 · Ch 5 · shipped features beside ordered ones (0) · first graded (Alfombras Nilo)

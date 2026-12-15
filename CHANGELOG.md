@@ -10,6 +10,9 @@ and any decisions made.
   `Overview` ticks; cards 17 and 18 move from Drafts to Settled in the Anki export.
 - Round 2026-12-15 written (short): the four rows below 4, then three on shipments. Wording in
   `docs/round-2026-12-15.md`, keys in `docs/keys/round-2026-12-15.md`, order in TODO.
+- Round 2026-12-15 graded so far (Q1–Q4): person details 3 → 4, quote item stays 3 (a
+  catalogue service and a one-off object swapped), organization type 3 → 4, market interest
+  stays 3 ("current" read as "not expired", from_date not tested). Ch 2 all at 4; 69 of 80.
 
 **Decisions**
 - No maintenance this round, shipments last (the user's call).
@@ -17,7 +20,7 @@ and any decisions made.
   rows in fresh scenarios.
 
 **Next**
-- Answer and grade the round; the distinctions of rounds 2026-12-12 and 2026-12-13 are still
+- Q5–Q7 (shipments), then the round's distinctions; the distinctions of rounds 2026-12-12 and 2026-12-13 are still
   owed.
 - Re-import the Anki export and move cards 17 and 18 to Settled by hand.
 - Ch 5 overview: card 19's reading doc, then its points.

@@ -29,6 +29,7 @@ Newest first under each concept; the tracker keeps only the latest entry.
   - 10-19 drill: "Writing instruments" read as one category over products; subcategories not seen (the item was ambiguous).
   - 10-12 Q6: classified under parents, rollup rows right after prompt; made a service a child category. Q2: unprompted; Q5: read a single parent column as "no multiple descendants"
 - **Market interest**
+  - 2026-12-12 round Q5, short (Viveros Acebo): the row with thru +1 ✓; market_interest → party_type → party_classification → party, the view for the names ✓ cold (12-10b slip fixed); the classification rows not filtered to the mailing date ✗: stays 3. 2026-12-10 round b Q5, short (Equipos Duna): the row, type to category with both dates ✓ cold; the sale leaves it alone, two separate facts ✓ cold; from the row to the names only "by the party type", party_classification not named ✗: stays 3.
   - 10-14 neighbourhood: links category to party type, dated ✓ (verb loose). Q4: type-level vs a real sale, unprompted
 - **Identification codes as rows**
   - 10-12 Q6: EAN-13 + SKU rows typed by identification_type, names right, no dates, unprompted. Q1: shape unprompted; Q3: invented dates; Q4: put the format rule on the code, not the type; names forgotten

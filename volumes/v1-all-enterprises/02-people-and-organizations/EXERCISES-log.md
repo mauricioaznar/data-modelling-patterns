@@ -7,6 +7,9 @@ log. Append new entries; read only when a row's evidence is needed.
 
 Newest first under each concept; the tracker keeps only the latest entry.
 
+- **Organization type**
+  - 2026-12-12 round Q3, short (Cooperativa Lino): LEGAL as the type wrong, a legal one with no tax id fine, the club fine ✓ cold (the 12-10b misses fixed); (b) why the database took it: read the types as subtype tables, asked to be corrected ✗: stays 3. 2026-12-10 round b Q3, short (Red Alma): the LEGAL type missed ✗, a blank tax id called wrong ✗, why accepted not answered ✗.
+
 - **Role vs classification**
   - 2026-12-07 round Q1, short (Imprenta Nube, Papelería Sol): the sort right ✓ cold (woman-owned and small classifications, supplier and distributor roles); the roles labelled "party type", the classification table's name ✗; no rows written, no dates ✗; (b) the test as "given relative to us" ~ (relative to another party, the relationship ends not named), a role carries rules (supplier, sales orders) that a classification would lose ✓: stays 3. Item 14: first answer right; "points to no one" in own words
 - **PARTY ROLE + ROLE TYPE**
@@ -36,6 +39,7 @@ Newest first under each concept; the tracker keeps only the latest entry.
   - 10-09 Q9 not answered: user asked to study the pattern instead (shared-key subtype of party_relationship, salary needs a dated child);
   - 10-23 travel agency: general structure with the why cold, costs of generic not weighed
 - **Person details (name, marital status, physical characteristic, citizenship/passport)**
+  - 2026-12-13 round Q1, short (Lavandería Brote, Ahmed): two citizenships, Morocco thru 2027-03-01 ✓, passports with printed dates ✓, cold; the passport rows with no citizenship ✗; (b) read as the citizenship table dropped (wording shared), "a passport can't live without its citizenship" ✓, the country in two places and a passport from a non-citizen country not said ~: stays 3. 2026-12-11 round Q2 (Moda Cierzo): all rows ✓, the why read as a country on the person ~: stays 3.
   - 2026-12-09 round Q1, short (Clínica Rivera): name and status rows dated, old closed thru 2027-01-15 ✓ cold (the 12-08b overwrite fixed); one combined personal-details table ~, Claire typed surname ~; (b) passports on the person with a country attribute ✗ again, no citizenship rows, the why about nulls ✗: 1 → 2.
   - 2026-12-08b round Q1, short (Academia Norte, first test): surname and marital status overwritten as values on the person ✗; passport its own row with issue/expiry ✓ but on the person ✗; (b) answered why a row, not why the citizenship ✗
 - **Non-solicitation on the link**
