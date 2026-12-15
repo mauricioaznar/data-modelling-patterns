@@ -3,6 +3,25 @@
 One entry per working session, newest first. Each entry covers what was studied, what was built,
 and any decisions made.
 
+## 2026-12-15
+
+**Built**
+- Ch 5 submodels 1–2 enter the round of seven: nine tracker rows, all at 0, and their
+  `Overview` ticks; cards 17 and 18 move from Drafts to Settled in the Anki export.
+- Round 2026-12-15 written (short): the four rows below 4, then three on shipments. Wording in
+  `docs/round-2026-12-15.md`, keys in `docs/keys/round-2026-12-15.md`, order in TODO.
+
+**Decisions**
+- No maintenance this round, shipments last (the user's call).
+- Round 2026-12-13's unanswered Q6 and Q7 are replaced by this round's Q3 and Q4, the same
+  rows in fresh scenarios.
+
+**Next**
+- Answer and grade the round; the distinctions of rounds 2026-12-12 and 2026-12-13 are still
+  owed.
+- Re-import the Anki export and move cards 17 and 18 to Settled by hand.
+- Ch 5 overview: card 19's reading doc, then its points.
+
 ## 2026-12-14
 
 **Built**

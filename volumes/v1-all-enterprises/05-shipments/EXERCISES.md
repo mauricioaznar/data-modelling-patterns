@@ -30,7 +30,17 @@ it's understood.
 
 | Concept | Fig | Tables | Level | Next | Evidence |
 |---|---|---|---|---|---|
-|  |  |  | 0 | — |  |
+| **Submodel 1: shipments, items and status** (practice started 2026-12-15, after its overview) | | | | | |
+| A shipment is its own thing, not a status or a date on the order: one truck for several orders, one order line over several trucks, movements with no order | 5.1 | `shipment` | 0 | the truck's own facts (dates, cost, ends); returns and transfers with no order | |
+| The type is a direction: a leaf under its group, its flags checked against the parties' INTERNAL_ORGANIZATION roles and against the group | 5.1 (points 2, 4) | `shipment_type`, view `shipment_end` | 0 | the six names; what the check compares | |
+| Each end a party and a postal address, no role and no facility; the addresses optional until past SCHEDULED | 5.1 (point 1) | `shipment` (its ends) | 0 | why optional; where the facility is known instead | |
+| Plan beside the facts: estimates on the header, one dated milestone per status | 5.2 (points 6, 9) | `shipment` (its dates), `shipment_status` | 0 | late or not, from both; a second trip is not a second shipment | |
+| The shipment line: a good or a contents description, maybe answering another line, the allowed pairs stored as rules | 5.2 (points 5, 10) | `shipment_item`, `shipment_response_rule` | 0 | why the good is optional; the rule is between shipment types | |
+| **Submodel 2: shipments and orders** (practice started 2026-12-15, after its overview) | | | | | |
+| Order line and shipment line meet as a pair with its own quantity (many to many) | 5.3 (point 11) | `order_shipment` | 0 | the pair's own quantity, rows written | |
+| Derived, not stored: shipped in full is a sum, a shipment's orders come through its lines; a cached total needs its check | 5.3 | `order_shipment` (read) | 0 | the sum against the line; the cost of caching | |
+| The checks on a pair: same good, same destination, no overdraw of the shipment line, the right kind of order | 5.3 (points 12, 15) | `order_shipment` (checks) | 0 | overdraw is against the shipment line; why no foreign key does it | |
+| Shipped features beside the ordered ones, compared through the pair | 5.3 (points 14, 16) | `shipment_item_feature` | 0 | rows, not a column; the ordered side is Ch 4's feature lines | |
 
 ### Open threads
 -
