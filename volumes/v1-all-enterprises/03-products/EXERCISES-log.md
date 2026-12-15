@@ -1899,3 +1899,6 @@ Scores: price components 2 → 3; feature prices stay at 2.
 - (a) One Candado Z is a component of the Kit Urbano ✓; Luz L2 succeeds Luz L1 from 1 Mar 2027 ✓; two Cámara 28" Fina substitute one Cámara 28" ✓ (the 12-11 quantity retest); Portabultos P and Sillín Carbono S incompatible, either way round ✓; all cold.
 - (b) Readability: a row means something only through its type; the schema doesn't enforce it, data-quality queries catch a column used on the wrong type ✓ cold.
 - One typed table **3 → 4**; type-only attributes **3 → 4**.
+
+### 2026-12-15: round Q4, market interest, short, cold (Azulejos Darro; key in docs/keys/round-2026-12-15.md)
+- (a) Nerva out, Olmeda in on its first day ✓; Quirós, starting three weeks later, let in ✗. (b) The path and both tables filtered ✓, but "current" meant "not expired": from_date never tested ✗. Taught: started, and not ended. Market interest **stays 3**.

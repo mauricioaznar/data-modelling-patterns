@@ -1572,3 +1572,10 @@ Misunderstandings and reinforce attempts, oldest first.
 - (a) Two citizenship rows, Morocco from 1988-06-03 thru 2027-03-01 (the change on 1 Mar is that thru), France from 2020-09-01 open ✓ cold. Passports M77 and F12 with the printed dates ✓, but written with no citizenship: which citizenship each hangs on not shown ✗ (the row's core; said in general in (b)).
 - (b) Read the colleague's design as dropping the citizenship table (the question said only "point at Ahmed directly, with a country column": blame shared, the wording didn't say the citizenship stays). Under that reading: citizenship dates lost ✓, the country repeated per passport ✓. Our design: a passport belongs to an existing citizenship and can't live without one ✓. Not said: with the citizenship kept, a passport from a country he isn't a citizen of goes in, and the country sits in two places that can disagree (M77 still "Morocco" after the citizenship ends).
 - Person details **stays 3**.
+
+### 2026-12-15: round Q1, person details, short, cold (Escuela de Vela Garbí, Leila; key in docs/keys/round-2026-12-15.md)
+- (a) Both citizenships, each passport on its own one ✓; I58's issue date copied as 10 Mar ✗ (slip). Expiry read as the first day out: it's a printed fact, good on that day (taught).
+- (b) The country in two places, no citizenship behind a passport, a country she isn't a citizen of ✓ cold. Person details **3 → 4**.
+
+### 2026-12-15: round Q3, organization type, short, cold (Persianas Levante; key in docs/keys/round-2026-12-15.md)
+- (a) LEGAL accepted since the key exists, COOPERATIVE rejected, only the leaf right ✓. (b) A data-quality query afterwards for rows pointing at a parent ✓; how it knows a parent (some row's parent_type_id) not said ~, taught. Organization type **3 → 4**.

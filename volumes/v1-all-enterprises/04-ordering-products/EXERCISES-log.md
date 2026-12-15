@@ -2621,3 +2621,6 @@ Misunderstandings and reinforce attempts, oldest first.
 - (a) The 15 Mar and 25 Mar lines at €25, inside the validity, the supplier's rise not reaching them ✓; past 40 frames we may price differently ✓. Not said: that those lines are tied to the quote item (order_item.quote_item_id), and a verdict for the 2 Apr line (after the validity: not tied, our current price) ~.
 - (b) The quote binds us, the issuer, to the price for that quantity within the validity ✓; the clinic is bound to nothing and may ask for anything ✓ cold (the 12-07b slip fixed; "order less or nothing" said loosely). Called it "a mini agreement": close, but an agreement binds both sides, a quote only its issuer (a firm offer).
 - Acceptance **3 → 4**.
+
+### 2026-12-15: round Q2, quote item product or work effort, short, cold (Lámparas Ocaso; key in docs/keys/round-2026-12-15.md)
+- (a) Swapped: the catalogue installation a work effort, the one-off chandelier a product ✗; 8 × €35 as one line of €240 ✗. (b) The rule right (in our catalogue or not) and the contradiction noticed ✓. Taught: thing or action doesn't decide; could the next customer buy it off our list? Ungraded check (bulbs, an antique lamp's repair) ✓. Quote item **stays 3**.

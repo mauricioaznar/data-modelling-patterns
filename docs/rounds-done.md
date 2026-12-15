@@ -3,6 +3,59 @@
 Archive, moved out of TODO.md. Nothing here is pending, whatever its box says: don't read it
 at session start. A round joins it once its last question is graded, newest first.
 
+## Question round 2026-12-15 (short)
+
+Scope: the four rows below 4, then three on shipments (Ch 5, submodels 1–2, first graded),
+shipments last, no maintenance (the user's call). All seven are in
+[docs/round-2026-12-15.md](docs/round-2026-12-15.md), short versions first, with no keys.
+The keys are in [docs/keys/round-2026-12-15.md](docs/keys/round-2026-12-15.md): **don't open
+it before grading**. Grade, log and update the trackers, then tick here.
+
+- [x] Q1 · Ch 2 · person details (3) → 4 · the passport's citizenship and the why (Escuela de Vela Garbí)
+- [x] Q2 · Ch 4 · quote item, product or work effort (3) → stays 3 · the why (Lámparas Ocaso)
+- [x] Q3 · Ch 2 · organization type (3) → 4 · the why (Persianas Levante)
+- [x] Q4 · Ch 3 · market interest (3) → stays 3 · the as-of filter (Azulejos Darro)
+- [x] Q5 · Ch 5 · the type is a direction (0) → 3 · first graded (Sombreros Tejeda)
+- [x] Q6 · Ch 5 · the pair and its quantity (0) → 4, shipped in full derived (0) → 3, the checks on a pair (0) → 3 · first graded (Guitarras Albéniz)
+- [x] Q7 · Ch 5 · shipped features beside ordered ones (0) → 2 · first graded (Alfombras Nilo)
+- [x] Distinctions for the round (practice.md) · D34–D37 new; Traps on cards 5, 17 and 18 and D33
+
+## Question round 2026-12-13 (short, cold)
+
+Scope: every row still below 4 (two Ch 2, one Ch 3, four Ch 4), no maintenance, answered
+later on the phone, so all cold (the user's call); the cold rows first, organization type and market interest
+last (taught on 2026-12-12/13: cold only on a later day). All seven are in
+[docs/round-2026-12-13.md](docs/round-2026-12-13.md), short versions first, with no keys.
+The keys are in [docs/keys/round-2026-12-13.md](docs/keys/round-2026-12-13.md): **don't open
+it before grading**. Grade them together once all are in, log and update the trackers, then
+tick here.
+
+- [x] Q1 · Ch 2 · person details (3) → stays 3 · the passport's why (Lavandería Brote)
+- [x] Q2 · Ch 4 · pricing programs (3) → 4 · how only its customer gets it (Catering Almendro)
+- [x] Q3 · Ch 4 · agreement to order with no line (3) → 4 · a verdict per line (Panadería Espiga)
+- [x] Q4 · Ch 4 · quote item, product or work effort (3) → stays 3 · the why (Cristalería Tejo)
+- [x] Q5 · Ch 4 · acceptance (3) → 4 · binds the vendor only (Óptica Lumbral)
+- [x] Q6 · Ch 2 · organization type (3) · not answered, replaced by round 2026-12-15 Q3 (Fontanería Cierzo)
+- [x] Q7 · Ch 3 · market interest (3) · not answered, replaced by round 2026-12-15 Q4 (Granja Abeto)
+- [x] Distinctions for the round (practice.md) · Traps on cards 1 and 16 and D32, D33
+
+## Question round 2026-12-12 (short)
+
+Scope Ch 2 and Ch 3, seven gaps, no maintenance (the user's call). All seven are in
+[docs/round-2026-12-12.md](docs/round-2026-12-12.md), short versions first, with no keys.
+The keys are in [docs/keys/round-2026-12-12.md](docs/keys/round-2026-12-12.md): **don't open
+it before grading**. Read each answer back, grade, log and update the trackers, then tick here.
+
+- [x] Q1 · Ch 2 · subtype vs type row (2) → 4 · retest (Paquetería Garza)
+- [x] Q2 · Ch 2 · non-solicitation on the link (3) → 4 · the why (Clínica Rosal)
+- [x] Q3 · Ch 2 · organization type (3) → stays 3 · retest (Cooperativa Lino)
+- [x] Q4 · Ch 2 · type / fact / rule layers (3) → 4 · retest (Fisioterapia Nácar)
+- [x] Q5 · Ch 3 · market interest (3) + effectivity (3) → stays 3, effectivity → 4 · retest (Viveros Acebo)
+- [x] Q6 · Ch 3 · variance (3) → 4 · retest (Mermeladas Tilo)
+- [x] Q7 · Ch 3 · one typed table (3) and type-only columns (3) → 4, 4 · retest (Ciclos Arga)
+- [x] Distinctions for the round (practice.md) · D34, D35 (written 2026-12-15); Trap on card 4
+- [x] Trim the evidence of Person details (Ch 2) under 650 characters (round script PROBLEMS)
+
 ## Question round 2026-12-11 (short)
 
 Scope Ch 2 and Ch 3, seven gaps, no maintenance (the user's call). All seven are in
