@@ -863,6 +863,14 @@ the literal drawing.
     from its contents' shipment lines. A package holding lines of two shipments is a
     data-quality query (ours). If Silverston meant a package to belong to one shipment, a
     line of its own would say it with a plain FK.
+    - **Outcome (2026-12-17): kept, no line** (the user's call). The contents already give
+      the shipment, and a copy could disagree with them. The alternative wins when boxes are
+      assigned before they're packed (an empty box labelled for a shipment) or labels are
+      scanned to catch strays: then the FK is the plan, what the box is meant for, and the
+      contents are the fact, with a check comparing the two. Concept cleared up: a shipment
+      item is what's sent (a line on paper), a package is the physical box; lines and boxes
+      are many to many, so the quantity sits in PACKAGING CONTENT. No SQL change.
+      **Cards:** none.
 18. **Table 5.8's "4800 (transfer)":** in Table 5.1, 4800 is a drop shipment, and Table 5.3
     cancels it. Read as 3485, Table 5.1's transfer from ABC Corporation to ABC Subsidiary,
     whose line we had made up as 1,000 pencils: now the table's 500, 300 accepted.
@@ -892,6 +900,8 @@ the literal drawing.
     send" above SHIPMENT PACKAGE. Read as leftovers of an earlier drawing and built as drawn;
     Fig 5.8 draws neither line. Had they been meant, an issuance would name the package
     content it filled (Table 5.9 lines them up) and a package its shipment (point 17).
+    - **Outcome (2026-12-17), "created to send" only: a leftover, no line** (point 17).
+      "Issued via" is still open.
 28. **Table 5.9, 9200 line 3:** 1,500 printed as packed in 62002 and 500 more in 62003, for a
     line of 1,500. Read 62002's as 1,000, which pairs with issuance 13802's 1,000 and sums
     to the line. If the line was meant to be 2,000, Table 5.5 and the issuances are wrong.
