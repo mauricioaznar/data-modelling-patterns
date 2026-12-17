@@ -925,7 +925,13 @@ the literal drawing.
     Fig 5.8 draws neither line. Had they been meant, an issuance would name the package
     content it filled (Table 5.9 lines them up) and a package its shipment (point 17).
     - **Outcome (2026-12-17), "created to send" only: a leftover, no line** (point 17).
-      "Issued via" is still open.
+    - **Outcome (2026-12-17), "issued via": a leftover too, no line** (the user's call). The
+      shipment line already leads an issuance to its customer, but to every box of that line,
+      so a link would add which box. It's many to many, as the user spotted: one issuance can
+      fill two boxes, and 9000's pens were two issuances in one box. So it takes a table
+      between ITEM ISSUANCE and PACKAGING CONTENT with its own quantity, plus a check that
+      both are for the same shipment line. That wins where every unit must be traced
+      (medicines, food recalls). No SQL change. **Cards:** none.
 28. **Table 5.9, 9200 line 3:** 1,500 printed as packed in 62002 and 500 more in 62003, for a
     line of 1,500. Read 62002's as 1,000, which pairs with issuance 13802's 1,000 and sums
     to the line. If the line was meant to be 2,000, Table 5.5 and the issuances are wrong.
