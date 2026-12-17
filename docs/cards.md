@@ -170,6 +170,7 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   Cooperativa Lino's LEGAL spotted, but "why did the database take it?" read as subtype
   tables: the types are rows of one table, and an FK checks only that the row exists, never
   that it is a leaf (2026-12-13).
+  A passport written without the citizenship it hangs on.
 - **D:** party ← party_role → role_type; party_relationship → party_role twice;
   party_relationship → party_relationship_type → role_type twice; person ← person_name,
   marital_status, citizenship ← passport.
@@ -282,6 +283,7 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   jobs, one job needed two events). The event's medium read off a contact mechanism, and
   the event said to hold the rule: it points at the medium's type itself, and only a query
   compares it with the rule rows (2026-12-10).
+  CALLER for whoever organizes a video call (an ORGANIZER, with ATTENDEEs).
 - **D:** communication_event ← event_role → party; event → case; event ← event_work_effort →
   work_effort; event → party_relationship (optional).
 </details>
@@ -315,6 +317,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   through their current `party_classification` rows (2026-12-10).
   Viveros Acebo: party_classification named, but not filtered to the rows current on the
   mailing date, so past and future landscapers get the mail too (2026-12-13).
+  A mailing list that only drops ended classifications: a party classified from next
+  month gets in too (current = started, and not ended).
 - **D:** product ← classification → category; category ← rollup → category (parent, child);
   category ← market_interest → party_type; good (= product) ← good_identification →
   identification_type.
@@ -734,6 +738,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   type (€14, BASE_PRICE, 2026-12-07b); a clause's term said to cover "the orders that
   carry its items": a clause governs order lines, and one order may mix lines of two
   clauses.
+  Yours: calling the view that finds the governing clause a data-quality query; the
+  view answers, the query catches lines that disagree with it.
 - **D:** agreement_term → term_type (→ its kind), → agreement | agreement_item (arc);
   agreement_item ← agreement_pricing_program ← price_component (Ch 3's conditions: region,
   quantity break), its product inside the program's applicability; order_item ⇢
@@ -775,6 +781,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   to go. And trusting the type alone for the direction, when the parties at each end say
   otherwise. And making the addresses `not null`: the scheduled shipment, docks not known
   yet, can't exist.
+  Yours: a drop ship explained by "no facility of ours" (the ends are parties); and
+  checking the flags without saying against what: each party's INTERNAL_ORGANIZATION role.
 - **D:** shipment → shipment_type (→ its group); shipment → party ×2 (sender, receiver;
   Ch 2), → postal_address ×2 (source, destination), → contact_mechanism (inquiry), →
   telecommunications_number (receiving); shipment ← shipment_item → good (Ch 3), →
@@ -806,6 +814,7 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **T:** *(the naive-model trap until practice gives yours)* linking ORDER to SHIPMENT: which
   line, and how much of it, is lost. And storing "shipped in full" instead of adding up the
   quantities.
+  Yours: the shipped colour written as a second shipment line, copying the order.
 - **D:** order_item (Ch 4) ← order_shipment → shipment_item (a quantity); shipment_item ←
   shipment_item_feature → product_feature (Ch 3); the order line's own features: its
   feature lines (ordered for). Checks: the same good; the line's ship-to is the shipment's
@@ -2500,6 +2509,8 @@ options; one that misses a fact goes to its submodel card instead.
 - **Mnemonic:** The quote ties the seller's hands; the order line is the buyer's yes.
 - **Trap:** "the quote binds two parties", and ordering 80 of the 100 quoted left
   unexplained (2026-12-07b, Q3).
+  A quote called "a mini agreement": an agreement binds both sides, a quote only its
+  issuer.
 
 ### Distinction D33 · Product or work effort on the quote item? (V1 Ch 4)
 - **Cue:** "Talleres Vega quotes Transportes Roca: 40 brake pad sets at €35; fitting them
@@ -2518,6 +2529,72 @@ options; one that misses a fact goes to its submodel card instead.
 - **Mnemonic:** The catalogue sells products; the job sheet prices work.
 - **Trap:** the fitting named a work effort and the pads a product, with no why
   (2026-12-07b, Q2).
+  "Human labour" as the reason; and the two swapped, a standard installation from the
+  price list as a work effort and a one-off chandelier as a product (thing = product,
+  action = work is the wrong test).
+
+### Distinction D34 · Subtype table or type row? (V1 Ch 2)
+- **Cue:** "A satellite phone, a drone drop point with latitude, longitude and a pad code, a
+  CORPORATION under LEGAL. Which need a table of their own, and which are a row?"
+- **Test:** Does the new kind have columns of its own?
+- **Answer:**
+  - Satellite phone: a type row. It's a number like any other, in the existing table.
+  - Drone drop point: a subtype table, sharing the supertype's id. Its columns fit nowhere else.
+  - CORPORATION, and LEGAL above it: two rows of the one `organization_type` table, joined by
+    `parent_type_id`.
+- **Sides:** A subtype table holds columns only that kind has. A type row only names a kind,
+  and a hierarchy of types is still rows of one table. So a foreign key to the type table
+  accepts LEGAL as happily as CORPORATION: it checks that the row exists, not that it's a
+  leaf. A data-quality query finds types that are some other row's parent.
+- **Mnemonic:** New columns, new table; new name, new row.
+- **Trap:** LEGAL and CORPORATION read as subtype tables; a new type given a table with
+  nothing to put in it.
+
+### Distinction D35 · Current or just not expired? (V1 Ch 3)
+- **Cue:** "Mailing to bakeries on 15 Sep. Three are classified: one until 14 Sep (the last
+  day), one from 15 Sep, one from 1 Oct. Who gets it?"
+- **Test:** Two questions on that date: has it started, and has it not ended?
+- **Answer:**
+  - Until 14 Sep: no. Stored thru 15 Sep, the first day out.
+  - From 15 Sep: yes. The first day counts.
+  - From 1 Oct: no. It hasn't ended, but it hasn't started either.
+- **Sides:** Not expired is `thru_date is null or thru_date > d`, and lets future rows in.
+  Current adds `from_date <= d`. Every dated table on the path needs both: the market
+  interest and the party classification.
+- **Mnemonic:** Started, and not ended.
+- **Trap:** the classification not filtered by date at all; then filtered with "not expired"
+  only, so a party that starts weeks later got the mailing.
+
+### Distinction D36 · Feature line or feature tag? (V1 Ch 5)
+- **Cue:** "10 towels ordered in white, shipped in grey. Where does white live, and where does
+  grey?"
+- **Test:** Which side are you on: what was asked for (the order), or what's on the truck
+  (the shipment)?
+- **Answer:**
+  - White: an order line of its own, with the feature, ordered for the towel line.
+  - Grey: a `shipment_item_feature` row on the shipment's towel line. No line, no quantity.
+  - The pair in `order_shipment` joins the two towel lines, never white to grey.
+- **Sides:** On an order a feature can be bought, with its own price and quantity, so it earns
+  a line. On a shipment a line is something physical, and the feature only describes it. To
+  compare: each side's set of features, through the pair; one missing counts as a difference.
+- **Mnemonic:** You can order a colour; you can't load one.
+- **Trap:** the shipped colour written as a second shipment line "for" the first, and the
+  pair drawn from colour to colour.
+
+### Distinction D37 · Shipped in full or fully allocated? (V1 Ch 5)
+- **Cue:** "Order line A wants 50. Truck line X carries 30, all for A. Truck line Y carries
+  40: 20 for A, 20 for order line B. Is A complete? Can Y take 5 more for order line C?"
+- **Test:** Whose quantity are you adding up to: the order line's or the truck line's?
+- **Answer:**
+  - A is shipped in full: 30 + 20 = 50, what it ordered.
+  - Y is fully allocated: 20 + 20 = 40, what it carries. 5 for C would make 45: overdrawn,
+    even though C really wants them.
+- **Sides:** Both are sums over `order_shipment`. Grouped by order line, the sum says how much
+  has shipped. Grouped by shipment line, it says how much is spoken for, and must not pass
+  what it carries. A foreign key sees one row and can't add, so a data-quality query does it.
+- **Mnemonic:** The order line fills up; the truck line runs out.
+- **Trap:** one order line called complete with another line's numbers; "one truck shipped in
+  full".
 
 ---
 

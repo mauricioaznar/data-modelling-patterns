@@ -7,6 +7,9 @@ log. Append new entries; read only when a row's evidence is needed.
 
 Newest first under each concept; the tracker keeps only the latest entry.
 
+- **Organization type**
+  - 2026-12-12 round Q3, short (Cooperativa Lino): LEGAL as the type wrong, a legal one with no tax id fine, the club fine ✓ cold (the 12-10b misses fixed); (b) why the database took it: read the types as subtype tables, asked to be corrected ✗: stays 3. 2026-12-10 round b Q3, short (Red Alma): the LEGAL type missed ✗, a blank tax id called wrong ✗, why accepted not answered ✗.
+
 - **Role vs classification**
   - 2026-12-07 round Q1, short (Imprenta Nube, Papelería Sol): the sort right ✓ cold (woman-owned and small classifications, supplier and distributor roles); the roles labelled "party type", the classification table's name ✗; no rows written, no dates ✗; (b) the test as "given relative to us" ~ (relative to another party, the relationship ends not named), a role carries rules (supplier, sales orders) that a classification would lose ✓: stays 3. Item 14: first answer right; "points to no one" in own words
 - **PARTY ROLE + ROLE TYPE**
@@ -36,6 +39,7 @@ Newest first under each concept; the tracker keeps only the latest entry.
   - 10-09 Q9 not answered: user asked to study the pattern instead (shared-key subtype of party_relationship, salary needs a dated child);
   - 10-23 travel agency: general structure with the why cold, costs of generic not weighed
 - **Person details (name, marital status, physical characteristic, citizenship/passport)**
+  - 2026-12-13 round Q1, short (Lavandería Brote, Ahmed): two citizenships, Morocco thru 2027-03-01 ✓, passports with printed dates ✓, cold; the passport rows with no citizenship ✗; (b) read as the citizenship table dropped (wording shared), "a passport can't live without its citizenship" ✓, the country in two places and a passport from a non-citizen country not said ~: stays 3. 2026-12-11 round Q2 (Moda Cierzo): all rows ✓, the why read as a country on the person ~: stays 3.
   - 2026-12-09 round Q1, short (Clínica Rivera): name and status rows dated, old closed thru 2027-01-15 ✓ cold (the 12-08b overwrite fixed); one combined personal-details table ~, Claire typed surname ~; (b) passports on the person with a country attribute ✗ again, no citizenship rows, the why about nulls ✗: 1 → 2.
   - 2026-12-08b round Q1, short (Academia Norte, first test): surname and marital status overwritten as values on the person ✗; passport its own row with issue/expiry ✓ but on the person ✗; (b) answered why a row, not why the citizenship ✗
 - **Non-solicitation on the link**
@@ -1568,3 +1572,10 @@ Misunderstandings and reinforce attempts, oldest first.
 - (a) Two citizenship rows, Morocco from 1988-06-03 thru 2027-03-01 (the change on 1 Mar is that thru), France from 2020-09-01 open ✓ cold. Passports M77 and F12 with the printed dates ✓, but written with no citizenship: which citizenship each hangs on not shown ✗ (the row's core; said in general in (b)).
 - (b) Read the colleague's design as dropping the citizenship table (the question said only "point at Ahmed directly, with a country column": blame shared, the wording didn't say the citizenship stays). Under that reading: citizenship dates lost ✓, the country repeated per passport ✓. Our design: a passport belongs to an existing citizenship and can't live without one ✓. Not said: with the citizenship kept, a passport from a country he isn't a citizen of goes in, and the country sits in two places that can disagree (M77 still "Morocco" after the citizenship ends).
 - Person details **stays 3**.
+
+### 2026-12-15: round Q1, person details, short, cold (Escuela de Vela Garbí, Leila; key in docs/keys/round-2026-12-15.md)
+- (a) Both citizenships, each passport on its own one ✓; I58's issue date copied as 10 Mar ✗ (slip). Expiry read as the first day out: it's a printed fact, good on that day (taught).
+- (b) The country in two places, no citizenship behind a passport, a country she isn't a citizen of ✓ cold. Person details **3 → 4**.
+
+### 2026-12-15: round Q3, organization type, short, cold (Persianas Levante; key in docs/keys/round-2026-12-15.md)
+- (a) LEGAL accepted since the key exists, COOPERATIVE rejected, only the leaf right ✓. (b) A data-quality query afterwards for rows pointing at a parent ✓; how it knows a parent (some row's parent_type_id) not said ~, taught. Organization type **3 → 4**.

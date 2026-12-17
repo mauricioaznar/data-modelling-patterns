@@ -8,6 +8,15 @@ log. Append new entries; read only when a row's evidence is needed.
 ## Gaps log
 Misunderstandings and reinforce attempts, oldest first.
 
+### 2026-12-15: round Q5, the type is a direction, short, cold (Sombreros Tejeda; key in docs/keys/round-2026-12-15.md)
+- (a) TRANSFER, DROP_SHIPMENT, CUSTOMER_RETURN ✓; the drop ship explained by facilities, not parties ~. (b) The type's flags against the shipment's parties ✓; the INTERNAL_ORGANIZATION role not named ✗, both ends called not internal ✗ (the workshop is). **0 → 3**.
+
+### 2026-12-15: round Q6, the pair, derived, the checks, short, cold (Guitarras Albéniz; key in docs/keys/round-2026-12-15.md)
+- (a) All three pairs with their quantities ✓; the rule for shipped in full ✓, proved on 811 instead of 810 ✗. (b) Overdraw against the truck ✓, a foreign key only checks the pointer ✓, the sum over rows not said ~. Pair **0 → 4**, derived **0 → 3**, checks **0 → 3**.
+
+### 2026-12-15: round Q7, shipped features, short, cold (Alfombras Nilo; key in docs/keys/round-2026-12-15.md)
+- (a) Green as a feature line ✓; beige as a second shipment line ✗. (b) order_shipment as the link ✓, drawn feature to feature ✗. Taught: a feature can be ordered, not loaded. Ungraded check (red with fringe, shipped without) ✓, the pair after a nudge. **0 → 2**.
+
 ## Warm walk-through (ungraded, cards 17–18, 2026-12-14)
 The user's call: a tracked questionnaire after the overview to speed comprehension. It
 doesn't count for the tracker; every row still starts at 0.

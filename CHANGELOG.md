@@ -6,10 +6,9 @@ and any decisions made.
 ## 2026-12-17
 
 **Built**
-- Ch 5 overview closed for submodels 1–2 (cards 17 and 18): eight tracker rows, all at 0,
-  with the warm walk-through's gaps as watches; Overview ticked; both cards checked against
-  NOTES (no fixes) and exported as Settled. NOTES, Fig 5.4: 1146's status now reads
-  DELIVERED (point 9).
+- Worked from a copy without 2026-12-15's commits, then merged them: that day's nine graded
+  tracker rows for Ch 5 submodels 1–2 and its ticks stand, and the second set written today is
+  dropped. NOTES, Fig 5.4: 1146's status now reads DELIVERED (point 9).
 - Card 19's reading doc, packages and receipts (https://claude.ai/artifact/HaPYkYVCBXCSA6kWoivShp),
   with its PDF in docs/reading: points 17–26 and two type lists to call.
 - Points 17–33 (cards 19 and 20) discussed one at a time and settled, all kept; whys and when
@@ -27,8 +26,36 @@ and any decisions made.
 - Cards are built with the earlier, settled cards as the guideline (the user's call).
 
 **Next**
-- The warm walk-through for submodels 3–4 (from W10), then their tracker rows and ticks; which of their type names count in grading; then card 21's points (34–44).
+- The warm walk-through for submodels 3–4 (from W10), then their tracker rows and ticks; which of
+  their type names count in grading; then card 21's points (34–44).
+- Next round: shipped features (2), the rows at 3 and the four shipment rows untested.
 - Re-import the Anki export and move cards 17 and 18 from Drafts to Settled.
+
+## 2026-12-15
+
+**Built**
+- Ch 5 submodels 1–2 enter the round of seven: nine tracker rows, all at 0, and their
+  `Overview` ticks; cards 17 and 18 move from Drafts to Settled in the Anki export.
+- Round 2026-12-15 written (short): the four rows below 4, then three on shipments. Wording in
+  `docs/round-2026-12-15.md`, keys in `docs/keys/round-2026-12-15.md`, order in TODO.
+- Round 2026-12-15 graded: person details 3 → 4, quote item stays 3 (a
+  catalogue service and a one-off object swapped), organization type 3 → 4, market interest
+  stays 3 ("current" read as "not expired", from_date not tested); first
+  shipment grades: type as a direction 3, the pair and its quantity 4, shipped in full derived 3,
+  the checks on a pair 3, shipped features 2. Ch 2 all at 4; 70 of 80.
+- Distinction cards D34–D37 (subtype table or type row, current or not expired, feature line or
+  tag, shipped in full or fully allocated); Traps on cards 1, 4, 5, 16, 17, 18, D32 and D33.
+  Rounds 2026-12-12, 12-13 and 12-15 closed and archived.
+
+**Decisions**
+- No maintenance this round, shipments last (the user's call).
+- Round 2026-12-13's unanswered Q6 and Q7 are replaced by this round's Q3 and Q4, the same
+  rows in fresh scenarios.
+
+**Next**
+- Next round: shipped features (2), the five rows at 3 and the four shipment rows untested.
+- Re-import the Anki export and move cards 17 and 18 to Settled by hand.
+- Ch 5 overview: card 19's reading doc, then its points.
 
 ## 2026-12-14
 

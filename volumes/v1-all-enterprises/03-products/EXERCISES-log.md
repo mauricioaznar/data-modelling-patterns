@@ -29,6 +29,7 @@ Newest first under each concept; the tracker keeps only the latest entry.
   - 10-19 drill: "Writing instruments" read as one category over products; subcategories not seen (the item was ambiguous).
   - 10-12 Q6: classified under parents, rollup rows right after prompt; made a service a child category. Q2: unprompted; Q5: read a single parent column as "no multiple descendants"
 - **Market interest**
+  - 2026-12-12 round Q5, short (Viveros Acebo): the row with thru +1 ✓; market_interest → party_type → party_classification → party, the view for the names ✓ cold (12-10b slip fixed); the classification rows not filtered to the mailing date ✗: stays 3. 2026-12-10 round b Q5, short (Equipos Duna): the row, type to category with both dates ✓ cold; the sale leaves it alone, two separate facts ✓ cold; from the row to the names only "by the party type", party_classification not named ✗: stays 3.
   - 10-14 neighbourhood: links category to party type, dated ✓ (verb loose). Q4: type-level vs a real sale, unprompted
 - **Identification codes as rows**
   - 10-12 Q6: EAN-13 + SKU rows typed by identification_type, names right, no dates, unprompted. Q1: shape unprompted; Q3: invented dates; Q4: put the format rule on the code, not the type; names forgotten
@@ -1898,3 +1899,6 @@ Scores: price components 2 → 3; feature prices stay at 2.
 - (a) One Candado Z is a component of the Kit Urbano ✓; Luz L2 succeeds Luz L1 from 1 Mar 2027 ✓; two Cámara 28" Fina substitute one Cámara 28" ✓ (the 12-11 quantity retest); Portabultos P and Sillín Carbono S incompatible, either way round ✓; all cold.
 - (b) Readability: a row means something only through its type; the schema doesn't enforce it, data-quality queries catch a column used on the wrong type ✓ cold.
 - One typed table **3 → 4**; type-only attributes **3 → 4**.
+
+### 2026-12-15: round Q4, market interest, short, cold (Azulejos Darro; key in docs/keys/round-2026-12-15.md)
+- (a) Nerva out, Olmeda in on its first day ✓; Quirós, starting three weeks later, let in ✗. (b) The path and both tables filtered ✓, but "current" meant "not expired": from_date never tested ✗. Taught: started, and not ended. Market interest **stays 3**.
