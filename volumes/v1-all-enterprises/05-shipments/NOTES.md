@@ -947,6 +947,11 @@ the literal drawing.
 32. **5.5, opening stock:** the book has no opening balance. Stock that predates the
     shipments gets an opening count, an INVENTORY ITEM VARIANCE against zero (Ch 3) with an
     OPENING_COUNT reason of ours, so qoh = balance can be checked from zero.
+    - **Outcome (2026-12-17): kept, an opening count** (the user's call: the cleanest, it
+      records the first count with no receipt or issuance). An opening receipt would need a
+      made-up box and a delivery that never happened; skipping such items leaves the check
+      blind where it's needed. On hand = receipts - issuances + variances (item 16:
+      0 - 3,060 + 3,500 = 440). No SQL change. **Cards:** none.
 33. **5.5, PICKLIST with no line to a shipment, facility or party:** kept. Its shipments come
     through its issuances; which warehouse it's for follows from its picked stock.
     - **Outcome (2026-12-17): kept, no line** (the user's call). One sheet can serve several
