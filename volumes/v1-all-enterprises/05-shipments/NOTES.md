@@ -917,6 +917,12 @@ the literal drawing.
 29. **5.5, optionality:** an issuance is from one inventory item (mandatory); its shipment
     line is optional (the text says so; read as stock leaving for other reasons, such as
     our own use) and so is its picklist item. The picklist item's two lines are mandatory.
+    - **Outcome (2026-12-17): kept** (the user's call): the inventory item and the quantity
+      are mandatory, the shipment line and the picklist item optional (erasers for our own
+      office have neither; pencils grabbed for a waiting customer have no sheet). The good
+      isn't a line of its own: the stock it came from always says which good it is. A
+      receipt needs its own good because a rejected count has no stock. No SQL change.
+      **Cards:** none.
 30. **5.5, which shipments may draw issuances, and from where** (ours, the mirror of point
     24): only shipments that leave one of our organizations, and only from stock at a
     facility at the shipment's ship-from address. Both are data-quality queries.
