@@ -898,6 +898,13 @@ the literal drawing.
     against, and checked consistent with the long path through ORDER SHIPMENT. The
     alternative reading is that receipts settle order lines with no shipment line (goods
     turning up unannounced), where the check would be wrong.
+    - **Outcome (2026-12-17): kept, with the check** (the user's call). The long path gives
+      the lines a count could settle; when one shipment line fills two order lines, only the
+      receipt's own link says which one it does settle (which order is short by the crushed
+      goods). "The last order is filled last" is a business rule, not recorded data. Unlike
+      the package's shipment (point 17), where the long path always ends at one, so a link
+      would only copy it. Concept: a shortcut earns its place when the long path can end at
+      several rows. The check (12960) is built. **Cards:** none.
 24. **5.4, receipts for incoming shipments only** (the figure's title): a receipt within a
     package of an outgoing shipment is a data-quality query (ours). Transfers count as
     incoming at the site that receives them.
