@@ -84,3 +84,13 @@ doesn't count for the tracker; every row still starts at 0.
   it, or it drifts); a verdict with its condition (allow only if the sum is shown slow, the
   pairs stay the truth, the check compares); the pattern's name (cached balance beside its
   movements, Ch 5's quantity on hand).
+
+## Warm walk-through (ungraded, cards 19–20, from 2026-12-17)
+Same rules as W1–W9: cold, one question at a time, logged, no effect on the tracker.
+
+- **W10 · 19, boxes and counts (Apply).** Asked 2026-12-17, not answered yet; ask it again as
+  worded here. General Goods sends ABC Corporation purchase shipment 1200: line 1, 300
+  staplers; line 2, 50 desk lamps. It arrives in two boxes: box A holds 200 staplers, box B
+  the other 100 staplers and all 50 lamps. William opens box B at the dock: the staplers are
+  all fine, 5 lamps are broken. (1) Write the rows that say what was packed in which box,
+  both boxes. (2) Write what William records for box B.
