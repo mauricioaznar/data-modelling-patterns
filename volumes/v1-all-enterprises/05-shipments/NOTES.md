@@ -885,6 +885,15 @@ the literal drawing.
 22. **5.4, optionality:** a receipt is within one package (mandatory); its good, inventory
     item, order line and rejection reason are optional. ITEM DESCRIPTION is drawn mandatory
     even with a good: kept, as what the receiver wrote on the slip.
+    - **Outcome (2026-12-17): kept, only the package mandatory** (the user's call). Each
+      empty link has a real count behind it: no good when the thing isn't in the catalogue
+      (a stray gadget, a display stand; point 5's reason again), no inventory item when all
+      of it is rejected, no order line on a return or a transfer, no reason when nothing is
+      rejected. A mandatory good wins only where nothing outside the catalogue can arrive.
+      **Two checks to add in the refactor:** a receipt with no good though its package holds
+      one; a good accepted but stored into no inventory item (13906 and 15780 do this today).
+      Concept cleared up: a receipt is the act of counting goods in (a goods received note),
+      not an order, an invoice or a payment receipt; a candidate Trap. **Cards:** 19 (checks).
 23. **5.4, the receipt's direct line to ORDER ITEM:** read as the line this count is checked
     against, and checked consistent with the long path through ORDER SHIPMENT. The
     alternative reading is that receipts settle order lines with no shipment line (goods
