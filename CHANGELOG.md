@@ -12,9 +12,21 @@ and any decisions made.
   DELIVERED (point 9).
 - Card 19's reading doc, packages and receipts (https://claude.ai/artifact/HaPYkYVCBXCSA6kWoivShp),
   with its PDF in docs/reading: points 17–26 and two type lists to call.
+- Points 17–33 (cards 19 and 20) discussed one at a time and settled, all kept; whys and when
+  the alternative wins in NOTES. Fig 5.4 gains two checks from point 22: a receipt with no
+  good while one in its package is uncounted (seed 19602; 13907, an unknown gadget, is
+  legitimate), and a good accepted but stored nowhere.
+- Cards 19 and 20 rewritten in the shape of the settled ones: short hook, mantra of one beat
+  per idea, the user's own slips in the Trap.
+
+**Decisions**
+- Points are discussed before anything is built on them, so the learning comes from decisions;
+  a reading doc doesn't hold up the discussion (the user's call).
+- Cards are built with the earlier, settled cards as the guideline (the user's call).
 
 **Next**
-- The user reads card 19's doc and sends their calls; then points 17–26, one at a time.
+- Doc entries for submodels 3–4 revised from points 17–33, then their concepts walk-through;
+  which of their type names count in grading; then card 21's points (34–44).
 - Re-import the Anki export and move cards 17 and 18 from Drafts to Settled.
 
 ## 2026-12-14

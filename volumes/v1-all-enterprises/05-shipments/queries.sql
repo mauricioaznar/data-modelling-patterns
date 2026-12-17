@@ -553,6 +553,28 @@ select shipment_receipt_id as receipt, quantity_rejected, rejection_reason_id
 from shipment_receipt
 where (quantity_rejected > 0) <> (rejection_reason_id is not null);
 
+-- name: 5.4 — Data-quality check: receipts with no good, though their package holds a good nobody has counted (should be empty)
+-- The good is optional for what the catalogue doesn't know (point 22). A
+-- stray thing in a box whose goods are all counted is fine (13907).
+select r.shipment_receipt_id as receipt, r.shipment_package_id as package, r.item_description, p.name as uncounted_good
+from shipment_receipt r
+join packaging_content pc  on pc.shipment_package_id = r.shipment_package_id
+join shipment_item si      on si.shipment_item_id = pc.shipment_item_id
+join product p             on p.product_id = si.product_id
+where r.product_id is null
+  and not exists (select 1
+                  from shipment_receipt r2
+                  where r2.shipment_package_id = r.shipment_package_id
+                    and r2.product_id = si.product_id);
+
+-- name: 5.4 — Data-quality check: goods accepted but stored into no inventory item (should be empty)
+-- The inventory item is empty only when nothing of the good was accepted (point 22).
+select shipment_receipt_id as receipt, item_description, quantity_accepted
+from shipment_receipt
+where product_id is not null
+  and quantity_accepted > 0
+  and inventory_item_id is null;
+
 -- name: 5.4 — Data-quality check: receipts checked against an order line that ORDER SHIPMENT doesn't tie to their shipment line (should be empty)
 -- The direct line to the order item against the long way round: package →
 -- its content of the receipt's good → shipment line → order shipment.

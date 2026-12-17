@@ -818,10 +818,10 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 
 ### Card 19 · V1 Ch 5 · Packages and receipts (Fig 5.4)
 - **Cue:** "Which packages hold which lines, how much of an incoming package was accepted or rejected and why, where did it go, and which order line does it settle?"
-- **Hook:** a clerk on the receiving dock with a box cutter and a clipboard, ticking
-  "accepted" and "rejected" carton by carton
-- **Mantra:** Lines ride in packages; receipts count one good per package, accept or reject,
-  stock it, settle an order line.
+- **Hook:** a box cutter and a clipboard
+- **Mantra:** Lines ride in boxes, each with its quantity; the contents name the shipment. A
+  receipt counts one good out of one box: accepted into stock, rejected for a reason,
+  settling one order line; only where goods reach us; receiver and inspector sign.
 
 <details><summary>Key</summary>
 
@@ -838,12 +838,18 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **T:** *(the naive-model trap until practice gives yours)* counting receipts per shipment
   line and forgetting the package: 1149's three lines share one box, 1146's pencils fill two.
   And trusting the receipt's own order line without checking it against ORDER SHIPMENT.
+  Yours: a transfer given neither receipt nor issuance because it's "us to us": each
+  warehouse has its own stock, so it needs both. The good made mandatory: a gadget outside
+  the catalogue has none. "The last order is filled last", used to say which order is short:
+  only the receipt's own order line says it. And a receipt taken for an invoice or an order:
+  it's the count of goods in.
 - **D:** shipment_item ← packaging_content → shipment_package ← shipment_receipt → good
   (Ch 3), → inventory_item (Ch 3), → order_item (Ch 4), → rejection_reason;
   shipment_receipt ← shipment_receipt_role → party (Ch 2), → role type. Derived: a package's
   shipment, through its contents. Checks: one shipment per package; no more packed than the
   line carries; the receipt's good in its package; no more counted than it holds; a
-  rejection needs a reason; the receipt's order line tied to its shipment line by ORDER
+  rejection needs a reason; an accepted good needs its stock; no empty good while one in
+  the package is uncounted; the receipt's order line tied to its shipment line by ORDER
   SHIPMENT; receipts only on shipments that end at one of ours.
 </details>
 
@@ -851,10 +857,10 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 
 ### Card 20 · V1 Ch 5 · Issuances and picklists (Fig 5.5)
 - **Cue:** "Which stock was pulled for each outgoing line, by whom and from which picklist, and does each quantity on hand still match its movements?"
-- **Hook:** a picker with a pick sheet, pulling 800 pens off the floor and 200 from bin P-2,
-  while a ledger on the wall must still balance
-- **Mantra:** Picklist plans; each issuance pulls from one stock for a line; on hand equals
-  received minus issued plus counted.
+- **Hook:** a pick sheet beside a stock ledger
+- **Mantra:** The sheet plans, the issuance takes: from one stock, maybe for a shipment line,
+  maybe by a sheet line; only where goods leave us, from that address; issuer and approver
+  sign. On hand is received minus issued plus counted.
 
 <details><summary>Key</summary>
 
@@ -868,7 +874,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   noticing.
 - **T:** *(the naive-model trap until practice gives yours)* tying an issuance to its box
   (the figure's stray label) or a picklist to one shipment; and checking the quantity on
-  hand from zero when the stock predates the system, with no opening count.
+  hand from zero when the stock predates the system, with no opening count. Yours: a
+  transfer with no issuance because the goods stay ours: they still leave one warehouse's
+  stock. And the good wanted on the issuance: its stock already says it.
 - **D:** inventory_item (Ch 3) ← item_issuance → shipment_item (optional), → picklist_item
   (optional) → picklist; picklist_item → inventory_item; item_issuance ←
   item_issuance_role → party (Ch 2), → role type. Derived: a picklist's shipments, through

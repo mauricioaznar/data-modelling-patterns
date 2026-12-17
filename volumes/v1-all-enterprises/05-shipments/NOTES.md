@@ -874,14 +874,21 @@ the literal drawing.
 18. **Table 5.8's "4800 (transfer)":** in Table 5.1, 4800 is a drop shipment, and Table 5.3
     cancels it. Read as 3485, Table 5.1's transfer from ABC Corporation to ABC Subsidiary,
     whose line we had made up as 1,000 pencils: now the table's 500, 300 accepted.
+    - **Outcome (2026-12-17): kept, read as 3485** (the user's call). Point 24's rule
+      agrees: a drop ship can't have a receipt.
 19. **Table 5.8 replaces our own lines on 1146 and 1149:** 1146 carries 2,000 pencils, 1,000
     pens and 1,000 boxes of diskettes; 1149 200 erasers, 200 boxes of diskettes and 100
     pencils. Our purchase order 300 behind them is re-planned to match (four lines).
+    - **Outcome (2026-12-17): kept, the book's lines** (the user's call).
 20. **Table 5.8 prints receipt 12901 twice:** the pencils in 52001 and the pens in 52002. One
     receipt is within one package and of one good, so the pens' is read as 12902.
+    - **Outcome (2026-12-17): kept, 12902** (the user's call): a receipt is one good out of
+      one package.
 21. **Table 5.8, 1146's diskettes:** the line says 1,000 boxes, the one package shown holds
     100. Read as a line packed in two: ours, the other 900 sit in package 52005, opened two
     days later. If 1,000 is a misprint for 100, the line shrinks and 52005 goes.
+    - **Outcome (2026-12-17): kept, 1,000 in two packages** (the user's call). The least
+      sure of the table readings; 1,000 also shows a line split over boxes.
 22. **5.4, optionality:** a receipt is within one package (mandatory); its good, inventory
     item, order line and rejection reason are optional. ITEM DESCRIPTION is drawn mandatory
     even with a good: kept, as what the receiver wrote on the slip.
@@ -892,6 +899,8 @@ the literal drawing.
       rejected. A mandatory good wins only where nothing outside the catalogue can arrive.
       **Two checks to add in the refactor:** a receipt with no good though its package holds
       one; a good accepted but stored into no inventory item (13906 and 15780 do this today).
+      Built 2026-12-17, the first narrowed to a good nobody has counted in that package, or
+      a gadget in a box of counted goods would be flagged.
       Concept cleared up: a receipt is the act of counting goods in (a goods received note),
       not an order, an invoice or a payment receipt; a candidate Trap. **Cards:** 19 (checks).
 23. **5.4, the receipt's direct line to ORDER ITEM:** read as the line this count is checked
@@ -918,8 +927,12 @@ the literal drawing.
       300 into item 14); a candidate Trap. No SQL change. **Cards:** 19 and 20 (Trap).
 25. **5.4, SHIPMENT RECEIPT ROLE TYPE as a lookup of its own:** the eighth role-type lookup
     (Ch 4's point 5 and TODO's ROLE TYPE refactor).
+    - **Outcome (2026-12-17): joins Ch 4's one `role_type` table** (the user's call there,
+      Ch 4's point 5), scope shipment receipt, when that refactor is done.
 26. **5.4, ORDER ITEM's attributes again:** COMMENT on ORDER ITEM and ITEM DESCRIPTION on
     PURCHASE ORDER ITEM, as Fig 4.4 drew them (Ch 4's point 6).
+    - **Outcome (2026-12-17): kept** (the user's call): Ch 4's point 6 stands, one
+      description on `order_item`.
 27. **5.5, two labels with no line:** "issued via" above PACKAGING CONTENT and "created to
     send" above SHIPMENT PACKAGE. Read as leftovers of an earlier drawing and built as drawn;
     Fig 5.8 draws neither line. Had they been meant, an issuance would name the package
@@ -935,6 +948,8 @@ the literal drawing.
 28. **Table 5.9, 9200 line 3:** 1,500 printed as packed in 62002 and 500 more in 62003, for a
     line of 1,500. Read 62002's as 1,000, which pairs with issuance 13802's 1,000 and sums
     to the line. If the line was meant to be 2,000, Table 5.5 and the issuances are wrong.
+    - **Outcome (2026-12-17): kept, 1,000 in 62002** (the user's call): it matches issuances
+      13802 and 13803.
 29. **5.5, optionality:** an issuance is from one inventory item (mandatory); its shipment
     line is optional (the text says so; read as stock leaving for other reasons, such as
     our own use) and so is its picklist item. The picklist item's two lines are mandatory.
@@ -950,6 +965,7 @@ the literal drawing.
     - **Outcome (2026-12-17): kept** (the user's call; see point 24).
 31. **5.5, ITEM ISSUANCE ROLE TYPE as a lookup of its own:** the ninth role-type lookup
     (point 25).
+    - **Outcome (2026-12-17): as point 25**, scope item issuance.
 32. **5.5, opening stock:** the book has no opening balance. Stock that predates the
     shipments gets an opening count, an INVENTORY ITEM VARIANCE against zero (Ch 3) with an
     OPENING_COUNT reason of ours, so qoh = balance can be checked from zero.
@@ -1122,6 +1138,10 @@ the literal drawing.
   it holds (data-quality query; seed: 12950, another 50 pencils out of 52001's 1,000).
 - **A rejected quantity needs a reason, and a reason needs something rejected:** a
   data-quality query (seed: 19601, five of ACME's returned pens rejected with no reason).
+- **An empty good or an empty inventory item must be earned** (point 22), two data-quality
+  queries: a receipt with no good though its package holds a good nobody has counted (seed:
+  19602, "pens, black" out of 59601; 13907, an unknown gadget in 53100, is legitimate), and
+  a good accepted but stored nowhere (seed: 13906 and 15780, which break other rules too).
 - **The two paths to the order line must agree** (point 23): the order line a receipt names
   must be filled, through ORDER SHIPMENT, by the shipment line its package holds of that
   good (data-quality query; seed: 12960, 1146's diskettes checked against ACME's sales line

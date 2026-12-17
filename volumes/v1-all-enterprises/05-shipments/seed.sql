@@ -368,6 +368,7 @@ insert into shipment_package (shipment_package_id, date_created) values
   (53100, '2001-03-25'),
   (52004, '2001-06-23'),   -- Table 5.8's "4800 (transfer)", read as 3485 (point 18)
   (59600, '2001-03-16'),   -- ACME's returned pens
+  (59601, '2001-03-16'),   -- the return's second line, in its own box
   (51578, '2001-04-09'),   -- our return to General Goods
   (59500, '2001-03-28');
 
@@ -387,6 +388,7 @@ insert into packaging_content (packaging_content_id, shipment_package_id, shipme
   (9,  52004, 13, 500),
   (10, 59600, 15, 50),     -- ours from here
   (11, 51578, 11, 100),
+  (22, 59601, 16, 10),
   (12, 59500, 22, 100),
   (13, 59500, 23, 60),     -- DATA ERROR: 60 packed for a line of 50 (caught by a query)
   (14, 52002, 7,  10);     -- DATA ERROR: ten of 9400's pencils in 1146's carton of pens (caught by a query)
@@ -418,6 +420,8 @@ insert into shipment_receipt (shipment_receipt_id, shipment_package_id, product_
   (12950, 52001, 20, 10,   42,   null,      '2001-03-20 12:00+00', 'Jones #2 pencils',                            50,   0),     -- DATA ERROR: 1,050 counted out of a carton of 1,000 (caught by a query)
   (13906, 53100, 2,  null, null, null,      '2001-03-31 09:30+00', 'Pens found in the mixed package',             10,   0),     -- DATA ERROR: 53100 holds no pens (caught by a query)
   (12960, 52005, 3,  12,   40,   null,      '2001-03-22 09:00+00', 'HD diskettes, 900 boxes',                     900,  0),     -- DATA ERROR: checked against ACME's sales line, which 1146 doesn't fill (caught by a query)
+  (13907, 53100, null, null, null, 'WRONG_PRODUCT', '2001-03-31 09:40+00', 'Plastic gadget, unmarked, not in our catalogue', 0, 1), -- no good to point at: a legitimate empty good
+  (19602, 59601, null, null, null, null,    '2001-03-19 10:45+00', 'Pens, black',                                 10,   0),     -- DATA ERROR: no good, though 59601 holds pens (caught by a query)
   (15780, 51578, 20, null, null, null,      '2001-04-12 15:00+00', 'Jones #2 pencils',                            100,  0);     -- DATA ERROR: a receipt for our own return to General Goods (caught by a query)
 
 select setval(pg_get_serial_sequence('shipment_receipt', 'shipment_receipt_id'), (select max(shipment_receipt_id) from shipment_receipt));
