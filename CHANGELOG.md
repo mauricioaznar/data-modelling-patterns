@@ -18,6 +18,8 @@ and any decisions made.
   legitimate), and a good accepted but stored nowhere.
 - Cards 19 and 20 rewritten in the shape of the settled ones: short hook, mantra of one beat
   per idea, the user's own slips in the Trap.
+- Design reference: the entries for submodels 3–4 revised from points 17–33, and the test for
+  a shortcut line added to Core patterns.
 
 **Decisions**
 - Points are discussed before anything is built on them, so the learning comes from decisions;
@@ -25,8 +27,7 @@ and any decisions made.
 - Cards are built with the earlier, settled cards as the guideline (the user's call).
 
 **Next**
-- Doc entries for submodels 3–4 revised from points 17–33, then their concepts walk-through;
-  which of their type names count in grading; then card 21's points (34–44).
+- The warm walk-through for submodels 3–4 (from W10), then their tracker rows and ticks; which of their type names count in grading; then card 21's points (34–44).
 - Re-import the Anki export and move cards 17 and 18 from Drafts to Settled.
 
 ## 2026-12-14
