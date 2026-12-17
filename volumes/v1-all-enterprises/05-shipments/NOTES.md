@@ -908,6 +908,14 @@ the literal drawing.
 24. **5.4, receipts for incoming shipments only** (the figure's title): a receipt within a
     package of an outgoing shipment is a data-quality query (ours). Transfers count as
     incoming at the site that receives them.
+    - **Outcome (2026-12-17): kept, with point 30** (the user's call). One rule, no type
+      named: a shipment that ends at one of ours can have receipts, one that leaves one of
+      ours can have issuances, so a transfer has both and a drop ship neither. A customer
+      signing at its own door is the DELIVERED status, not a receipt: nothing enters our
+      stock. The alternative wins when we need to know what the customer accepted and
+      refused, box by box. The user first gave a transfer neither ("us to us" looks like no
+      change, but each warehouse has its own stock: 3485 takes 500 out of item 10 and puts
+      300 into item 14); a candidate Trap. No SQL change. **Cards:** 19 and 20 (Trap).
 25. **5.4, SHIPMENT RECEIPT ROLE TYPE as a lookup of its own:** the eighth role-type lookup
     (Ch 4's point 5 and TODO's ROLE TYPE refactor).
 26. **5.4, ORDER ITEM's attributes again:** COMMENT on ORDER ITEM and ITEM DESCRIPTION on
@@ -933,6 +941,7 @@ the literal drawing.
 30. **5.5, which shipments may draw issuances, and from where** (ours, the mirror of point
     24): only shipments that leave one of our organizations, and only from stock at a
     facility at the shipment's ship-from address. Both are data-quality queries.
+    - **Outcome (2026-12-17): kept** (the user's call; see point 24).
 31. **5.5, ITEM ISSUANCE ROLE TYPE as a lookup of its own:** the ninth role-type lookup
     (point 25).
 32. **5.5, opening stock:** the book has no opening balance. Stock that predates the
