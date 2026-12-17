@@ -3,6 +3,20 @@
 One entry per working session, newest first. Each entry covers what was studied, what was built,
 and any decisions made.
 
+## 2026-12-17
+
+**Built**
+- Ch 5 overview closed for submodels 1–2 (cards 17 and 18): eight tracker rows, all at 0,
+  with the warm walk-through's gaps as watches; Overview ticked; both cards checked against
+  NOTES (no fixes) and exported as Settled. NOTES, Fig 5.4: 1146's status now reads
+  DELIVERED (point 9).
+- Card 19's reading doc, packages and receipts (https://claude.ai/artifact/HaPYkYVCBXCSA6kWoivShp),
+  with its PDF in docs/reading: points 17–26 and two type lists to call.
+
+**Next**
+- The user reads card 19's doc and sends their calls; then points 17–26, one at a time.
+- Re-import the Anki export and move cards 17 and 18 from Drafts to Settled.
+
 ## 2026-12-14
 
 **Built**

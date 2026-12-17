@@ -30,7 +30,16 @@ it's understood.
 
 | Concept | Fig | Tables | Level | Next | Evidence |
 |---|---|---|---|---|---|
-|  |  |  | 0 | — |  |
+| **Submodel 1: shipments, items and status** (practice started 2026-12-17, after its overview) | | | | | |
+| A shipment is its own header with its lines, not columns on the order; a line is a good or a contents description (a sample, documents), so the good is optional | 5.1, 5.2 (point 5) | `shipment`, `shipment_item` | 0 | watch: one truck for several orders; movements with no order (W1); why the good is optional (W5) |  |
+| The type is a direction: leaf types under OUTGOING and INCOMING, plus TRANSFER and DROP_SHIPMENT; flags say which end is ours, checked against the parties' INTERNAL_ORGANIZATION roles and against the group | 5.1 (points 2, 4) | `shipment_type`, `shipment_end` (view) | 0 | type names count; watch: why flags and not a list of type codes (W2) |  |
+| Each end is a party and a postal address (who and where), not a role or a facility; addresses optional until the shipment passes SCHEDULED; each address is one its party has on file | 5.1 (points 1, 3) | `shipment` | 0 | watch: the facility is already known elsewhere; why the address is optional (W3) |  |
+| Plan beside the facts: estimates on the header, what happened in a milestone log, one row per status type; a second trip is a route segment, not a new shipment or a second SHIPPED | 5.2 (points 6, 7, 9) | `shipment`, `shipment_status` | 0 | watch: the second trip (W4) |  |
+| A line may answer another shipment's line (a return, a replacement); a rule table says which shipment type may answer which, and a check reads it | 5.2 (point 10) | `shipment_item`, `shipment_response_rule` | 0 | watch: the rule is between shipment types, not orders (W5) |  |
+| **Submodel 2: shipments and orders** (practice started 2026-12-17, after its overview) | | | | | |
+| An order line and a shipment line meet as a pair with its own quantity, so an order line splits over shipments and a shipment line fills several orders; shipped in full is a sum, not a stored status | 5.3 (point 11) | `order_shipment` | 0 | watch: the junction's own quantity (W6); a cached sum and its cost (W9) |  |
+| The checks on a pair: same good, the line's ship-to is the shipment's destination, no shipment line overdrawn, the right kind of order line for the shipment type (either kind on a drop ship) | 5.3 (points 12, 15) | `order_shipment` | 0 | watch: overdraw is against the shipment line, not the order line; why not keys (W7) |  |
+| Shipped features as rows on the shipment line, set beside the order line's feature lines to find what went out different | 5.3 (points 14, 16) | `shipment_item_feature` | 0 | watch: rows, not a column; ordered against shipped, not product associations (W8) |  |
 
 ### Open threads
 -

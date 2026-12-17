@@ -397,7 +397,7 @@ ITEM ISSUANCE ROLEs, and its line to SHIPMENT ITEM is optional.
   contents; nothing drawn stops one box from mixing two shipments. (Ponder 1.)
 - **A receipt counts one good in one package, as it is opened:** how much was accepted, how
   much rejected and why. It is the fact the purchase was waiting for: 1146's estimated
-  arrival says when it should come, its "received" status that it came, and its receipts
+  arrival says when it should come, its DELIVERED status that it came, and its receipts
   what was actually in the boxes. (Ponder 3.)
 - **The receipt turns a good into stock.** "Stored into" names the INVENTORY ITEM (Ch 3) the
   accepted goods went into: the catalogue's GOOD becomes a physical instance at a facility.
