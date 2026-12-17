@@ -949,6 +949,13 @@ the literal drawing.
     OPENING_COUNT reason of ours, so qoh = balance can be checked from zero.
 33. **5.5, PICKLIST with no line to a shipment, facility or party:** kept. Its shipments come
     through its issuances; which warehouse it's for follows from its picked stock.
+    - **Outcome (2026-12-17): kept, no line** (the user's call). One sheet can serve several
+      shipments in one trip (item 16, 1,500 for two shipments). The cost: until something is
+      issued, the sheet can't say who it's for. A shipment on the sheet says so but forces a
+      sheet per shipment. The alternative that wins in a real warehouse is the shipment line
+      on PICKLIST ITEM: one trip, the plan known before picking, and a check comparing it
+      with the issuance's own shipment line (plan beside the fact). No SQL change.
+      **Cards:** none.
 34. **5.6, no arc across a shipping document's three lines:** read as "at least one, and
     they agree" (a document for nothing and a document naming levels that contradict are
     data-quality queries). If an arc was meant, a document names exactly one level, and a
