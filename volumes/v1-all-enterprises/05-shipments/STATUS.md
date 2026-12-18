@@ -13,8 +13,8 @@ Architecture figure: 5.8
 |---|---|---|---|---|---|---|
 | 1 | Shipments, items and status | 5.1–5.2 | 2026-10-18 | 2026-12-14 | | |
 | 2 | Shipments and orders | 5.3 | 2026-10-18 | 2026-12-14 | | |
-| 3 | Packages and receipts | 5.4 | 2026-10-18 | | | |
-| 4 | Issuances and picklists | 5.5 | 2026-10-18 | | | |
+| 3 | Packages and receipts | 5.4 | 2026-10-18 | 2026-12-18 | | |
+| 4 | Issuances and picklists | 5.5 | 2026-10-18 | 2026-12-18 | | |
 | 5 | Shipping documents and route segments | 5.6–5.7 | 2026-10-18 | | | |
 | A | Architecture | 5.8 | 2026-10-18 | | – | – |
 

@@ -3,6 +3,28 @@
 One entry per working session, newest first. Each entry covers what was studied, what was built,
 and any decisions made.
 
+## 2026-12-18
+
+**Built**
+- Warm walk-through for Ch 5 submodels 3–4 finished: W10–W15, ungraded, results in
+  EXERCISES-log. Slips: two lines in one box packed as one row, a receipt for an unopened box,
+  a receipt on an outgoing shipment read as a return, office lamps put on the customer's line,
+  staplers issued for a lamp line passed as fine.
+- Submodels 3–4 enter the round of seven: eight tracker rows, all at 0, and their `Overview`
+  ticks; cards 19 and 20 move from Drafts to Settled in the Anki export, each Trap with one
+  more of the user's slips.
+
+**Decisions**
+- Warm questions come with aid: the tables they need and a worked example on another case
+  (the user's call). Round questions stay cold.
+
+**Next**
+- Which of submodels 3–4's type names count in grading: receipt roles, issuance roles,
+  rejection reasons.
+- Card 21's points (34–44), then the architecture.
+- Next round: shipped features (2), the rows at 3 and the untested shipment rows.
+- Re-import the Anki export and move cards 17–20 from Drafts to Settled.
+
 ## 2026-12-17
 
 **Built**

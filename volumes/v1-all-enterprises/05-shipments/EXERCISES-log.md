@@ -95,11 +95,68 @@ doesn't count for the tracker; every row still starts at 0.
   movements, Ch 5's quantity on hand).
 
 ## Warm walk-through (ungraded, cards 19–20, from 2026-12-17)
-Same rules as W1–W9: cold, one question at a time, logged, no effect on the tracker.
+One question at a time, logged, no effect on the tracker. Warm, with aid (the user's call,
+2026-12-18): each question opens with the tables it needs and a worked example on another case.
 
-- **W10 · 19, boxes and counts (Apply).** Asked 2026-12-17, not answered yet; ask it again as
-  worded here. General Goods sends ABC Corporation purchase shipment 1200: line 1, 300
-  staplers; line 2, 50 desk lamps. It arrives in two boxes: box A holds 200 staplers, box B
-  the other 100 staplers and all 50 lamps. William opens box B at the dock: the staplers are
-  all fine, 5 lamps are broken. (1) Write the rows that say what was packed in which box,
-  both boxes. (2) Write what William records for box B.
+Six planned: W10–W12 on card 19, W13–W15 on card 20.
+
+- **W10 · 19, boxes and counts (Apply).** Purchase shipment 1200 (300 staplers, 50 lamps) in
+  two boxes, A 200 staplers, B 100 staplers and 50 lamps; William opens B, 5 lamps broken.
+  Done warm 2026-12-18. Got: accepted and rejected quantities, 45 + 5 lamps in one receipt
+  with a reason. Wrong: box B packed as one row of 150 (it takes one row per shipment line per
+  box), pointed at the shipment, not its line; a receipt for box A, which nobody opened;
+  the stock filled with a quantity. Missed: the order lines (900/1, 900/2) left blank.
+  Discussion: asked what "stock" references (inventory_item, one good in one place; Claude's
+  column label was loose).
+- **W11 · 19, what is still owed (Apply, Understand).** Asked 2026-12-18. Purchase order 900,
+  900/1 300 staplers, 900/2 50 lamps; receipts B 100/0 and 45/5 DAMAGED, A 180/20
+  WRONG_PRODUCT, C (a later shipment) 10/0 staplers and 5/0 lamps. (1) What is owed on each
+  line? (2) One quantity_received column on the order line instead: two questions it can no
+  longer answer.
+  Done warm 2026-12-18. Got: 10 and 0 owed, rejected staplers kept out of the sum; the column
+  loses what was rejected, where it went and the history (how many deliveries, when). Nothing
+  wrong. Not said: who signed; "received" doesn't say whether it means accepted.
+  Discussion: receipts aren't deliveries (five receipts, two shipments, reached through the
+  package's contents); the user saw unprompted that a receipt doesn't update the inventory
+  item by itself (quantity on hand is a cached total beside its movements).
+- **W12 · 19, three bad receipts (Analyze, Understand).** Asked 2026-12-18. Box D, purchase
+  shipment 1220: 100 notebooks (line 1, for 910/1), 40 calculators (line 2, for 910/2). Box E,
+  customer shipment 9600 to ACME: 60 pens. (1) What is wrong with each, judged alone: a
+  notebooks from D, 910/1, 100 accepted, 10 rejected DAMAGED; b calculators from D, 910/1, 40
+  accepted; c pens from E, no order line, 60 accepted. (2) In b every foreign key is valid;
+  why do they let it through?
+  Done warm 2026-12-18. Got: a (110 counted of 100 packed), b (the receipt's order line isn't
+  the one the box's line fills), part 2 (a foreign key can't compare values). Wrong: c read as
+  a return; 9600 is outgoing, and a receipt exists only where goods reach us. A return is its
+  own incoming shipment, tied to the sale by the shipment response, its order line empty.
+  Discussion: "provenance" used for existence; the term is referential integrity.
+- **W13 · 20, the sheet and what was taken (Apply, Understand).** Asked 2026-12-18. Shipment
+  9700 to ACME: line 1, 120 staplers; line 2, 30 lamps. Sheet P7: item 1, 80 staplers from the
+  floor; item 2, 40 staplers from bin S-4; item 3, 30 lamps from the floor. Rosa finds 70
+  staplers on the floor, so takes 70 there and 50 from the bin; 30 lamps as planned; and 2
+  lamps for our own office, on no sheet. (1) Write the issuances. (2) Should she change the
+  sheet to 70 and 50? Why?
+  Done warm 2026-12-18. Got: 70, 50 and 30 as taken, one issuance per stock, the office lamps
+  on no sheet line; the sheet stays as the plan. Wrong: the 2 office lamps put on ACME's line 2
+  (no shipment line; 32 issued for a line of 30). Slip: 9000 (the example's shipment) for
+  9700. Missed: which information is lost (ten staplers short on the floor, a reason to count).
+- **W14 · 20, does the quantity on hand add up (Apply, Analyze, Understand).** Asked
+  2026-12-18. Staplers, floor: opening count +50, receipts 100 and 180, issued 250 and 70,
+  count -10 MISCOUNT, stored 0. Lamps, floor (started empty): receipts 45 and 5, issued 30 and
+  2, stored 18. Staplers, bin S-4: opening count +90, issued 50, stored 90. (1) What should
+  each be? (2) Which stored total is wrong, and the likeliest cause? (3) With nobody having
+  recorded bin S-4's opening count, what does the sum give, and what does that say?
+  Done warm 2026-12-18. Got all three parts: 0, 18, 40; bin S-4's stored 90 never had the
+  issued 50 subtracted; without the opening count the sum is -50, which no shelf can hold.
+  Added in feedback: the record is off, not the shelf (a movement in is missing); a missing
+  opening count isn't always negative. The question's comma lists confused: one movement per row.
+- **W15 · 20, the transfer and two bad issuances (Apply, Analyze).** Asked 2026-12-18.
+  Transfer 9800, 10 lamps from ABC Corporation (18 on hand) to ABC Subsidiary (0 on hand), one
+  box F; 9 arrive fine, 1 broken. (1) Which record is written at each end, with its
+  quantities, and what is each stock's on hand afterwards? (2) What is wrong with each
+  issuance: a 30 from stapler stock at ABC Corporation for 9700's lamp line; b 120 from
+  stapler stock at ABC Subsidiary for 9700's stapler line, 9700 leaving ABC Corporation?
+  Done warm 2026-12-18. Got: an issuance of 10 at one end, a receipt of 9 and 1 at the other,
+  8 and 9 on hand (the old "us to us, so neither" slip gone); b, stock from the wrong
+  warehouse. Wrong: a passed as fine bar the facility; it takes staplers for a lamp line, and
+  the inventory item already says both the good and the place.

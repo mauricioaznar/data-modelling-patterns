@@ -852,6 +852,7 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   the catalogue has none. "The last order is filled last", used to say which order is short:
   only the receipt's own order line says it. And a receipt taken for an invoice or an order:
   it's the count of goods in.
+  Two lines in one box packed as a single row of 150: 150 of what?
 - **D:** shipment_item ← packaging_content → shipment_package ← shipment_receipt → good
   (Ch 3), → inventory_item (Ch 3), → order_item (Ch 4), → rejection_reason;
   shipment_receipt ← shipment_receipt_role → party (Ch 2), → role type. Derived: a package's
@@ -886,6 +887,7 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   hand from zero when the stock predates the system, with no opening count. Yours: a
   transfer with no issuance because the goods stay ours: they still leave one warehouse's
   stock. And the good wanted on the issuance: its stock already says it.
+  Goods for our own office put on the customer's line: they leave the shelf, not on a truck.
 - **D:** inventory_item (Ch 3) ← item_issuance → shipment_item (optional), → picklist_item
   (optional) → picklist; picklist_item → inventory_item; item_issuance ←
   item_issuance_role → party (Ch 2), → role type. Derived: a picklist's shipments, through
