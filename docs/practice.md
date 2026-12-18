@@ -112,14 +112,15 @@ of the chapter's `EXERCISES.md`.
   over PARTNERSHIP, DISTRIBUTION), the agreement role types (SUPPLIER, CUSTOMER, EMPLOYER,
   EMPLOYEE, PARTNER, DISTRIBUTOR, SIGNATORY) and the agreement item types (SECTION,
   PRICING_PROGRAM, EXHIBIT, SUB_AGREEMENT). The product feature interaction types count too (the
-  user's call, 2026-12-07): DEPENDENCY and INCOMPATIBILITY, not "needing" or "clashing". The product association types count too (the user's call, 2026-12-07): COMPONENT, SUBSTITUTE, OBSOLESCENCE, COMPLEMENT, INCOMPATIBILITY. The communication event role types count too (the user's call, 2026-12-13, to make rounds harder): CALLER, CALLEE, SENDER, RECIPIENT, CC, ORGANIZER, ATTENDEE; a role that names someone else's part (CALLER for the one who organizes a video call) fails. The shipment types count too (the user's call, 2026-12-14): CUSTOMER_SHIPMENT, PURCHASE_RETURN under OUTGOING; PURCHASE_SHIPMENT, CUSTOMER_RETURN under INCOMING; TRANSFER; DROP_SHIPMENT ("internal" for a transfer fails). A name that means something else is then a real mistake. Where the values
+  user's call, 2026-12-07): DEPENDENCY and INCOMPATIBILITY, not "needing" or "clashing". The product association types count too (the user's call, 2026-12-07): COMPONENT, SUBSTITUTE, OBSOLESCENCE, COMPLEMENT, INCOMPATIBILITY. The communication event role types count too (the user's call, 2026-12-13, to make rounds harder): CALLER, CALLEE, SENDER, RECIPIENT, CC, ORGANIZER, ATTENDEE; a role that names someone else's part (CALLER for the one who organizes a video call) fails. The shipment types count too (the user's call, 2026-12-14): CUSTOMER_SHIPMENT, PURCHASE_RETURN under OUTGOING; PURCHASE_SHIPMENT, CUSTOMER_RETURN under INCOMING; TRANSFER; DROP_SHIPMENT ("internal" for a transfer fails). The shipment receipt role types (RECEIVER, INSPECTOR) and the item issuance role types (ISSUER, APPROVER) count too (the user's call, 2026-12-18). A name that means something else is then a real mistake. Where the values
   are only a lookup list, the shape is graded and the name is not: so far the
   communication event purpose types (a purpose row pointing at a type passes, whatever it's
   called) and every status (the user's call, 2026-12-02: a status present, on the right
   thing, as a row from the type list; a missing status fails, any sensible name passes), and
   the organization types (the user's call, 2026-12-08: a leaf under the right grouping, LEGAL
   or INFORMAL, passes whatever it's called; a grouping as the type, or a leaf under the wrong
-  one, fails). **For any other type, ask the user before grading the name**, and add the answer
+  one, fails), and the rejection reasons (the user's call, 2026-12-18: "broken" for DAMAGED
+  passes). **For any other type, ask the user before grading the name**, and add the answer
   here. A shape error always fails: free text where a type row belongs, or one thing written
   as another (the medium as the role).
 - **Two versions of each question, short by default for now** (the user's call,

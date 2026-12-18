@@ -17,10 +17,9 @@ and any decisions made.
 **Decisions**
 - Warm questions come with aid: the tables they need and a worked example on another case
   (the user's call). Round questions stay cold.
+- Receipt and issuance role names count in grading; rejection reasons don't (the user's call).
 
 **Next**
-- Which of submodels 3–4's type names count in grading: receipt roles, issuance roles,
-  rejection reasons.
 - Card 21's points (34–44), then the architecture.
 - Next round: shipped features (2), the rows at 3 and the untested shipment rows.
 - Re-import the Anki export and move cards 17–20 from Drafts to Settled.
