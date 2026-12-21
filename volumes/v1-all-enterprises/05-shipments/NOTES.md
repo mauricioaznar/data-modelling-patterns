@@ -987,40 +987,117 @@ the literal drawing.
     they agree" (a document for nothing and a document naming levels that contradict are
     data-quality queries). If an arc was meant, a document names exactly one level, and a
     packing slip that also names its shipment becomes an error.
+    - **Outcome (2026-12-21): changed, exactly one level** (the user's call). The arc is
+      read as meant though not drawn: a second level is always derivable (a package's
+      shipment from its contents, a line's from the line), so it only duplicates or
+      contradicts, and each kind of paper is about one thing (lading → shipment, slip →
+      box, hazardous sheet → line). Refactor: three nullable FKs kept, "exactly one
+      filled" becomes the data-quality query (catches document 8, none, and document 9,
+      two), replacing the agreement check; document 3 names package 62002 only. The
+      loose reading would win only for a paper covering things that don't derive from
+      each other, which is point 43's many-lines case, not a second level.
+      **Cards:** card 21's key ("its levels agree" → "names exactly one level").
 35. **5.6, DOCUMENT TYPE beside the drawn subtypes:** the eight attribute-less kinds become
     rows of `document_type` under a SHIPPING_DOCUMENT grouping row; SHIPPING DOCUMENT is a
     subtype table because it carries the lines. The type and the subtype row must agree (a
     data-quality query).
+    - **Outcome (2026-12-21): kept, plus a leaf check** (the user's call). A table for what
+      brings columns (SHIPPING DOCUMENT's three lines), a row for what brings only a name
+      (the eight kinds). SHIPPING DOCUMENT lives twice: as the subtype table holding the
+      lines and as the grouping row saying which kinds are shipping papers; the agreement
+      check ties the two. The user found a hole: a document typed with the grouping row
+      itself has no shipping row and passes the agreement check. Refactor: a data-quality
+      query "a document's type is a leaf", with a bad row typed SHIPPING_DOCUMENT.
+      Concept cleared up: one document has one type; DOCUMENT is open to other families
+      later, each a grouping row beside SHIPPING_DOCUMENT. **Cards:** card 21's key gains
+      the leaf check.
 36. **Table 5.11's 9002:** in no other table. Seeded as ours: a transfer from ABC Subsidiary
     to ABC Corporation, riding Truck #1 with 9000's first leg, so the truck's run ends at
     ABC Corporation's warehouse, where 9000 changes trucks.
+    - **Outcome (2026-12-21): kept** (the user's call). Without 9002 the book's only shared
+      run goes, and with it point 37's double count. A transfer ending at the hand-over
+      depot needs one leg; a customer shipment continuing by another leg fits too but
+      invents a leg the book never shows. No SQL change. **Cards:** none (the Trap's
+      Truck #1 example stands).
 37. **Table 5.11 repeats Truck #1's mileage and fuel on 9000 and 9002:** the run's numbers
     sit on each segment, so a total per truck counts the run twice. Kept as drawn; a review
     query shows the naive total beside one per run. A run (vehicle trip) shared by the
     segments would hold them once.
+    - **Outcome (2026-12-21): kept as drawn, a loose design** (the user's call). The run's
+      numbers are the truck's trip, repeated per leg; the review query recognises a run by
+      truck and actual start, a guess. The RUN table wins when fuel or mileage are reported
+      per truck, or (the user's point) when the odometer must chain: each run starting at
+      the last one's end mileage, a gap meaning an unrecorded trip. Without runs only
+      "never backwards" per truck is checkable (Truck #25: 74,006, then 80,000 on 3485 is
+      a gap or trips not seeded). No SQL change. **Cards:** none.
 38. **5.7, optionality:** a segment must have its shipment, method type and carrier; the
     vehicle and both facilities are optional (dashed), so a parcel carrier's leg needs no
     truck of ours and no known depot.
+    - **Outcome (2026-12-21): kept** (the user's call: a facility goes in only when known).
+      Every leg has a method and a carrier (ourselves included, point 40); the vehicle is a
+      fixed asset of ours, so a carrier's van or plane leaves it empty; a facility is one we
+      keep a record of, any party's (Ch 2), so a supplier's ship-from site is filled when
+      its paperwork names it (1146: General Goods's warehouse) and left empty when not.
+      The cost: legs chain only where both ends are known. No SQL change. **Cards:** none.
 39. **5.7, the segment's id with a bar to SHIPMENT:** a number within its shipment (Table
     5.10's 1 and 2), built as `segment_seq_id` beside a surrogate key, its uniqueness a
     data-quality query (as Fig 5.2's line numbers).
+    - **Outcome (2026-12-21): kept** (the user's call, the simple-keys rule). Concept
+      cleared up: a surrogate key is a made-up row id with no business meaning (leg 4, 5),
+      a natural key what people use (9000 leg 2, the bar). The surrogate keeps references
+      to one column and survives renumbering, but no longer guards the natural key, so
+      duplicates (9600 leg 1 twice) surface when the queries run, not at insert. No SQL
+      change. **Cards:** none.
 40. **5.7, CARRIER as a role:** a CARRIER row under Ch 2's ORGANIZATION_ROLE, and the
     segment and CARRIER SHIPMENT METHOD point at PARTY ROLE, as Ch 4's orders do. ABC
     Subsidiary carries its own goods in Table 5.10, so it holds the role too.
+    - **Outcome (2026-12-21): kept** (the user's call). Concept cleared up: a carrier
+      lookup table loses the party. The role is a hat on a party, so the carrier gets what
+      Vol 1 hangs on parties: contact mechanisms and communication events (Ch 2), freight
+      agreements (Ch 4), billed-from on freight invoices (Ch 7), one company with several
+      hats (CARRIER and SUPPLIER), and dates on the hat. A lookup only names it. Pointing
+      at the party instead of the role would lose the statement "this party is a
+      carrier". No SQL change. **Cards:** none.
 41. **5.7, VEHICLE ahead of Ch 8:** `fixed_asset` with a `fixed_asset_type` (VEHICLE, and
     EQUIPMENT of ours for a bad row); Ch 8's Fig 8.5 extends both.
+    - **Outcome (2026-12-21): kept, one table for all assets** (the user's call). VEHICLE
+      has no columns of its own, so it's a type row; Chs 6 and 8 already reuse the same
+      tables (fork lifts, labeler, engraving machine) and Ch 8 needed no change. A vehicle
+      table of its own would be a merge waiting at Ch 8. No SQL change. **Cards:** none.
 42. **Tables 5.10–5.11 against our status times:** the statuses' times were ours, so 9000's
     shipped and received move to 10:00 and 20:30 to match its trucks, 9200's shipped to
     13:00 and 1146's to 16:00. The dates stay.
+    - **Outcome (2026-12-21): kept, times moved, no check** (the user's call). SHIPPED and
+      leg 1's actual start record the same moment twice, but neither derives from the
+      other (a parcel leg may have no actual times; SCHEDULED or CANCELLED have no leg),
+      so they'd agree by a check (SHIPPED no later than the first leg's actual start,
+      RECEIVED no earlier than the last leg's arrival), not by dropping one. Not built: the
+      seed is ours. Concept cleared up: the user called a status "a cached result"; a
+      cache is a copy of something derivable (qoh from its movements, D39), while the
+      status history is the shipment's own record, independent of the legs. **Cards:**
+      candidate Trap for card 21 (status history read as a cache of the legs).
 43. **5.8, SHIPMENT DOCUMENT and its line to SHIPMENT ITEM:** a new name for 5.6's SHIPPING
     DOCUMENT, and the crow's foot drawn at the item end (one document, many items: a
     packing list?) where 5.6 has many documents per item. Kept as 5.6 draws it, the
     detailed figure. If 5.8 is right, a document covering several lines needs a link
     table, since each line can have many documents too.
+    - **Outcome (2026-12-21): kept, the detailed figure's direction** (the user's call).
+      The overall figure is a summary; where it disagrees, the detail wins. As drawn there,
+      a line could have only one document (the certificate or the hazardous sheet for
+      1146's diskettes, not both), a real loss. The cost of keeping: a paper covering
+      some lines but not their package or shipment (a hazardous sheet for 9000's lines 2
+      and 3) is recorded as one document per line. A link table (`shipping_document_item`,
+      many both ways) wins when such papers are common. No SQL change. **Cards:** none.
 44. **5.8 leaves out** the picklist, the rejection reason, the receipt's lines to GOOD and
     ORDER ITEM, the type lookups, DOCUMENT, FIXED ASSET and ORGANIZATION ROLE, and draws
     SHIPMENT's four mechanism lines to CONTACT MECHANISM. Read as abbreviation, not removal:
     the SQL keeps the detailed figures. If any omission is a real drop, its table goes.
+    - **Outcome (2026-12-21): kept, abbreviation** (the user's call). The overall figure
+      fits the chapter on a page, as Ch 3's and Ch 4's do; dropping the tables would lose
+      picklists, rejection reasons and document types the detailed figures and text use.
+      The four mechanism lines to CONTACT MECHANISM fold the subtype: taken literally, a
+      shipment could be "shipped to" a phone number, so the detailed POSTAL ADDRESS
+      stands. No SQL change. **Cards:** none.
 
 ## Design decisions (book → SQL)
 
