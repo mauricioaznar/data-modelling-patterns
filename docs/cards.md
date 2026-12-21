@@ -2581,7 +2581,8 @@ options; one that misses a fact goes to its submodel card instead.
   compare: each side's set of features, through the pair; one missing counts as a difference.
 - **Mnemonic:** You can order a colour; you can't load one.
 - **Trap:** the shipped colour written as a second shipment line "for" the first, and the
-  pair drawn from colour to colour.
+  pair drawn from colour to colour; two colours in different amounts written as one shipment
+  line with a quantity on each feature (a feature has no quantity: split the line).
 
 ### Distinction D37 · Shipped in full or fully allocated? (V1 Ch 5)
 - **Cue:** "Order line A wants 50. Truck line X carries 30, all for A. Truck line Y carries
@@ -2597,6 +2598,41 @@ options; one that misses a fact goes to its submodel card instead.
 - **Mnemonic:** The order line fills up; the truck line runs out.
 - **Trap:** one order line called complete with another line's numbers; "one truck shipped in
   full".
+
+### Distinction D38 · The good or the stock? (V1 Ch 5)
+- **Cue:** "Iván takes 12 LED bulbs from the warehouse for our office. What does the issuance
+  point at, and where does it learn they're bulbs?"
+- **Test:** Are you naming what something is (the catalogue), or where a quantity of it sits
+  (the shelf)?
+- **Answer:**
+  - The issuance points at the stock: `inventory_item` 31, the warehouse's LED bulbs. It's the
+    one column it can't do without.
+  - The good (LED bulb) comes through that stock. It isn't copied onto the issuance.
+- **Sides:** A good is the catalogue's entry, with no place and no quantity. A stock is that
+  good at one place, with a quantity on hand. Receipts fill a stock and issuances drain one.
+  A row that points at a stock or a shipment line reads the good from there; a copy can
+  disagree with it.
+- **Mnemonic:** You take from a shelf, not from a catalogue.
+- **Trap:** "it still needs the good" for what every issuance needs; the good copied onto
+  issuance and packing rows.
+
+### Distinction D39 · Replace the history or cache it? (V1 Ch 5)
+- **Cue:** "A colleague adds a received quantity to the order line, updated at each receipt.
+  Another stock is missing its opening count, and its movements still come out positive.
+  What does each cost, and what catches the second?"
+- **Test:** Do the movements (receipts, issuances, counts) still exist beside the total?
+- **Answer:**
+  - Total instead of the movements: the history is lost (which box, when, who, what was
+    rejected).
+  - Total beside the movements: a copy to keep in step on every new, corrected or deleted
+    row, or it drifts. Allowed only as a cache, with a check.
+  - The check is the stored total against the sum of its movements. Stored 2,170 against
+    movements 170 flags the missing opening count, which a "never negative" check can't see.
+- **Sides:** The movements are always the truth and the total is derived. Store it only when
+  the sum is shown slow, and then check it.
+- **Mnemonic:** A cache is a claim; the movements are the proof.
+- **Trap:** the cost read only as lost history when the receipts stay; "nothing catches a
+  missing opening count".
 
 ---
 

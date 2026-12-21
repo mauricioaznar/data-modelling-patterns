@@ -8,12 +8,16 @@ and any decisions made.
 **Built**
 - Question round 2026-12-21 (short): seven shipment questions (Ch 5, all four submodels),
   wording in docs/round-2026-12-21.md, keys in docs/keys/, the order in TODO.
+- Round graded the same day: Q1 unanswered (the key shown after a stray Enter, stays 0),
+  shipped features stays 2, packing 0 → 4, receipts, what's owed, issuances and on hand
+  0 → 3. Distinctions D38 (good or stock) and D39 (replace the history or cache it), a
+  Trap on D36; Anki export regenerated, re-import it.
 
 **Decisions**
 - Shipments only and no maintenance (the user's call): only one shipment row is at 4.
 
 **Next**
-- Grade the round as the answers come back; then card 21's points 34–44.
+- Card 21's points 34–44; the next round picks up Q1's row, Q2's 2 and the four new 3s.
 
 ## 2026-12-18
 

@@ -3,6 +3,23 @@
 Archive, moved out of TODO.md. Nothing here is pending, whatever its box says: don't read it
 at session start. A round joins it once its last question is graded, newest first.
 
+## Question round 2026-12-21 (short)
+
+Scope: shipments only (Ch 5, all four submodels), seven gaps, no maintenance (the user's
+call: only one shipment row is at 4). All seven are in
+[docs/round-2026-12-21.md](docs/round-2026-12-21.md), short versions first, with no keys.
+The keys are in [docs/keys/round-2026-12-21.md](docs/keys/round-2026-12-21.md): **don't open
+it before grading**. Grade, log and update the trackers, then tick here.
+
+- [x] Q1 · Ch 5 · plan beside the facts (0) · not answered: the key was shown first (a stray Enter read as "ans"), stays 0, retest in a fresh scenario (Cervezas Lúpulo)
+- [x] Q2 · Ch 5 · shipped features (2) → stays 2 · retest: two shipment lines with their colours, the pairs from the product line (Mantas Urdimbre)
+- [x] Q3 · Ch 5 · what was packed (0) → 4 · a row per line per box; why the row points at the line (Vajillas Loza)
+- [x] Q4 · Ch 5 · what was counted (0) → 3 · the receipt and its roles; packed is not counted (Quesos Aldea)
+- [x] Q5 · Ch 5 · the receipt settles one order line (0) → 3 · still owed, the rejected included; the stored column's cost (Tintes Añil)
+- [x] Q6 · Ch 5 · an issuance needs a stock (0) → 3 · ours with no shipment line; issuer and approver (Bombillas Chispa)
+- [x] Q7 · Ch 5 · on hand from its movements (0) → 3 · the sum written out; the missing opening count (Ladrillos Barro)
+- [x] Distinctions for the round (practice.md) · D38, D39 and a Trap on D36
+
 ## Question round 2026-12-15 (short)
 
 Scope: the four rows below 4, then three on shipments (Ch 5, submodels 1–2, first graded),
