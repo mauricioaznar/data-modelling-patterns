@@ -900,33 +900,41 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 ---
 
 ### Card 21 · V1 Ch 5 · Shipping documents and route segments (Figs 5.6–5.7)
-- **Cue:** "Which papers go with a shipment, a line or a box, and which legs, carriers and vehicles does it travel by, planned against actual?"
-- **Hook:** a relay race: at the hand-over depot one driver passes a clipboard of papers
-  (bill of lading, packing slips) to the next truck
-- **Mantra:** Papers name their level: shipment, line or box. Legs chain facility to
-  facility: carrier, method, vehicle, plan beside actual.
+- **Cue:** "Which papers cover a shipment, one of its lines or one of its boxes, and by which legs, carriers, methods and vehicles does it travel, planned against actual?"
+- **Hook:** a bill of lading clipped to a truck's logbook
+- **Mantra:** A paper names one thing: shipment, line or box; its kind is a leaf. A
+  shipment travels in numbered legs, facility to facility: a carrier wearing its role, by
+  a method it offers, maybe on our vehicle; plan beside actual. The miles are the truck's
+  run.
 
 <details><summary>Key</summary>
 
-- **S:** `document` + `document_type` (SHIPPING_DOCUMENT over eight kinds as rows) ·
-  `shipping_document` (for a `shipment`, a `shipment_item` or a `shipment_package`, all
-  optional) · `shipment_route_segment` (a leg numbered within its shipment; method, carrier
-  role, vehicle, from and to facility; estimated and actual start and arrival; mileage,
-  fuel) · `shipment_method_type` · `carrier_shipment_method` (what each carrier offers) ·
-  `fixed_asset` + type (VEHICLE, ahead of Ch 8).
+- **S:** `document` (a type, a description) + `document_type` (a tree: the
+  SHIPPING_DOCUMENT row over eight kinds as rows) · `shipping_document` (shares the
+  document's key; for a `shipment`, a `shipment_item` or a `shipment_package`, exactly
+  one) · `shipment_route_segment` (numbered within its shipment; method and carrier role
+  required; vehicle, from and to facility optional; estimated and actual start and
+  arrival; start and end mileage, fuel) · `shipment_method_type` ·
+  `carrier_shipment_method` (what each carrier offers) · `fixed_asset` + type (VEHICLE;
+  one table for all assets, shared with Chs 6 and 8).
 - **W:** a bill-of-lading number, a carrier and a tracking number as columns on SHIPMENT:
-  one kind of paper at one level, one carrier for the whole trip, and no way to tell which
-  truck or leg ran late.
+  one kind of paper at one level, one carrier for the whole trip, a carrier that's only a
+  label (no phone, no freight invoice), and no way to tell which truck or leg ran late.
 - **T:** *(the naive-model trap until practice gives yours)* putting facilities on the
-  shipment instead of its legs; summing fuel per truck when one run carries two shipments
-  (Truck #1 with 9000 and 9002).
-- **D:** document → document_type; shipping_document (is a document) → shipment |
-  shipment_item | shipment_package (no arc); shipment ← shipment_route_segment →
+  shipment instead of its legs; summing fuel per leg when one run carries two shipments
+  (Truck #1 with 9000 and 9002: 4 gallons counted, 2 burned); a packing slip that also
+  names its shipment, a copy that can only contradict. Yours: the status history taken
+  for a cache of the legs: it's the shipment's own record, and neither derives from the
+  other. And a supplier's facility left empty by rule: fill it when its paperwork names
+  it.
+- **D:** document → document_type (→ its parent); shipping_document (is a document) →
+  shipment | shipment_item | shipment_package; shipment ← shipment_route_segment →
   shipment_method_type, → party_role (Ch 2, CARRIER), → fixed_asset (Ch 8, VEHICLE), →
   facility (Ch 2) twice; carrier_shipment_method → party_role, → shipment_method_type.
-  Checks: a document covers something; its type agrees with its subtype row; its levels
-  agree; the carrier offers the leg's method; the asset is a vehicle; times and mileage run
-  forward; legs chain; no duplicates.
+  Checks: a shipping document names exactly one level; a document's type is a leaf; a
+  shipping row exactly when the type sits under SHIPPING_DOCUMENT; the carrier role is a
+  carrier and offers the leg's method; the asset is a vehicle; times and mileage run
+  forward; legs chain where both ends are known; no leg number or carrier method twice.
 </details>
 
 ---

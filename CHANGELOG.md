@@ -10,6 +10,10 @@ and any decisions made.
   wording in docs/round-2026-12-21.md, keys in docs/keys/, the order in TODO.
 - Card 21 reading doc (Ch 5 shipping documents and route segments, points 34–44):
   https://claude.ai/artifact/5eRD3nq3RK5Rws8eWD3KQx, PDF in docs/reading/.
+- Card 21's points 34–44 settled: a shipping document names exactly one level (34), a
+  leaf check on document types (35, the user's catch), the rest kept. Card 21 rewritten in
+  the shape of cards 17–20, its Trap with two of the user's slips; Anki export
+  regenerated, re-import it.
 - Round graded the same day: Q1 unanswered (the key shown after a stray Enter, stays 0),
   shipped features stays 2, packing 0 → 4, receipts, what's owed, issuances and on hand
   0 → 3. Distinctions D38 (good or stock) and D39 (replace the history or cache it), a
@@ -19,7 +23,8 @@ and any decisions made.
 - Shipments only and no maintenance (the user's call): only one shipment row is at 4.
 
 **Next**
-- Card 21's points 34–44; the next round picks up Q1's row, Q2's 2 and the four new 3s.
+- Ch 5 refactor (points 34–35: SQL, seed, doc entry), concepts walk-through for card 21
+  (tonight), doc pass on submodel 5 and the architecture entry; the next round picks up Q1's row, Q2's 2 and the four new 3s.
 
 ## 2026-12-18
 
