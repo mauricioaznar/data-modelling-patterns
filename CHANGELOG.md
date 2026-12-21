@@ -28,10 +28,12 @@ and any decisions made.
 
 **Decisions**
 - Shipments only and no maintenance (the user's call): only one shipment row is at 4.
+- Document type names and CARRIER count in grading; shipment methods and VEHICLE don't (the
+  user's call).
 
 **Next**
 - The Ch 5 architecture: its doc entry and card, the four pattern cards, then the chapter's
-  overview closes. Do card 21's type names count? (document types, methods, vehicle, carrier)
+  overview closes.
 - The next round picks up Q1's row, Q2's 2, the four new 3s and card 21's shared trip.
 
 ## 2026-12-18

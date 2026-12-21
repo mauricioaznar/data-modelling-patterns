@@ -120,7 +120,11 @@ of the chapter's `EXERCISES.md`.
   the organization types (the user's call, 2026-12-08: a leaf under the right grouping, LEGAL
   or INFORMAL, passes whatever it's called; a grouping as the type, or a leaf under the wrong
   one, fails), and the rejection reasons (the user's call, 2026-12-18: "broken" for DAMAGED
-  passes). **For any other type, ask the user before grading the name**, and add the answer
+  passes), and the shipment method types and the fixed asset type VEHICLE (the user's call,
+  2026-12-21: any sensible name passes). From the same call, the document types count
+  (BILL_OF_LADING, PACKAGING_SLIP, EXPORT_DOCUMENTATION, MANIFEST, PORT_CHARGES_DOCUMENT,
+  TAX_AND_TARIFF_DOCUMENT, HAZARDOUS_MATERIALS_DOCUMENT, OTHER_SHIPPING_DOCUMENT), and so does
+  the CARRIER role. **For any other type, ask the user before grading the name**, and add the answer
   here. A shape error always fails: free text where a type row belongs, or one thing written
   as another (the medium as the role).
 - **Two versions of each question, short by default for now** (the user's call,
