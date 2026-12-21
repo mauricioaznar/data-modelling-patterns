@@ -17,6 +17,24 @@ Misunderstandings and reinforce attempts, oldest first.
 ### 2026-12-15: round Q7, shipped features, short, cold (Alfombras Nilo; key in docs/keys/round-2026-12-15.md)
 - (a) Green as a feature line ✓; beige as a second shipment line ✗. (b) order_shipment as the link ✓, drawn feature to feature ✗. Taught: a feature can be ordered, not loaded. Ungraded check (red with fringe, shipped without) ✓, the pair after a nudge. **0 → 2**.
 
+### 2026-12-21: round Q2, shipped features, short, cold (Mantas Urdimbre; key in docs/keys/round-2026-12-21.md)
+- (a) The colours as shipment_item_feature rows beside the line ✓ (the 12-15 "second line for" gone); one shipment line of 20 with a quantity put on each feature row ✗ (shipment_item_feature has no quantity: two colours in different amounts are two lines); the order_shipment rows not written ✗. (b) A pair from the feature line misleads, the truth is on the shipped features ~; what the pair joins (product line to product line) not said ✗. **Stays 2**.
+
+### 2026-12-21: round Q3, what was packed, short, cold (Vajillas Loza; key in docs/keys/round-2026-12-21.md)
+- (a) Two packages, four content rows, each box × shipment line with its quantity ✓ (the walk-through's one row per box gone); the good copied onto each content row ~ (it comes from the shipment line; a copy can disagree). (b) Pointing at the shipment loses which good each row is ✓, the link belongs on the line ✓. **0 → 4**.
+
+### 2026-12-21: round Q4, what was counted, short, cold (Quesos Aldea; key in docs/keys/round-2026-12-21.md)
+- (a) One receipt on box 1: 28 accepted into item 7, 2 rejected with a reason ✓; the good on the receipt not given ~ (a box can hold several goods), nor its date and time ~; the roles missing: Marta RECEIVER, Jorge INSPECTOR ✗. (b) Nothing for the unopened box ✓; packed is the promise, the receipt what we found ✓. **0 → 3**.
+
+### 2026-12-21: round Q5, the receipt settles one order line, short, cold (Tintes Añil; key in docs/keys/round-2026-12-21.md)
+- (a) 100 − 50 − 40, the sum of accepted over the receipts linked to 600/1 ✓; the result (10) and the rejected still owed not said out loud ~. (b) Read as the column replacing the receipts: history lost ✓ under that reading; with the receipts kept (as worded), the cost is a second copy to keep in step on every receipt, correction and deletion, or it drifts ✗ not given. **0 → 3**.
+
+### 2026-12-21: round Q6, an issuance needs a stock, short, cold (Bombillas Chispa; key in docs/keys/round-2026-12-21.md)
+- (a) Two issuances on item 31, the first with shipment line 88/1 and sheet line 14/2, the second with neither ✓; Nuria APPROVER, Iván ISSUER on both ✓; the good copied onto each issuance ~ (it comes through the inventory item; the same copy as Q3), no times ~. (b) The office one isn't shipped, our own use ✓; what both still need named as the good ✗ (the stock, inventory item 31, which (a) had). **0 → 3**.
+
+### 2026-12-21: round Q7, on hand from its movements, short, cold (Ladrillos Barro; key in docs/keys/round-2026-12-21.md)
+- (a) 2,000 opening count as a variance + 1,500 + 800 accepted (the 100 rejected left out) − 1,200 − 900 − 30 = 2,170 ✓; the −30's table (variance) not named ~. (b) "Nothing catches it, only a human count" ✗: the stored quantity on hand (2,170) checked against the sum of movements (170) flags it. Shared blame: the question never mentioned the stored total. **0 → 3**.
+
 ## Warm walk-through (ungraded, cards 17–18, 2026-12-14)
 The user's call: a tracked questionnaire after the overview to speed comprehension. It
 doesn't count for the tracker; every row still starts at 0.
