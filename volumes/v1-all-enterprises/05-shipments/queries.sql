@@ -832,11 +832,20 @@ join document d       on d.document_id = c.document_id
 join document_type t  on t.document_type_id = d.document_type_id
 order by c.shipment_id, c.level, d.document_id;
 
--- name: 5.6 — Data-quality check: shipping documents that cover nothing (should be empty)
-select d.document_id, d.description
+-- name: 5.6 — Data-quality check: shipping documents not naming exactly one level (should be empty)
+-- Exactly one of shipment, line, package (point 34): a second level is derivable,
+-- so it could only duplicate or contradict the first.
+select d.document_id, d.description,
+       num_nonnulls(sd.shipment_id, sd.shipment_item_id, sd.shipment_package_id) as levels_named
 from shipping_document sd
 join document d on d.document_id = sd.document_id
-where num_nonnulls(sd.shipment_id, sd.shipment_item_id, sd.shipment_package_id) = 0;
+where num_nonnulls(sd.shipment_id, sd.shipment_item_id, sd.shipment_package_id) <> 1;
+
+-- name: 5.6 — Data-quality check: documents whose type is not a leaf (should be empty)
+-- A grouping row such as SHIPPING_DOCUMENT names a family, not a kind of paper (point 35).
+select d.document_id, d.document_type_id, d.description
+from document d
+where exists (select 1 from document_type c where c.parent_type_id = d.document_type_id);
 
 -- name: 5.6 — Data-quality check: a document's type and its shipping_document row disagree (should be empty)
 -- A row exactly when the type is a leaf under SHIPPING_DOCUMENT.
@@ -848,20 +857,6 @@ left join shipping_document sd on sd.document_id = d.document_id
 where (sd.document_id is not null)
    <> (t.parent_type_id = 'SHIPPING_DOCUMENT'
        and not exists (select 1 from document_type c where c.parent_type_id = t.document_type_id));
-
--- name: 5.6 — Data-quality check: shipping documents naming levels that contradict each other (should be empty)
--- The line's shipment and the package's must be the document's shipment,
--- and the line must be in the package.
-select sd.document_id, sd.shipment_id, sd.shipment_item_id, sd.shipment_package_id
-from shipping_document sd
-left join shipment_item si on si.shipment_item_id = sd.shipment_item_id
-where (sd.shipment_id is not null and sd.shipment_item_id is not null and si.shipment_id <> sd.shipment_id)
-   or (sd.shipment_id is not null and sd.shipment_package_id is not null
-       and not exists (select 1 from shipment_package_shipment ps
-                       where ps.shipment_package_id = sd.shipment_package_id and ps.shipment_id = sd.shipment_id))
-   or (sd.shipment_item_id is not null and sd.shipment_package_id is not null
-       and not exists (select 1 from packaging_content pc
-                       where pc.shipment_package_id = sd.shipment_package_id and pc.shipment_item_id = sd.shipment_item_id));
 
 -- ============================================================
 -- Fig 5.7 — Shipment route segments

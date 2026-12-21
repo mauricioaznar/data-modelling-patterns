@@ -18,13 +18,15 @@ and any decisions made.
   shipped features stays 2, packing 0 → 4, receipts, what's owed, issuances and on hand
   0 → 3. Distinctions D38 (good or stock) and D39 (replace the history or cache it), a
   Trap on D36; Anki export regenerated, re-import it.
+- Ch 5 refactor for points 34–35: "exactly one level" replaces the levels-agree query,
+  a leaf check on document types with document 10 as its bad row, document 3 names its
+  package only; NOTES, schema comment and the design reference entry follow.
 
 **Decisions**
 - Shipments only and no maintenance (the user's call): only one shipment row is at 4.
 
 **Next**
-- Ch 5 refactor (points 34–35: SQL, seed, doc entry), concepts walk-through for card 21
-  (tonight), doc pass on submodel 5 and the architecture entry; the next round picks up Q1's row, Q2's 2 and the four new 3s.
+- Concepts walk-through for card 21 (tonight), doc pass on submodel 5 and the architecture entry; the next round picks up Q1's row, Q2's 2 and the four new 3s.
 
 ## 2026-12-18
 

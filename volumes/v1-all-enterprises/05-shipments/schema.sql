@@ -272,10 +272,10 @@ create table document (
   description      text not null
 );
 
--- SHIPPING DOCUMENT: a subtype table, since it carries the lines. All three
--- are optional and no arc is drawn (point 34): naming none, a type that
--- disagrees with the subtype row, or levels that contradict each other are
--- data-quality queries.
+-- SHIPPING DOCUMENT: a subtype table, since it carries the lines. No arc is
+-- drawn, but one is read as meant (point 34): exactly one of the three is
+-- filled. That, a type that disagrees with the subtype row and a type that
+-- isn't a leaf (point 35) are data-quality queries.
 create table shipping_document (
   document_id         integer primary key references document,
   shipment_id         integer references shipment,           -- "for"

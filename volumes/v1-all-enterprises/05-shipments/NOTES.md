@@ -536,9 +536,11 @@ PACKAGING CONTENT: as before.
 - **A supertype with a type hierarchy again.** The eight kinds carry no attributes of their
   own: they're rows of DOCUMENT TYPE. SHIPPING DOCUMENT is a real subtype because it has the
   lines; DOCUMENT is left open for other kinds of paper elsewhere. (Ponder 2.)
-- **No arc, so the levels must agree.** A packing slip naming package 62001 and shipment
-  9000 contradicts itself: 62001 holds 9200's erasers. Naming two levels is allowed, a
-  contradiction isn't (a check).
+- **No arc drawn, but exactly one level** (point 34). A second level is always derivable
+  (a package's shipment from its contents, a line's from the line), so naming it only
+  duplicates or contradicts: a packing slip naming package 62001 and shipment 9000
+  contradicts itself, since 62001 holds 9200's erasers. Each paper is about one thing,
+  and "exactly one filled" is the check.
 - **The naive model** puts a `bill_of_lading_no` column on SHIPMENT. That holds one kind of
   paper at one level; the next kind (a manifest, a packing slip per box) needs another
   column, and per-line papers have nowhere to go.
@@ -1286,23 +1288,22 @@ the literal drawing.
 ### Fig 5.6
 - **`document_type`: a text key and a parent** (point 35): SHIPPING_DOCUMENT is a grouping
   row over the eight kinds. It's the first DOCUMENT in the repo; a later chapter that draws
-  DOCUMENT adds its kinds here.
+  DOCUMENT adds its kinds here, under a grouping row of its own.
 - **`document`** (its id, a type, a description) and **`shipping_document`**, a subtype
   table sharing its key, with three nullable FKs: `shipment_id`, `shipment_item_id`,
   `shipment_package_id` (all dashed, point 34).
-- **A shipping document must name at least one level** (data-quality query; seed: document
-  8, a packing slip found loose on the dock).
+- **A shipping document names exactly one level** (point 34; data-quality query; seed:
+  document 8, a packing slip found loose on the dock, naming none, and document 9, a
+  packing slip for 9200's package 62001 that also names 9000, naming two).
 - **The type and the subtype row agree:** a document has a `shipping_document` row exactly
   when its type is a leaf under SHIPPING_DOCUMENT (data-quality query; seed: document 7, a
   bill of lading for 9400 with no row saying what it covers).
-- **The levels named must agree:** the line's shipment and the package's (worked out from
-  its contents) must be the document's shipment, and the line must be in the package
-  (data-quality query; seed: document 9, a packing slip for 9200's package 62001 that also
-  names 9000).
+- **A document's type is a leaf** (point 35): a grouping row names a family, not a kind
+  of paper, and slips past the agreement check, since it expects no shipping row
+  (data-quality query; seed: document 10, typed SHIPPING_DOCUMENT).
 - **Seed** (no table in the book; all ours): a bill of lading for 9000, packing slips for
-  62000 and 52000, one for 62002 that also names its shipment (two levels that agree), Very
-  Reliable Parcel Service's manifest for 9200, a certificate of conformity for 1146's
-  diskette line, and the three rows that carry the mistakes.
+  62000, 62002 and 52000, Very Reliable Parcel Service's manifest for 9200, a certificate
+  of conformity for 1146's diskette line, and the four rows that carry the mistakes.
 
 ### Fig 5.7
 - **`shipment_route_segment`: a surrogate key and `segment_seq_id`,** the book's number

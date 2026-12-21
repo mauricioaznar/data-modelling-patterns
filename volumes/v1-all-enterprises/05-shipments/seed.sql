@@ -611,21 +611,22 @@ insert into document (document_id, document_type_id, description) values
   (6, 'PACKAGING_SLIP',          'General Goods packing slip, carton 52000'),
   (7, 'BILL_OF_LADING',          'Bill of lading, shipment 9400'),     -- DATA ERROR: no shipping_document row says what it covers (caught by a query)
   (8, 'PACKAGING_SLIP',          'Packing slip found loose on the dock'),
-  (9, 'PACKAGING_SLIP',          'Packing slip, package 62001');
+  (9, 'PACKAGING_SLIP',          'Packing slip, package 62001'),
+  (10, 'SHIPPING_DOCUMENT',      'Shipping paper, kind not recorded');  -- DATA ERROR: typed with the grouping row, not a leaf (caught by a query)
 
 select setval(pg_get_serial_sequence('document', 'document_id'), (select max(document_id) from document));
 
 -- Shipment lines: 18 is 1146's diskettes. Packages: 62000 (9000), 62001 and
--- 62002 (9200), 52000 (1146).
+-- 62002 (9200), 52000 (1146). A document names exactly one level (point 34).
 insert into shipping_document (document_id, shipment_id, shipment_item_id, shipment_package_id) values
   (1, 9000, null, null),    -- the whole shipment
   (2, null, null, 62000),   -- one box
-  (3, 9200, null, 62002),   -- a box and its shipment: two levels that agree
+  (3, null, null, 62002),   -- one box; its shipment, 9200, follows from the contents
   (4, 9200, null, null),
   (5, null, 18,   null),    -- one line
   (6, null, null, 52000),
   (8, null, null, null),    -- DATA ERROR: covers nothing (caught by a query)
-  (9, 9000, null, 62001);   -- DATA ERROR: 62001 holds 9200's erasers, not 9000's goods (caught by a query)
+  (9, 9000, null, 62001);   -- DATA ERROR: names two levels, and they contradict: 62001 holds 9200's erasers (caught by a query)
 
 -- ============================================================
 -- Fig 5.7 — Shipment route segments
