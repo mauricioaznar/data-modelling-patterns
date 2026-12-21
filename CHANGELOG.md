@@ -3,6 +3,18 @@
 One entry per working session, newest first. Each entry covers what was studied, what was built,
 and any decisions made.
 
+## 2026-12-21
+
+**Built**
+- Question round 2026-12-21 (short): seven shipment questions (Ch 5, all four submodels),
+  wording in docs/round-2026-12-21.md, keys in docs/keys/, the order in TODO.
+
+**Decisions**
+- Shipments only and no maintenance (the user's call): only one shipment row is at 4.
+
+**Next**
+- Grade the round as the answers come back; then card 21's points 34–44.
+
 ## 2026-12-18
 
 **Built**
