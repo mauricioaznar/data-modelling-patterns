@@ -926,7 +926,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   names its shipment, a copy that can only contradict. Yours: the status history taken
   for a cache of the legs: it's the shipment's own record, and neither derives from the
   other. And a supplier's facility left empty by rule: fill it when its paperwork names
-  it.
+  it. Two legs with the same truck, start and mileage read as bad data: it's one trip with
+  two shipments on board, so count it once. And two blank facilities read as a chain that
+  holds: it's "can't tell".
 - **D:** document → document_type (→ its parent); shipping_document (is a document) →
   shipment | shipment_item | shipment_package; shipment ← shipment_route_segment →
   shipment_method_type, → party_role (Ch 2, CARRIER), → fixed_asset (Ch 8, VEHICLE), →

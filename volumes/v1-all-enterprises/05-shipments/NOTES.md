@@ -1031,7 +1031,8 @@ the literal drawing.
       per truck, or (the user's point) when the odometer must chain: each run starting at
       the last one's end mileage, a gap meaning an unrecorded trip. Without runs only
       "never backwards" per truck is checkable (Truck #25: 74,006, then 80,000 on 3485 is
-      a gap or trips not seeded). No SQL change. **Cards:** none.
+      a gap or trips not seeded). No SQL change. **Cards:** card 21's Trap (from the
+      walk-through: two shipments on one trip read as bad data).
 38. **5.7, optionality:** a segment must have its shipment, method type and carrier; the
     vehicle and both facilities are optional (dashed), so a parcel carrier's leg needs no
     truck of ours and no known depot.

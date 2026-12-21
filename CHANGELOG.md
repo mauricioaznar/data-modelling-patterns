@@ -21,12 +21,18 @@ and any decisions made.
 - Ch 5 refactor for points 34–35: "exactly one level" replaces the levels-agree query,
   a leaf check on document types with document 10 as its bad row, document 3 names its
   package only; NOTES, schema comment and the design reference entry follow.
+- Warm walk-through for card 21 done (W16–W18, ungraded, in EXERCISES-log). Slips: a shared
+  truck trip read as bad data and its fuel counted twice, a blank vehicle read as an error,
+  two blank facilities read as a chain that holds. Submodel 5 ticked and in the round of
+  seven: five tracker rows at 0; card 21 to Settled, two slips added to its Trap.
 
 **Decisions**
 - Shipments only and no maintenance (the user's call): only one shipment row is at 4.
 
 **Next**
-- Concepts walk-through for card 21 (tonight), doc pass on submodel 5 and the architecture entry; the next round picks up Q1's row, Q2's 2 and the four new 3s.
+- The Ch 5 architecture: its doc entry and card, the four pattern cards, then the chapter's
+  overview closes. Do card 21's type names count? (document types, methods, vehicle, carrier)
+- The next round picks up Q1's row, Q2's 2, the four new 3s and card 21's shared trip.
 
 ## 2026-12-18
 

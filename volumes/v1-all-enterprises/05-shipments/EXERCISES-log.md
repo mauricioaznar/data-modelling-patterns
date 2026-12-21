@@ -178,3 +178,31 @@ Six planned: W10–W12 on card 19, W13–W15 on card 20.
   8 and 9 on hand (the old "us to us, so neither" slip gone); b, stock from the wrong
   warehouse. Wrong: a passed as fine bar the facility; it takes staplers for a lamp line, and
   the inventory item already says both the good and the place.
+
+## Warm walk-through (ungraded, card 21, 2026-12-21)
+Same rules as W10–W15: warm, with the tables and a worked example. Three questions, since the
+points had already covered most of the card.
+
+- **W16 · 21, legs and chaining (Understand).** Shipment 9700, three legs, legs 2 and 3 by a
+  parcel service whose hub is unknown (both facilities blank); shipment 9800, leg 1 ends at ABC
+  Corporation's warehouse, leg 2 starts at General Goods's. (1) Does each hand-over hold, break
+  or can't you tell? (2) What do one carrier and one vehicle column on SHIPMENT lose?
+  Got: 9800 breaks; the route is lost. Wrong: 9700 called fine, though two blanks can't be
+  compared. Missed: who carried which stretch, which vehicle, which leg ran late.
+- **W17 · 21, lateness and the status history (Understand).** Shipment 9900: leg 1 planned
+  08:00–10:00, actual 08:00–11:30; leg 2 planned 12:00–15:00, actual 12:30–14:50; RECEIVED at
+  14:20. (1) Which leg was late, and was the shipment? (2) "The status is a copy of the legs,
+  overwrite it with 14:50": what's wrong, what instead?
+  Got: leg 1 late by 1 h 30, leg 2 early by 10 minutes; don't overwrite, the status is a fact
+  of its own (the "cached result" slip of point 42 gone); whether a status is a copy depends on
+  the submodel. Missed: the shipment itself was on time; find out which record is wrong and fix
+  that one. Slip: "snapshot" used for a copy that follows its source (that's a cache).
+- **W18 · 21, carrier methods and the shared run (Understand).** 9910 and 9911 on Truck #25 at
+  08:00 (75,000–75,040, 2 gallons each), 9912 on it at 13:00 (75,040–75,100, 3 gallons), 9913 by
+  Truck with Air Goods Delivery Express, which offers Air and Ground. (1) Which leg fails the
+  carrier check, and which two things could be wrong? (2) Miles and gallons for the truck?
+  Wrong: 9913 not found; the shared run read as bad data (same mileage, same start) and the
+  blank vehicle as an error, though it's the carrier's own; 7 gallons, the 08:00 trip counted
+  twice (100 miles and 5 gallons). Partly the question's fault: "what could be wrong in the
+  data" invited a hunt over the whole table. A retry (three shipments on one trip) was left
+  unanswered: test this one first.
