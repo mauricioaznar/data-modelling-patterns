@@ -8,6 +8,8 @@ and any decisions made.
 **Built**
 - Question round 2026-12-21 (short): seven shipment questions (Ch 5, all four submodels),
   wording in docs/round-2026-12-21.md, keys in docs/keys/, the order in TODO.
+- Card 21 reading doc (Ch 5 shipping documents and route segments, points 34–44):
+  https://claude.ai/artifact/5eRD3nq3RK5Rws8eWD3KQx, PDF in docs/reading/.
 - Round graded the same day: Q1 unanswered (the key shown after a stray Enter, stays 0),
   shipped features stays 2, packing 0 → 4, receipts, what's owed, issuances and on hand
   0 → 3. Distinctions D38 (good or stock) and D39 (replace the history or cache it), a
