@@ -182,7 +182,7 @@ it before grading**. Grade, log and update the trackers, then tick here.
 - [x] Q2 · Ch 5 · shipped features (2) · retest: two shipment lines with their colours, compared through the pair (Cunas Nido)
 - [x] Q3 · Ch 5 · the checks on a receipt (0) · a return is its own incoming shipment; why no foreign key does it (Maletas Trotamundos)
 - [x] Q4 · Ch 5 · a transfer is both, and the sheet plans (0, 0) · issuance and receipt; the gap kept (Aceitunas Morera)
-- [ ] Q5 · Ch 5 · a paper names one thing (0) · its level and its leaf type (Hielos Tundra)
+- [x] Q5 · Ch 5 · a paper names one thing (0) · its level and its leaf type (Hielos Tundra)
 - [ ] Q6 · Ch 5 · legs, and plan beside actual on them (0, 0) · a late leg, a shipment on time (Pianos Berlanga)
 - [x] Q7 · Ch 5 · the truck's trip (0) · a shared trip counted once; the blank vehicle (Tejas Rubio)
 - [ ] After the round: refactor to the RUN table (the user's call, 2026-12-22, reversing point 37's "kept as drawn" of 2026-12-21). A run holds truck, start time, start and end mileage and fuel once; each leg references its run; per-truck totals sum runs; the odometer chains run to run. Update NOTES point 37, schema, seed, queries, doc entry, card 21 and Q7's key
