@@ -3,6 +3,20 @@
 One entry per working session, newest first. Each entry covers what was studied, what was built,
 and any decisions made.
 
+## 2026-12-22
+
+**Built**
+- Question round 2026-12-22 (short): seven work effort questions (Ch 6), one per submodel,
+  wording in docs/round-2026-12-22.md, keys in docs/keys/, the order in TODO.
+
+**Decisions**
+- Ch 6 only and no maintenance (the user's call), ahead of the chapter's overview: the
+  questions avoid the open points, and tracker rows are added as each one is graded.
+
+**Next**
+- Answer and grade the round; settle which Ch 6 type names count first.
+- The Ch 5 architecture and its pattern cards still close that chapter's overview.
+
 ## 2026-12-21
 
 **Built**

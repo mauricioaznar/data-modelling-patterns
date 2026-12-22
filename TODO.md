@@ -169,6 +169,24 @@ chapters. Vol 2's industry types are extra documentation on top.
 
 - [ ] Add chapter list once started
 
+## Question round 2026-12-22 (short)
+
+Scope: work effort only (Ch 6), one question per submodel, no maintenance (the user's call),
+before the chapter's overview. All seven are in
+[docs/round-2026-12-22.md](docs/round-2026-12-22.md), short versions first, with no keys.
+The keys are in [docs/keys/round-2026-12-22.md](docs/keys/round-2026-12-22.md): **don't open
+it before grading**. Ch 6 has no tracker rows yet: add each question's row (named in its key)
+as it's graded. Ask which Ch 6 type names count before grading one.
+
+- [ ] Q1 · Ch 6 · the need for work (0) · its target and dated roles; the need is not the job (Cuchillos Filo)
+- [ ] Q2 · Ch 6 · work fills needs or an order line (0) · one run for two needs; the double count (Gorras Alisio)
+- [ ] Q3 · Ch 6 · efforts tied to efforts (0) · a shared part, before, alongside; a redo (Carpas Poniente)
+- [ ] Q4 · Ch 6 · assignments and time (0) · hours hang on the effort, not the assignment (Arquitectura Cimbra)
+- [ ] Q5 · Ch 6 · rates (0) · the most specific wins; when two rates clash (Traducciones Babel)
+- [ ] Q6 · Ch 6 · stock used, assets booked or out (0) · lost; one asset, one job at a time (Reformas Yeso)
+- [ ] Q7 · Ch 6 · standards and results (0) · the kind of work against the job (Chocolates Ámbar)
+- [ ] Distinctions for the round (practice.md)
+
 ## Open decisions
 
 - [ ] Should Vol 3 extend Vol 1's tables (current loader behaviour) or load into a clean slate?
