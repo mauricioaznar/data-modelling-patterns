@@ -120,7 +120,7 @@ erDiagram
     int         segment_seq_id "leg number"
     text        shipment_method_type_id FK
     int         carrier_party_role_id FK
-    int         fixed_asset_id FK "a vehicle, or null"
+    int         vehicle_run_id FK "our truck's trip, or null"
     int         from_facility_id FK "or null"
     int         to_facility_id FK "or null"
     timestamptz estimated_arrival_datetime
@@ -129,7 +129,16 @@ erDiagram
   SHIPMENT                   ||--o{ SHIPMENT_ROUTE_SEGMENT  : "shipped by way of"
   SHIPMENT_METHOD_TYPE       ||--o{ SHIPMENT_ROUTE_SEGMENT  : "the type of transportation for"
   PARTY_ROLE                 ||--o{ SHIPMENT_ROUTE_SEGMENT  : "the shipper of (Ch 2, CARRIER)"
-  FIXED_ASSET                |o--o{ SHIPMENT_ROUTE_SEGMENT  : "used to ship (Ch 8)"
+  VEHICLE_RUN {
+    int         vehicle_run_id PK
+    int         fixed_asset_id FK "a vehicle"
+    timestamptz start_datetime "null while planned"
+    numeric     start_mileage
+    numeric     end_mileage
+    numeric     fuel_used
+  }
+  VEHICLE_RUN                |o--o{ SHIPMENT_ROUTE_SEGMENT  : "carries (ours, point 37)"
+  FIXED_ASSET                ||--o{ VEHICLE_RUN             : "makes (Ch 8)"
   FACILITY                   |o--o{ SHIPMENT_ROUTE_SEGMENT  : "the origin of (Ch 2)"
   FACILITY                   |o--o{ SHIPMENT_ROUTE_SEGMENT  : "the destination of (Ch 2)"
   FIXED_ASSET_TYPE           ||--o{ FIXED_ASSET             : "describes"

@@ -1033,6 +1033,17 @@ the literal drawing.
       "never backwards" per truck is checkable (Truck #25: 74,006, then 80,000 on 3485 is
       a gap or trips not seeded). No SQL change. **Cards:** card 21's Trap (from the
       walk-through: two shipments on one trip read as bad data).
+    - **Outcome changed (2026-12-22): a `vehicle_run` table** (the user's call, after round
+      2026-12-22's Q7: "both rows reference a single run"). A run is one trip of one of our
+      vehicles, planned or done: the vehicle, its start, start and end mileage and fuel,
+      once. The leg's `fixed_asset_id` and its mileage and fuel move to the run, and the leg
+      gets an optional `vehicle_run_id` (blank on a carrier's leg). Per-truck totals sum
+      runs; the guessing review query is gone. New checks: the run's asset is a vehicle,
+      mileage forward per run, and the odometer chains run to run (a gap is an unrecorded
+      trip, an overlap a trip recorded twice). Seed: Table 5.11's shared trip is run 1 for
+      9000's and 9002's first legs; run 6 keeps 3485's backwards mileage and shows the
+      5,994-mile gap on Truck #25; run 7 overlaps run 1. Ours, not the book's. **Cards:**
+      card 21 redone; D41 names the run.
 38. **5.7, optionality:** a segment must have its shipment, method type and carrier; the
     vehicle and both facilities are optional (dashed), so a parcel carrier's leg needs no
     truck of ours and no known depot.
@@ -1309,9 +1320,11 @@ the literal drawing.
 ### Fig 5.7
 - **`shipment_route_segment`: a surrogate key and `segment_seq_id`,** the book's number
   within the shipment (point 39). `shipment_id`, `shipment_method_type_id` and
-  `carrier_party_role_id` are `not null`; `fixed_asset_id`, `from_facility_id` and
-  `to_facility_id` are nullable (point 38). The four datetimes are `timestamptz`; mileage
-  (in miles) and fuel (in gallons, Table 5.11's unit) are `numeric`, all nullable.
+  `carrier_party_role_id` are `not null`; `vehicle_run_id`, `from_facility_id` and
+  `to_facility_id` are nullable (point 38). The four datetimes are `timestamptz`.
+- **`vehicle_run`** (ours, point 37, 2026-12-22): one trip of one vehicle, with the book's
+  mileage (in miles) and fuel (in gallons, Table 5.11's unit), `numeric` and nullable, and
+  a start time, null while only planned. The leg's "shipped using" comes through it.
 - **`shipment_method_type`** is a lookup (TRUCK, GROUND, AIR from Table 5.10; RAIL ours).
 - **CARRIER is a `role_type` row under ORGANIZATION_ROLE** (point 40). The segment and
   `carrier_shipment_method` point at `party_role`; the role must be a carrier, and the
@@ -1320,11 +1333,14 @@ the literal drawing.
 - **`carrier_shipment_method`:** a surrogate key, the carrier role, the method. The pair
   twice is a data-quality query shared with the segment's number (seed: Very Reliable
   Parcel Service's ground listed twice; 9600's leg 1 twice).
-- **`fixed_asset` + `fixed_asset_type`** (point 41): the segment's asset must be a vehicle
-  (data-quality query; seed: 1149's air leg "shipped using" the dock conveyor).
-- **Times and mileage in order:** arrival not before start (estimated and actual), end
-  mileage not below start (data-quality query; seed: 3485's truck reading 60 miles less at
-  the end).
+- **`fixed_asset` + `fixed_asset_type`** (point 41): a run's asset must be a vehicle
+  (data-quality query; seed: run 5 on the dock conveyor, carrying 1149's air leg).
+- **Times and mileage in order:** a leg's arrival not before its start (estimated and
+  actual), a run's end mileage not below its start (data-quality query; seed: run 6, 3485's
+  truck reading 60 miles less at the end).
+- **The odometer chains** (point 37): each run of a vehicle starts at the last one's end
+  mileage, runs only planned skipped (data-quality query; seed: Truck #25's gap from 74,006
+  to 80,000, run 7 starting below run 1's end).
 - **Legs chain:** leg n + 1 starts at the facility where leg n ended, when both are known
   (data-quality query; seed: 9500's second leg starting back at ABC Subsidiary's
   warehouse though its first ended at ABC Corporation's).
