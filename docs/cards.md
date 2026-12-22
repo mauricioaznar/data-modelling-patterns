@@ -927,8 +927,10 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   for a cache of the legs: it's the shipment's own record, and neither derives from the
   other. And a supplier's facility left empty by rule: fill it when its paperwork names
   it. Two legs with the same truck, start and mileage read as bad data: it's one trip with
-  two shipments on board, so count it once. And two blank facilities read as a chain that
-  holds: it's "can't tell".
+  two shipments on board, so count it once; or as a duplicate to delete: deleting it
+  erases that shipment's journey. And two blank facilities read as a chain that holds:
+  it's "can't tell". And a blank vehicle on a carrier's leg read as maybe-missing data:
+  the column is for our trucks, so the row is complete.
 - **D:** document → document_type (→ its parent); shipping_document (is a document) →
   shipment | shipment_item | shipment_package; shipment ← shipment_route_segment →
   shipment_method_type, → party_role (Ch 2, CARRIER), → fixed_asset (Ch 8, VEHICLE), →
@@ -2643,6 +2645,20 @@ options; one that misses a fact goes to its submodel card instead.
 - **Mnemonic:** A cache is a claim; the movements are the proof.
 - **Trap:** the cost read only as lost history when the receipts stay; "nothing catches a
   missing opening count".
+
+### Distinction D40 · Unknown or doesn't apply? (V1 Ch 5)
+- **Cue:** "One leg has no to-facility; another has no vehicle, mileage or fuel. Which blank
+  needs fixing?"
+- **Test:** Could this row ever have a value here?
+- **Answer:**
+  - A blank facility is unknown: it could be filled, and until then a chain check reads it
+    as "can't tell", not as a match.
+  - A blank vehicle on a carrier's leg doesn't apply: the column is for our own trucks, so
+    there's nothing to fill and the row is complete.
+- **Sides:** Same blank column, opposite meanings. Ask whether a value could exist before
+  calling it missing.
+- **Mnemonic:** One blank waits for an answer; the other has no question.
+- **Trap:** "optional, so maybe missing data" for the carrier's leg (round 2026-12-22 Q7).
 
 ---
 
