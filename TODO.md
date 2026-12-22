@@ -123,6 +123,7 @@ Chapter titles are from memory; verify them against the book's table of contents
   - [x] Figs 6.4–6.6 with Tables 6.6–6.10 (2026-10-19): 6.4 built as submodel 3, work effort breakdown (card 24), 6.5–6.6 as submodel 4, work effort assignments and time (card 25); doc drafts for both, Ch 6 examples on eight Core patterns rows; ponders 1–3 and 1–4
   - [x] Figs 6.7–6.13 with Tables 6.11–6.18 (2026-10-19): 6.7 built as submodel 5, work effort rates (card 26), 6.8–6.10 as submodel 6, inventory and fixed asset assignments (card 27), 6.11–6.12 as submodel 7, work effort standards and results (card 28); 6.13 the architecture (MAP rewritten, architecture card); doc drafts for all four, a new Core patterns row (general to specific, most specific wins); ponders 1–3, 1–3 and 1–4
   - [ ] Ch 6 overview: the 42 points to discuss in NOTES (points 28–42: rates as their own submodel, which rate wins, POSITION TYPE ahead of Ch 9, from date starred on asset links, Table 6.13's ids and units, Car or Truck #25, the fork lift booked before its effort, "pencil labeler" as a type, the "used to" arc, the goods, no quantity produced, the asset standard on FIXED ASSET in 6.13, what 6.13 leaves out, two status groups, billing after the raise; points 15–27: JOB, WORK EFFORT TYPE as kinds of work with standard hours, 51245 and "1200", dependency direction, Bob Jenkins's missing dates, Jane Smith's year, status keyed by type, the two 29005s, time outside assignments, thru date starred, submodel 4's figures, two places for "started at"; and the type drawn mandatory, REQUIREMENT TYPE beside the kinds, 2001 or 2002, Table 6.3's dates and roles before creation, purpose optional, pencils, 51298's blank, 32898's date, no effort types, 6.3a or 6.3b, WORK ORDER ITEM as a subtype set, one fixed asset per need, the overlapping role types)
+  - [ ] After the Ch 6 overview: use the parked round, seven questions, one per submodel ([docs/round-ch6-parked.md](docs/round-ch6-parked.md), keys in docs/keys/). Check its keys against the refactored NOTES, and ask which Ch 6 type names count
   - [ ] Pattern cards for "need apart from what fills it" and "general to specific, most specific wins", at the Ch 6 card pass
 - [ ] Ch 07: Invoicing *(all figures shared and built 2026-10-19; overview next)*
   - [x] Figs 7.1a–7.3b with Tables 7.1–7.6 (2026-10-19): 7.1a built as submodel 1, invoices and invoice items (card 29), 7.2–7.3a as submodel 2, invoice parties and billing accounts (card 30); 7.1b and 7.3b transcribed, not built; doc drafts for both, Core patterns gains a Ch 7 column; ponders 1–3 and 1–4
@@ -171,20 +172,19 @@ chapters. Vol 2's industry types are extra documentation on top.
 
 ## Question round 2026-12-22 (short)
 
-Scope: work effort only (Ch 6), one question per submodel, no maintenance (the user's call),
-before the chapter's overview. All seven are in
+Scope: shipments only (Ch 5, all five submodels), seven gaps, no maintenance (the user's
+call). All seven are in
 [docs/round-2026-12-22.md](docs/round-2026-12-22.md), short versions first, with no keys.
 The keys are in [docs/keys/round-2026-12-22.md](docs/keys/round-2026-12-22.md): **don't open
-it before grading**. Ch 6 has no tracker rows yet: add each question's row (named in its key)
-as it's graded. Ask which Ch 6 type names count before grading one.
+it before grading**. Grade, log and update the trackers, then tick here.
 
-- [ ] Q1 · Ch 6 · the need for work (0) · its target and dated roles; the need is not the job (Cuchillos Filo)
-- [ ] Q2 · Ch 6 · work fills needs or an order line (0) · one run for two needs; the double count (Gorras Alisio)
-- [ ] Q3 · Ch 6 · efforts tied to efforts (0) · a shared part, before, alongside; a redo (Carpas Poniente)
-- [ ] Q4 · Ch 6 · assignments and time (0) · hours hang on the effort, not the assignment (Arquitectura Cimbra)
-- [ ] Q5 · Ch 6 · rates (0) · the most specific wins; when two rates clash (Traducciones Babel)
-- [ ] Q6 · Ch 6 · stock used, assets booked or out (0) · lost; one asset, one job at a time (Reformas Yeso)
-- [ ] Q7 · Ch 6 · standards and results (0) · the kind of work against the job (Chocolates Ámbar)
+- [ ] Q1 · Ch 5 · plan beside the facts (0) · the estimate stays; a second attempt is not a second shipment (Paraguas Llovizna)
+- [ ] Q2 · Ch 5 · shipped features (2) · retest: two shipment lines with their colours, compared through the pair (Cunas Nido)
+- [ ] Q3 · Ch 5 · the checks on a receipt (0) · a return is its own incoming shipment; why no foreign key does it (Maletas Trotamundos)
+- [ ] Q4 · Ch 5 · a transfer is both, and the sheet plans (0, 0) · issuance and receipt; the gap kept (Aceitunas Morera)
+- [ ] Q5 · Ch 5 · a paper names one thing (0) · its level and its leaf type (Hielos Tundra)
+- [ ] Q6 · Ch 5 · legs, and plan beside actual on them (0, 0) · a late leg, a shipment on time (Pianos Berlanga)
+- [ ] Q7 · Ch 5 · the truck's trip (0) · a shared trip counted once; the blank vehicle (Tejas Rubio)
 - [ ] Distinctions for the round (practice.md)
 
 ## Open decisions

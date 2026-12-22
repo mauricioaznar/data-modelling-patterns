@@ -6,16 +6,18 @@ and any decisions made.
 ## 2026-12-22
 
 **Built**
-- Question round 2026-12-22 (short): seven work effort questions (Ch 6), one per submodel,
+- Question round 2026-12-22 (short): seven shipment questions (Ch 5, all five submodels),
   wording in docs/round-2026-12-22.md, keys in docs/keys/, the order in TODO.
+- A Ch 6 round, one question per submodel, written by mistake for Ch 5 and parked until the
+  Ch 6 overview: docs/round-ch6-parked.md, keys beside it in docs/keys/.
 
 **Decisions**
-- Ch 6 only and no maintenance (the user's call), ahead of the chapter's overview: the
-  questions avoid the open points, and tracker rows are added as each one is graded.
+- Ch 5 only and no maintenance (the user's call).
 
 **Next**
-- Answer and grade the round; settle which Ch 6 type names count first.
-- The Ch 5 architecture and its pattern cards still close that chapter's overview.
+- Answer and grade the round.
+- The Ch 5 architecture: its doc entry and card, the four pattern cards, then the chapter's
+  overview closes.
 
 ## 2026-12-21
 
