@@ -2630,7 +2630,8 @@ options; one that misses a fact goes to its submodel card instead.
   disagree with it.
 - **Mnemonic:** You take from a shelf, not from a catalogue.
 - **Trap:** "it still needs the good" for what every issuance needs; the good copied onto
-  issuance and packing rows.
+  issuance and packing rows; a packing row naming the crates instead of shipment line 12/1
+  (round 2026-12-22b Q2).
 
 ### Distinction D39 · Replace the history or cache it? (V1 Ch 5)
 - **Cue:** "A colleague adds a received quantity to the order line, updated at each receipt.
@@ -2662,7 +2663,9 @@ options; one that misses a fact goes to its submodel card instead.
 - **Sides:** Same blank column, opposite meanings. Ask whether a value could exist before
   calling it missing.
 - **Mnemonic:** One blank waits for an answer; the other has no question.
-- **Trap:** "optional, so maybe missing data" for the carrier's leg (round 2026-12-22 Q7).
+- **Trap:** "optional, so maybe missing data" for the carrier's leg (round 2026-12-22 Q7);
+  "a truck we don't know" for the same blank, though their truck would never go there
+  (round 2026-12-22b Q5).
 
 ### Distinction D41 · Reuse a row or make a new one? (V1 Ch 5)
 - **Cue:** "Two cases come back from a shop; jars move between our warehouses; a slip sits
@@ -2679,7 +2682,8 @@ options; one that misses a fact goes to its submodel card instead.
 - **Sides:** Reusing a row saves typing and loses the fact: its date, direction or reach.
 - **Mnemonic:** A new fact gets a new row where it happened.
 - **Trap:** the count on shipment 55's box, one issuance from Sevilla's stock, every paper
-  on shipment 90, the shared leg read as a duplicate (round 2026-12-22 Q3, Q4, Q5, Q7).
+  on shipment 90, the shared leg read as a duplicate (round 2026-12-22 Q3, Q4, Q5, Q7); a
+  return with its box and receipt but no shipment, line or packing row (round 2026-12-22b Q1).
 
 ### Distinction D42 · Late leg or late shipment? (V1 Ch 5)
 - **Cue:** "Leg 1 arrives an hour late; the shipment reaches the depot 20 minutes early.
@@ -2696,6 +2700,40 @@ options; one that misses a fact goes to its submodel card instead.
   customer.
 - **Trap:** leg 1's actuals left blank, so only the shipment's early arrival was seen
   (round 2026-12-22 Q6).
+
+### Distinction D43 · Postal address or facility? (V1 Ch 5)
+- **Cue:** "A shipment to a school leaves from our warehouse, facility 2. The school hasn't
+  said where to deliver yet. What do the shipment's two ends say, and where does facility 2
+  go?"
+- **Test:** Are you naming where a truck can be sent, or a building we keep track of?
+- **Answer:**
+  - Each end of the shipment is a party and a postal address. From: us, at the warehouse's
+    address. To: the school, address blank for now.
+  - The address may stay blank while the shipment is only scheduled; past that, a
+    data-quality query flags it.
+  - Facility 2 is the from-facility of the leg (or it's found from the stock issued). The
+    shipment has no facility column.
+- **Sides:** An address is a contact mechanism of a party: the customer always needs one. A
+  facility is a place with its own row, possibly with several addresses: we rarely record the
+  customer's.
+- **Mnemonic:** The shipment says who and what address; the leg says which building.
+- **Trap:** "the to facility is required" once shipped, for the postal address (round
+  2026-12-22b Q6).
+
+### Distinction D44 · A copy or a fact of its own? (V1 Ch 5)
+- **Cue:** "One colleague writes the shipment on every paper, box slips included. Another
+  deletes the shipment's statuses, since the legs have the times. Who is right?"
+- **Test:** Can you always work it out from the other rows?
+- **Answer:**
+  - Neither. The shipment on a box's slip can always be worked out (box → contents → line →
+    shipment), so writing it is a copy that can disagree.
+  - The statuses can't: a scheduled or cancelled shipment has no leg that says so, and a
+    carrier's leg may have no actual times. They're the shipment's own record.
+- **Sides:** Drop the copy and join instead. Keep the fact, and where two facts should agree
+  (shipped, and leg 1's start), check them against each other.
+- **Mnemonic:** Always derivable, a copy; not always, a fact.
+- **Trap:** the statuses kept as "a separate fact", but "the leg already says so", with no
+  reason why they're separate (round 2026-12-22b Q4).
 
 ---
 

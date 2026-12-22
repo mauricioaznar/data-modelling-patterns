@@ -6,6 +6,11 @@ and any decisions made.
 ## 2026-12-22
 
 **Built**
+- A second round the same day, 2026-12-22b (short, shipments only, scored as cold though warm,
+  the user's call): Q1 1 → 2, Q2 1 → 4, Q3 1 → 3, Q4 2 → 3 and stays 3, Q5 2 → 3, Q6 0 → 2 and
+  0 → 2, Q7 0 → 4. Wording in docs/round-2026-12-22b.md, keys in docs/keys/. Distinctions D43
+  (postal address or facility) and D44 (a copy or a fact of its own); Traps of D38, D40 and
+  D41 extended; Anki export regenerated, re-import it.
 - Round 2026-12-22 graded and closed: Q1 0 → 3, Q2 2 → 4, Q3 0 → 1, Q4 0 → 1 and 0 → 3,
   Q5 0 → 1, Q6 0 → 3 and 0 → 2, Q7 0 → 2. Distinctions D40 (unknown or doesn't apply),
   D41 (reuse a row or make a new one), D42 (late leg or late shipment); Traps of cards 20
@@ -25,7 +30,8 @@ and any decisions made.
   "kept as drawn" of 2026-12-21).
 
 **Next**
-- The next round: Ch 5's gaps at 1 (receipt checks, transfers, one paper one thing) first.
+- The next round: Ch 5's 0 (the shipment line) and its 2s (receipt checks, a shipment is its
+  own thing, its two ends) first.
 - The Ch 5 architecture: its doc entry and card, the four pattern cards, then the chapter's
   overview closes.
 

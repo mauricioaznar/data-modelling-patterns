@@ -35,6 +35,27 @@ Misunderstandings and reinforce attempts, oldest first.
 ### 2026-12-21: round Q7, on hand from its movements, short, cold (Ladrillos Barro; key in docs/keys/round-2026-12-21.md)
 - (a) 2,000 opening count as a variance + 1,500 + 800 accepted (the 100 rejected left out) − 1,200 − 900 − 30 = 2,170 ✓; the −30's table (variance) not named ~. (b) "Nothing catches it, only a human count" ✗: the stored quantity on hand (2,170) checked against the sum of movements (170) flags it. Shared blame: the question never mentioned the stored total. **0 → 3**.
 
+### 2026-12-22: round b Q1, the checks on a receipt, short, same day, scored as cold (Relojería Péndulo; key in docs/keys/round-2026-12-22b.md)
+Box and receipt right (own box, item 12, 2 and 1, reason, no order line). The return's shipment, its line answering 61/1 and the packing row not written, though (b) argued from the box's inferred shipment: with no packing row, nothing can be inferred. Direction explained unprompted. What catches it left out. 1 → 2.
+
+### 2026-12-22: round b Q2, a transfer is both, short, same day, scored as cold (Yogures Cabaña; key in docs/keys/round-2026-12-22b.md)
+Issuance from item 40 and receipt into item 41 both right, the 3 burst rejected. Stock is per place, said unprompted. Left out: the two totals (140, 87). Slip outside the question: the packing row named the good instead of shipment line 12/1, the same slip as Vajillas Loza (2026-12-21). 1 → 4.
+
+### 2026-12-22: round b Q3, a paper names one thing, short, same day, scored as cold (Jarrones Celadón; key in docs/keys/round-2026-12-22b.md)
+Each paper at its own level, the joins to reach each one, and the copy that can disagree: all right, all three missed or partly missed in the morning. Left: written as one table again, not document plus shipping_document sharing a key. 1 → 3.
+
+### 2026-12-22: round b Q4, legs and plan beside actual, short, same day, scored as cold (Hamacas Bahía; key in docs/keys/round-2026-12-22b.md)
+Opened with a run-through of the mantra. Legs, times and carriers right; the late leg told apart from the shipment on time. Slips: the ferry leg typed ground; the shipped status dated 11:00 instead of 7:30; the van on the leg though the mantra says a truck trip is a run; the statuses kept as "a separate fact" without the why. Plan beside actual 2 → 3, legs stay 3.
+
+### 2026-12-22: round b Q5, the truck's trip, short, same day, scored as cold (Cestas Mimbre; key in docs/keys/round-2026-12-22b.md)
+Two runs and both totals right. The five legs never written, so the link from shipment to run was said in (b) but not shown; the runs don't name truck 5 or their start. 205's blank read as unknown ("a truck we don't know"), the D40 mix-up again, though the verdict was right. 2 → 3.
+
+### 2026-12-22: round b Q6, a shipment is its own thing, and its two ends, short, same day, scored as cold (Tambores Zarza; key in docs/keys/round-2026-12-22b.md)
+Of the three trucks, only the split order was explained. Parties required and the delivery place optional until shipped: right, but called a facility, the postal address and facility mix-up. The ends and facility 2 left unanswered. Both 0 → 2.
+
+### 2026-12-22: round b Q7, the carrier and its methods, short, same day, scored as cold (Sartenes Forja; key in docs/keys/round-2026-12-22b.md)
+Role, the two method rows, the query and both causes with their fixes, all right. The pair table was called a subtype table, a loose term. 0 → 4.
+
 ## Warm walk-through (ungraded, cards 17–18, 2026-12-14)
 The user's call: a tracked questionnaire after the overview to speed comprehension. It
 doesn't count for the tracker; every row still starts at 0.

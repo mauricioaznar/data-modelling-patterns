@@ -3,6 +3,23 @@
 Archive, moved out of TODO.md. Nothing here is pending, whatever its box says: don't read it
 at session start. A round joins it once its last question is graded, newest first.
 
+## Question round 2026-12-22b (short)
+
+Scope: shipments only (Ch 5), seven gaps, no maintenance; a same-day reinforce scored as cold
+(the user's call). All seven are in [docs/round-2026-12-22b.md](docs/round-2026-12-22b.md),
+short versions first, with no keys. The keys are in
+[docs/keys/round-2026-12-22b.md](docs/keys/round-2026-12-22b.md): **don't open it before
+grading**. Grade, log and update the trackers, then tick here.
+
+- [x] Q1 · Ch 5 · the checks on a receipt (1) → 2 · Relojería Péndulo
+- [x] Q2 · Ch 5 · leaving a stock, reaching one (1) → 4 · Yogures Cabaña
+- [x] Q3 · Ch 5 · a paper names one thing (1) → 3 · Jarrones Celadón
+- [x] Q4 · Ch 5 · plan beside actual on the leg (2) → 3, and the legs row (3) → 3 · Hamacas Bahía
+- [x] Q5 · Ch 5 · the truck's trip (2) → 3 · Cestas Mimbre
+- [x] Q6 · Ch 5 · a shipment is its own thing, and its two ends (0, 0) → 2, 2 · Tambores Zarza
+- [x] Q7 · Ch 5 · the carrier and its methods (0) → 4 · Sartenes Forja
+- [x] Distinctions for the round (practice.md): D43, D44; Traps of D38, D40, D41
+
 ## Question round 2026-12-22 (short)
 
 Scope: shipments only (Ch 5, all five submodels), seven gaps, no maintenance (the user's
