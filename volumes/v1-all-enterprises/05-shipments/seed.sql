@@ -706,24 +706,37 @@ insert into carrier_shipment_method (carrier_shipment_method_id, carrier_party_r
 
 select setval(pg_get_serial_sequence('carrier_shipment_method', 'carrier_shipment_method_id'), (select max(carrier_shipment_method_id) from carrier_shipment_method));
 
--- Table 5.10's legs with Table 5.11's trucks, then ours. The actual times of
+-- Runs (point 37): Table 5.11's trips, each once, then ours. Run 1 carries
+-- both 9000's first leg and 9002's (one trip, two shipments). Runs 3 and 4
+-- are only planned.
+insert into vehicle_run (vehicle_run_id, fixed_asset_id, start_datetime, start_mileage, end_mileage, fuel_used) values
+  (1, 1, '2001-03-07 10:00+00', 52000, 52061, 2),
+  (2, 2, '2001-03-07 12:05+00', 73525, 74006, 25),
+  (3, 1, null,                  null,  null,  null),
+  (4, 2, null,                  null,  null,  null),
+  (5, 3, null,                  null,  null,  null),    -- DATA ERROR: the dock conveyor isn't a vehicle (caught by a query)
+  (6, 2, '2001-06-23 08:00+00', 80000, 79940, 3),       -- DATA ERROR: 60 miles fewer at the end, and 5,994 miles unrecorded since run 2 (caught by two queries)
+  (7, 1, '2001-03-29 09:00+00', 52040, 52100, 2);       -- DATA ERROR: starts below run 1's end (52,061), part of a trip recorded twice (caught by a query)
+
+select setval(pg_get_serial_sequence('vehicle_run', 'vehicle_run_id'), (select max(vehicle_run_id) from vehicle_run));
+
+-- Table 5.10's legs, their trucks through Table 5.11's runs, then ours. The actual times of
 -- 9200 and 1146 are ours. Facilities: 11 ABC Corporation's warehouse, 12 ABC
 -- Subsidiary's, 13 ACME's dock, 14 General Goods's warehouse.
 insert into shipment_route_segment (shipment_route_segment_id, shipment_id, segment_seq_id, shipment_method_type_id, carrier_party_role_id,
-                                    fixed_asset_id, from_facility_id, to_facility_id,
-                                    estimated_start_datetime, estimated_arrival_datetime, actual_start_datetime, actual_arrival_datetime,
-                                    start_mileage, end_mileage, fuel_used) values
-  (1,  9000, 1, 'TRUCK',  77, 1,    12, 11, '2001-03-07 10:00+00', '2001-03-07 13:00+00', '2001-03-07 10:00+00', '2001-03-07 11:35+00', 52000, 52061, 2),
-  (2,  9000, 2, 'TRUCK',  77, 2,    11, 13, '2001-03-07 14:00+00', '2001-03-07 16:00+00', '2001-03-07 12:05+00', '2001-03-07 20:16+00', 73525, 74006, 25),   -- left early, arrived four hours late
-  (3,  9200, 1, 'GROUND', 78, null, 12, 13, '2001-03-12 13:00+00', '2001-03-14 13:00+00', '2001-03-12 13:10+00', '2001-03-14 10:00+00', null,  null,  null),
-  (4,  1146, 1, 'AIR',    79, null, 14, 11, '2001-03-19 16:00+00', '2001-03-20 12:00+00', '2001-03-19 16:20+00', '2001-03-20 09:30+00', null,  null,  null),
-  (5,  9002, 1, 'TRUCK',  77, 1,    12, 11, null,                  null,                  '2001-03-07 10:00+00', '2001-03-07 11:35+00', 52000, 52061, 2),    -- Table 5.11: the same run as 9000's first leg (point 37)
-  (6,  9400, 1, 'AIR',    78, null, 12, 13, '2001-03-23 08:00+00', '2001-03-24 12:00+00', null,                  null,                  null,  null,  null),   -- ours from here. DATA ERROR: Very Reliable Parcel Service only offers ground (caught by a query)
-  (7,  9500, 1, 'TRUCK',  77, 1,    12, 11, '2001-03-28 10:00+00', '2001-03-28 11:40+00', null,                  null,                  null,  null,  null),
-  (8,  9500, 2, 'TRUCK',  77, 2,    12, 13, '2001-03-28 13:00+00', '2001-03-28 21:00+00', null,                  null,                  null,  null,  null),   -- DATA ERROR: starts at ABC Subsidiary, though leg 1 ended at ABC Corporation (caught by a query)
-  (9,  1149, 1, 'AIR',    79, 3,    14, 11, '2001-03-25 16:00+00', '2001-03-26 12:00+00', null,                  null,                  null,  null,  null),   -- DATA ERROR: shipped using the dock conveyor (caught by a query)
-  (10, 3485, 1, 'TRUCK',  77, 2,    11, 12, '2001-06-23 08:00+00', '2001-06-23 10:00+00', '2001-06-23 08:00+00', '2001-06-23 09:40+00', 80000, 79940, 3),    -- DATA ERROR: 60 miles fewer at the end (caught by a query)
-  (11, 9600, 1, 'GROUND', 78, null, 13, 12, '2001-03-16 09:00+00', '2001-03-19 09:00+00', null,                  null,                  null,  null,  null),
-  (12, 9600, 1, 'GROUND', 78, null, 13, 12, '2001-03-16 09:00+00', '2001-03-19 09:00+00', null,                  null,                  null,  null,  null);   -- DATA ERROR: leg 1 twice (caught by a query)
+                                    vehicle_run_id, from_facility_id, to_facility_id,
+                                    estimated_start_datetime, estimated_arrival_datetime, actual_start_datetime, actual_arrival_datetime) values
+  (1,  9000, 1, 'TRUCK',  77, 1,    12, 11, '2001-03-07 10:00+00', '2001-03-07 13:00+00', '2001-03-07 10:00+00', '2001-03-07 11:35+00'),
+  (2,  9000, 2, 'TRUCK',  77, 2,    11, 13, '2001-03-07 14:00+00', '2001-03-07 16:00+00', '2001-03-07 12:05+00', '2001-03-07 20:16+00'),   -- left early, arrived four hours late
+  (3,  9200, 1, 'GROUND', 78, null, 12, 13, '2001-03-12 13:00+00', '2001-03-14 13:00+00', '2001-03-12 13:10+00', '2001-03-14 10:00+00'),
+  (4,  1146, 1, 'AIR',    79, null, 14, 11, '2001-03-19 16:00+00', '2001-03-20 12:00+00', '2001-03-19 16:20+00', '2001-03-20 09:30+00'),
+  (5,  9002, 1, 'TRUCK',  77, 1,    12, 11, null,                  null,                  '2001-03-07 10:00+00', '2001-03-07 11:35+00'),   -- Table 5.11: on run 1 with 9000's first leg, one trip (point 37)
+  (6,  9400, 1, 'AIR',    78, null, 12, 13, '2001-03-23 08:00+00', '2001-03-24 12:00+00', null,                  null),                    -- ours from here. DATA ERROR: Very Reliable Parcel Service only offers ground (caught by a query)
+  (7,  9500, 1, 'TRUCK',  77, 3,    12, 11, '2001-03-28 10:00+00', '2001-03-28 11:40+00', null,                  null),
+  (8,  9500, 2, 'TRUCK',  77, 4,    12, 13, '2001-03-28 13:00+00', '2001-03-28 21:00+00', null,                  null),                    -- DATA ERROR: starts at ABC Subsidiary, though leg 1 ended at ABC Corporation (caught by a query)
+  (9,  1149, 1, 'AIR',    79, 5,    14, 11, '2001-03-25 16:00+00', '2001-03-26 12:00+00', null,                  null),                    -- on run 5, the dock conveyor's
+  (10, 3485, 1, 'TRUCK',  77, 6,    11, 12, '2001-06-23 08:00+00', '2001-06-23 10:00+00', '2001-06-23 08:00+00', '2001-06-23 09:40+00'),   -- on run 6, the backwards mileage
+  (11, 9600, 1, 'GROUND', 78, null, 13, 12, '2001-03-16 09:00+00', '2001-03-19 09:00+00', null,                  null),
+  (12, 9600, 1, 'GROUND', 78, null, 13, 12, '2001-03-16 09:00+00', '2001-03-19 09:00+00', null,                  null);                    -- DATA ERROR: leg 1 twice (caught by a query)
 
 select setval(pg_get_serial_sequence('shipment_route_segment', 'shipment_route_segment_id'), (select max(shipment_route_segment_id) from shipment_route_segment));

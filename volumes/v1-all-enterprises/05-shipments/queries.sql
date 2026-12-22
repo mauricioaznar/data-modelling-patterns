@@ -874,12 +874,13 @@ join party_display_name n    on n.party_id = pr.party_id
 where s.shipment_id in (9000, 9200, 1146)
 order by array_position(array[9000, 9200, 1146], s.shipment_id), s.segment_seq_id;
 
--- name: 5.7 — Vehicle data as Table 5.11 shows it: each leg's truck, actual times, mileage and fuel
-select s.shipment_id, m.description as method, fa.name as vehicle,
-       s.actual_start_datetime, s.actual_arrival_datetime, s.start_mileage, s.end_mileage, s.fuel_used
+-- name: 5.7 — Vehicle data as Table 5.11 shows it: each leg's truck, actual times, mileage and fuel, through its run
+select s.shipment_id, m.description as method, fa.name as vehicle, s.vehicle_run_id as run,
+       s.actual_start_datetime, s.actual_arrival_datetime, r.start_mileage, r.end_mileage, r.fuel_used
 from shipment_route_segment s
 join shipment_method_type m on m.shipment_method_type_id = s.shipment_method_type_id
-join fixed_asset fa         on fa.fixed_asset_id = s.fixed_asset_id
+join vehicle_run r          on r.vehicle_run_id = s.vehicle_run_id
+join fixed_asset fa         on fa.fixed_asset_id = r.fixed_asset_id
 where s.shipment_id in (9000, 9002)
 order by s.shipment_id, s.segment_seq_id;
 
@@ -895,21 +896,22 @@ left join facility ff on ff.facility_id = s.from_facility_id
 left join facility tf on tf.facility_id = s.to_facility_id
 order by s.shipment_id, s.segment_seq_id, s.shipment_route_segment_id;
 
--- name: 5.7 — Fuel and miles per vehicle: summed per leg against summed per run (Table 5.11 repeats a shared run)
--- A run: one vehicle, one actual start (NOTES, point 37).
-with runs as (
-  select distinct fixed_asset_id, actual_start_datetime, start_mileage, end_mileage, fuel_used
-  from shipment_route_segment
-  where fixed_asset_id is not null and actual_start_datetime is not null
-)
-select fa.name as vehicle,
-       (select sum(s.fuel_used) from shipment_route_segment s where s.fixed_asset_id = fa.fixed_asset_id)                    as fuel_per_leg,
-       (select sum(r.fuel_used) from runs r where r.fixed_asset_id = fa.fixed_asset_id)                                      as fuel_per_run,
-       (select sum(s.end_mileage - s.start_mileage) from shipment_route_segment s where s.fixed_asset_id = fa.fixed_asset_id) as miles_per_leg,
-       (select sum(r.end_mileage - r.start_mileage) from runs r where r.fixed_asset_id = fa.fixed_asset_id)                  as miles_per_run,
-       (select string_agg(distinct s.shipment_id::text, ', ') from shipment_route_segment s where s.fixed_asset_id = fa.fixed_asset_id) as shipments
+-- name: 5.7 — Each run and the legs that rode on it (a shared trip is one run, point 37)
+select r.vehicle_run_id as run, fa.name as vehicle, r.start_datetime, r.end_mileage - r.start_mileage as miles, r.fuel_used,
+       string_agg(s.shipment_id || ' / leg ' || s.segment_seq_id, ', ' order by s.shipment_id, s.segment_seq_id) as legs
+from vehicle_run r
+join fixed_asset fa                  on fa.fixed_asset_id = r.fixed_asset_id
+left join shipment_route_segment s   on s.vehicle_run_id = r.vehicle_run_id
+group by r.vehicle_run_id, fa.name
+order by r.vehicle_run_id;
+
+-- name: 5.7 — Fuel and miles per vehicle: each run counted once, however many shipments rode on it
+select fa.name as vehicle, count(r.vehicle_run_id) as runs,
+       sum(r.end_mileage - r.start_mileage) as miles, sum(r.fuel_used) as fuel
 from fixed_asset fa
+left join vehicle_run r on r.fixed_asset_id = fa.fixed_asset_id
 where fa.fixed_asset_type_id = 'VEHICLE'
+group by fa.fixed_asset_id, fa.name
 order by fa.fixed_asset_id;
 
 -- name: 5.7 — Which carrier offers which method
@@ -931,20 +933,36 @@ where pr.role_type_id <> 'CARRIER'
                   where c.carrier_party_role_id = s.carrier_party_role_id
                     and c.shipment_method_type_id = s.shipment_method_type_id);
 
--- name: 5.7 — Data-quality check: legs shipped using a fixed asset that isn't a vehicle (should be empty)
-select s.shipment_id, s.segment_seq_id as segment, fa.name, fa.fixed_asset_type_id
-from shipment_route_segment s
-join fixed_asset fa on fa.fixed_asset_id = s.fixed_asset_id
+-- name: 5.7 — Data-quality check: runs on a fixed asset that isn't a vehicle, with the legs on them (should be empty)
+select r.vehicle_run_id as run, fa.name, fa.fixed_asset_type_id,
+       (select string_agg(s.shipment_id || ' / leg ' || s.segment_seq_id, ', ') from shipment_route_segment s where s.vehicle_run_id = r.vehicle_run_id) as legs
+from vehicle_run r
+join fixed_asset fa on fa.fixed_asset_id = r.fixed_asset_id
 where fa.fixed_asset_type_id <> 'VEHICLE';
 
--- name: 5.7 — Data-quality check: legs arriving before they start, or ending on a lower mileage (should be empty)
-select shipment_id, segment_seq_id as segment,
-       estimated_start_datetime, estimated_arrival_datetime, actual_start_datetime, actual_arrival_datetime,
-       start_mileage, end_mileage
+-- name: 5.7 — Data-quality check: legs arriving before they start, or runs ending on a lower mileage (should be empty)
+select 'leg' as kind, shipment_id || ' / leg ' || segment_seq_id as row_name,
+       coalesce(actual_start_datetime, estimated_start_datetime)::text as starts, coalesce(actual_arrival_datetime, estimated_arrival_datetime)::text as ends
 from shipment_route_segment
 where estimated_arrival_datetime < estimated_start_datetime
    or actual_arrival_datetime < actual_start_datetime
-   or end_mileage < start_mileage;
+union all
+select 'run', 'run ' || vehicle_run_id, start_mileage::text, end_mileage::text
+from vehicle_run
+where end_mileage < start_mileage;
+
+-- name: 5.7 — Data-quality check: the odometer doesn't chain, a run starting off the vehicle's last end mileage (should be empty)
+-- Higher is a gap (an unrecorded trip), lower an overlap (a trip recorded twice). Runs only planned are skipped.
+with ordered as (
+  select r.*, lag(r.end_mileage) over (partition by r.fixed_asset_id order by r.start_datetime) as previous_end
+  from vehicle_run r
+  where r.start_datetime is not null and r.start_mileage is not null
+)
+select o.vehicle_run_id as run, fa.name as vehicle, o.previous_end, o.start_mileage,
+       case when o.start_mileage > o.previous_end then 'gap' else 'overlap' end as problem
+from ordered o
+join fixed_asset fa on fa.fixed_asset_id = o.fixed_asset_id
+where o.start_mileage <> o.previous_end;
 
 -- name: 5.7 — Data-quality check: legs starting somewhere other than where the shipment's previous leg ended (should be empty)
 select b.shipment_id, b.segment_seq_id as segment, a.to_facility_id as previous_leg_ended_at, b.from_facility_id as starts_at
