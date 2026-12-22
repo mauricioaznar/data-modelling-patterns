@@ -178,7 +178,7 @@ call). All seven are in
 The keys are in [docs/keys/round-2026-12-22.md](docs/keys/round-2026-12-22.md): **don't open
 it before grading**. Grade, log and update the trackers, then tick here.
 
-- [ ] Q1 · Ch 5 · plan beside the facts (0) · the estimate stays; a second attempt is not a second shipment (Paraguas Llovizna)
+- [x] Q1 · Ch 5 · plan beside the facts (0) · the estimate stays; a second attempt is not a second shipment (Paraguas Llovizna)
 - [x] Q2 · Ch 5 · shipped features (2) · retest: two shipment lines with their colours, compared through the pair (Cunas Nido)
 - [x] Q3 · Ch 5 · the checks on a receipt (0) · a return is its own incoming shipment; why no foreign key does it (Maletas Trotamundos)
 - [x] Q4 · Ch 5 · a transfer is both, and the sheet plans (0, 0) · issuance and receipt; the gap kept (Aceitunas Morera)
