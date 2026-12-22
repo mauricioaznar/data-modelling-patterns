@@ -180,7 +180,7 @@ it before grading**. Grade, log and update the trackers, then tick here.
 
 - [ ] Q1 · Ch 5 · plan beside the facts (0) · the estimate stays; a second attempt is not a second shipment (Paraguas Llovizna)
 - [x] Q2 · Ch 5 · shipped features (2) · retest: two shipment lines with their colours, compared through the pair (Cunas Nido)
-- [ ] Q3 · Ch 5 · the checks on a receipt (0) · a return is its own incoming shipment; why no foreign key does it (Maletas Trotamundos)
+- [x] Q3 · Ch 5 · the checks on a receipt (0) · a return is its own incoming shipment; why no foreign key does it (Maletas Trotamundos)
 - [ ] Q4 · Ch 5 · a transfer is both, and the sheet plans (0, 0) · issuance and receipt; the gap kept (Aceitunas Morera)
 - [ ] Q5 · Ch 5 · a paper names one thing (0) · its level and its leaf type (Hielos Tundra)
 - [ ] Q6 · Ch 5 · legs, and plan beside actual on them (0, 0) · a late leg, a shipment on time (Pianos Berlanga)
