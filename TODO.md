@@ -185,6 +185,7 @@ it before grading**. Grade, log and update the trackers, then tick here.
 - [ ] Q5 · Ch 5 · a paper names one thing (0) · its level and its leaf type (Hielos Tundra)
 - [ ] Q6 · Ch 5 · legs, and plan beside actual on them (0, 0) · a late leg, a shipment on time (Pianos Berlanga)
 - [ ] Q7 · Ch 5 · the truck's trip (0) · a shared trip counted once; the blank vehicle (Tejas Rubio)
+- [ ] After the round: refactor to the RUN table (the user's call, 2026-12-22, reversing point 37's "kept as drawn" of 2026-12-21). A run holds truck, start time, start and end mileage and fuel once; each leg references its run; per-truck totals sum runs; the odometer chains run to run. Update NOTES point 37, schema, seed, queries, doc entry, card 21 and Q7's key
 - [ ] Distinctions for the round (practice.md)
 
 ## Open decisions
