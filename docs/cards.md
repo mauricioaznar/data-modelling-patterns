@@ -888,6 +888,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   transfer with no issuance because the goods stay ours: they still leave one warehouse's
   stock. And the good wanted on the issuance: its stock already says it.
   Goods for our own office put on the customer's line: they leave the shelf, not on a truck.
+  A transfer written as one issuance, from the wrong stock, with no receipt at the other
+  end: it leaves one stock (an issuance) and reaches another (a receipt).
 - **D:** inventory_item (Ch 3) ← item_issuance → shipment_item (optional), → picklist_item
   (optional) → picklist; picklist_item → inventory_item; item_issuance ←
   item_issuance_role → party (Ch 2), → role type. Derived: a picklist's shipments, through
@@ -930,7 +932,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   two shipments on board, so count it once; or as a duplicate to delete: deleting it
   erases that shipment's journey. And two blank facilities read as a chain that holds:
   it's "can't tell". And a blank vehicle on a carrier's leg read as maybe-missing data:
-  the column is for our trucks, so the row is complete.
+  the column is for our trucks, so the row is complete. Every paper tied to the shipment:
+  the bill covers the load, the hazardous paper a line, the slip a box. And the legs
+  written with no carrier: each leg names who carried it, our own CARRIER role included.
 - **D:** document → document_type (→ its parent); shipping_document (is a document) →
   shipment | shipment_item | shipment_package; shipment ← shipment_route_segment →
   shipment_method_type, → party_role (Ch 2, CARRIER), → fixed_asset (Ch 8, VEHICLE), →
@@ -2659,6 +2663,39 @@ options; one that misses a fact goes to its submodel card instead.
   calling it missing.
 - **Mnemonic:** One blank waits for an answer; the other has no question.
 - **Trap:** "optional, so maybe missing data" for the carrier's leg (round 2026-12-22 Q7).
+
+### Distinction D41 · Reuse a row or make a new one? (V1 Ch 5)
+- **Cue:** "Two cases come back from a shop; jars move between our warehouses; a slip sits
+  in box 4; two shipments share one truck. Which rows already there take each fact?"
+- **Test:** Did this happen to that row, at that level, in that direction?
+- **Answer:**
+  - A return is its own incoming shipment, its line in response to the original line;
+    the outgoing shipment's box never takes the receipt.
+  - A transfer is an issuance from the stock it leaves and a receipt into the one it
+    reaches: two rows, two stocks.
+  - A paper ties to the level it covers: shipment, line or box, one of them.
+  - A shared trip still gives each shipment its own leg; the trip's numbers live once,
+    on the run.
+- **Sides:** Reusing a row saves typing and loses the fact: its date, direction or reach.
+- **Mnemonic:** A new fact gets a new row where it happened.
+- **Trap:** the count on shipment 55's box, one issuance from Sevilla's stock, every paper
+  on shipment 90, the shared leg read as a duplicate (round 2026-12-22 Q3, Q4, Q5, Q7).
+
+### Distinction D42 · Late leg or late shipment? (V1 Ch 5)
+- **Cue:** "Leg 1 arrives an hour late; the shipment reaches the depot 20 minutes early.
+  Was the shipment late?"
+- **Test:** Whose plan is the actual compared against: the leg's or the shipment's?
+- **Answer:**
+  - A leg compares its own estimated and actual start and arrival.
+  - The shipment compares its estimated arrival with its DELIVERED status date.
+  - Slack between legs can absorb a leg's delay, and an early leg can't save a late
+    delivery: read them apart, never infer one from the other.
+- **Sides:** Leg times tell where it slipped; the shipment's tell whether the customer
+  felt it.
+- **Mnemonic:** A late leg is news for the carrier; a late shipment is news for the
+  customer.
+- **Trap:** leg 1's actuals left blank, so only the shipment's early arrival was seen
+  (round 2026-12-22 Q6).
 
 ---
 
