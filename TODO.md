@@ -170,24 +170,6 @@ chapters. Vol 2's industry types are extra documentation on top.
 
 - [ ] Add chapter list once started
 
-## Question round 2026-12-22 (short)
-
-Scope: shipments only (Ch 5, all five submodels), seven gaps, no maintenance (the user's
-call). All seven are in
-[docs/round-2026-12-22.md](docs/round-2026-12-22.md), short versions first, with no keys.
-The keys are in [docs/keys/round-2026-12-22.md](docs/keys/round-2026-12-22.md): **don't open
-it before grading**. Grade, log and update the trackers, then tick here.
-
-- [x] Q1 · Ch 5 · plan beside the facts (0) · the estimate stays; a second attempt is not a second shipment (Paraguas Llovizna)
-- [x] Q2 · Ch 5 · shipped features (2) · retest: two shipment lines with their colours, compared through the pair (Cunas Nido)
-- [x] Q3 · Ch 5 · the checks on a receipt (0) · a return is its own incoming shipment; why no foreign key does it (Maletas Trotamundos)
-- [x] Q4 · Ch 5 · a transfer is both, and the sheet plans (0, 0) · issuance and receipt; the gap kept (Aceitunas Morera)
-- [x] Q5 · Ch 5 · a paper names one thing (0) · its level and its leaf type (Hielos Tundra)
-- [x] Q6 · Ch 5 · legs, and plan beside actual on them (0, 0) · a late leg, a shipment on time (Pianos Berlanga)
-- [x] Q7 · Ch 5 · the truck's trip (0) · a shared trip counted once; the blank vehicle (Tejas Rubio)
-- [ ] After the round: refactor to the RUN table (the user's call, 2026-12-22, reversing point 37's "kept as drawn" of 2026-12-21). A run holds truck, start time, start and end mileage and fuel once; each leg references its run; per-truck totals sum runs; the odometer chains run to run. Update NOTES point 37, schema, seed, queries, doc entry, card 21 and Q7's key
-- [ ] Distinctions for the round (practice.md)
-
 ## Open decisions
 
 - [ ] Should Vol 3 extend Vol 1's tables (current loader behaviour) or load into a clean slate?

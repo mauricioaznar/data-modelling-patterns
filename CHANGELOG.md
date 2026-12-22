@@ -6,6 +6,14 @@ and any decisions made.
 ## 2026-12-22
 
 **Built**
+- Round 2026-12-22 graded and closed: Q1 0 → 3, Q2 2 → 4, Q3 0 → 1, Q4 0 → 1 and 0 → 3,
+  Q5 0 → 1, Q6 0 → 3 and 0 → 2, Q7 0 → 2. Distinctions D40 (unknown or doesn't apply),
+  D41 (reuse a row or make a new one), D42 (late leg or late shipment); Traps of cards 20
+  and 21 extended.
+- Ch 5 point 37 changed: `vehicle_run` holds a trip's vehicle, start, mileage and fuel once;
+  legs point at their run. New checks: a run's asset is a vehicle, mileage forward per run,
+  the odometer chains run to run (seed: Truck #25's gap, run 7's overlap). NOTES, diagram,
+  doc entry and Q7's key updated; card 21 redone around the run.
 - Question round 2026-12-22 (short): seven shipment questions (Ch 5, all five submodels),
   wording in docs/round-2026-12-22.md, keys in docs/keys/, the order in TODO.
 - A Ch 6 round, one question per submodel, written by mistake for Ch 5 and parked until the
@@ -13,9 +21,11 @@ and any decisions made.
 
 **Decisions**
 - Ch 5 only and no maintenance (the user's call).
+- The RUN table over the book's mileage on each leg (the user's call, reversing point 37's
+  "kept as drawn" of 2026-12-21).
 
 **Next**
-- Answer and grade the round.
+- The next round: Ch 5's gaps at 1 (receipt checks, transfers, one paper one thing) first.
 - The Ch 5 architecture: its doc entry and card, the four pattern cards, then the chapter's
   overview closes.
 
