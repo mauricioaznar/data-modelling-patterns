@@ -1727,6 +1727,8 @@ the literal drawing.
     requirement, so a part may be owned by someone other than its parent's owner. B (whose need
     it is, the same down the tree, with another role for whoever fills it) would win if
     requirements were reported by the needing party. Seed and SQL unchanged, no card fix.
+    **Renamed (2026-12-23):** the type is RESPONSIBLE_FOR, Ch 6's name for the same role (Ch 6,
+    point 14); its CREATED_FOR now says whose need it is (B).
 21. **4.10, Table 4.12's dates and types:** 23498 read as January 12, 2002; as printed, it
     predates both requirements it carries and gives thirteen months to answer. 38967 read as
     an RFP, as Table 4.12 has it (Table 4.13 says RFQ).
@@ -2238,8 +2240,9 @@ the literal drawing.
   the identifier. A data-quality query checks the group (seed: an order status on the
   dock-door repair).
 - **`requirement_role_type` is a lookup of its own,** the fourth role-type table (point 5):
-  owner, requester, approver. `requirement_role` is dated (exclusive thru date). Two owners
-  at once is a data-quality query (seed: Contoso's copier also owned by Ben).
+  responsible for (the book's owner, renamed at Ch 6's point 14), requester, approver.
+  `requirement_role` is dated (exclusive thru date). Two responsible parties at once is a
+  data-quality query (seed: Contoso's copier also owned by Ben).
 - **`order_requirement_commitment`:** a surrogate key, the order item, the requirement and a
   mandatory positive quantity. Commitments beyond the requirement's quantity are a
   data-quality query (seed: 13480's pens committing 40 more to ACME's 40 blue pens). Which

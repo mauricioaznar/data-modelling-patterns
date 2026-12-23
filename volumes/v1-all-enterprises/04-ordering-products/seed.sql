@@ -674,7 +674,7 @@ insert into status_type (status_type_id, parent_type_id, description) values
   ('REQUIREMENT_CANCELLED', 'REQUIREMENT_STATUS', 'Cancelled');
 
 insert into requirement_role_type (requirement_role_type_id, description) values
-  ('OWNER',     'Owner: answers for the requirement'),
+  ('RESPONSIBLE_FOR', 'Answers for the requirement'),   -- the book's owner (Table 4.11), renamed at Ch 6's point 14
   ('REQUESTER', 'Asked for it'),
   ('APPROVER',  'Approved it');
 
@@ -739,24 +739,24 @@ insert into requirement_status (requirement_id, status_type_id, status_date) val
 -- Parties (Ch 2): 2 Ben, 3 Chloe, 4 Northwind, 5 Contoso, 12 ABC Corporation,
 -- 13 ABC Subsidiary, 16 ACME.
 insert into requirement_role (requirement_id, party_id, requirement_role_type_id, from_date, thru_date) values
-  (24905, 12, 'OWNER',     '2001-04-13', null),   -- Table 4.11's owners
-  (43005, 13, 'OWNER',     '2001-05-16', null),
-  (43006, 13, 'OWNER',     '2001-05-16', null),
-  (43007, 13, 'OWNER',     '2001-05-16', null),
-  (30003, 16, 'OWNER',     '2001-05-15', null),
-  (30004, 13, 'OWNER',     '2001-05-16', null),
-  (30005, 13, 'OWNER',     '2001-05-16', null),
-  (30006, 13, 'OWNER',     '2001-05-16', null),
-  (30007, 13, 'OWNER',     '2001-05-16', null),
-  (34988, 12, 'OWNER',     '2001-06-20', null),
+  (24905, 12, 'RESPONSIBLE_FOR', '2001-04-13', null),   -- Table 4.11's owners
+  (43005, 13, 'RESPONSIBLE_FOR', '2001-05-16', null),
+  (43006, 13, 'RESPONSIBLE_FOR', '2001-05-16', null),
+  (43007, 13, 'RESPONSIBLE_FOR', '2001-05-16', null),
+  (30003, 16, 'RESPONSIBLE_FOR', '2001-05-15', null),
+  (30004, 13, 'RESPONSIBLE_FOR', '2001-05-16', null),
+  (30005, 13, 'RESPONSIBLE_FOR', '2001-05-16', null),
+  (30006, 13, 'RESPONSIBLE_FOR', '2001-05-16', null),
+  (30007, 13, 'RESPONSIBLE_FOR', '2001-05-16', null),
+  (34988, 12, 'RESPONSIBLE_FOR', '2001-06-20', null),
   (43005, 12, 'APPROVER',  '2001-05-20', null),   -- ours from here
-  (50001, 4,  'OWNER',     '2025-01-10', null),
+  (50001, 4,  'RESPONSIBLE_FOR', '2025-01-10', null),
   (50001, 3,  'REQUESTER', '2025-01-10', null),
-  (50002, 5,  'OWNER',     '2025-01-28', null),
+  (50002, 5,  'RESPONSIBLE_FOR', '2025-01-28', null),
   (50002, 2,  'REQUESTER', '2025-01-28', null),   -- Ben asks for it
-  (50003, 4,  'OWNER',     '2025-03-01', null),
-  (50004, 5,  'OWNER',     '2025-03-01', null),
-  (50002, 2,  'OWNER',     '2025-02-01', null);   -- DATA ERROR: a second owner while Contoso still owns it (caught by a query)
+  (50003, 4,  'RESPONSIBLE_FOR', '2025-03-01', null),
+  (50004, 5,  'RESPONSIBLE_FOR', '2025-03-01', null),
+  (50002, 2,  'RESPONSIBLE_FOR', '2025-02-01', null);   -- DATA ERROR: a second owner while Contoso still owns it (caught by a query)
 
 -- Order items: 1-3 12560's paper, pens and diskettes; 27-28 A2395's cleaning
 -- and kit; 16 12564's 500 reams; 4 12561's copier; 29 13480's 200 pens.

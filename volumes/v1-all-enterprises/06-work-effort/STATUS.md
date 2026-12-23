@@ -11,7 +11,7 @@ Architecture figure: 6.13
 ## Submodels
 | # | Submodel | Figs | Doc draft | Overview | Practice | Doc done |
 |---|---|---|---|---|---|---|
-| 1 | Work requirements and roles | 6.1–6.2 | 2026-10-19 | | | |
+| 1 | Work requirements and roles | 6.1–6.2 | 2026-10-19 | 2026-12-23 | | |
 | 2 | Work effort generation | 6.3a | 2026-10-19 | | | |
 | 3 | Work effort breakdown | 6.4 | 2026-10-19 | | | |
 | 4 | Work effort assignments and time | 6.5–6.6 | 2026-10-19 | | | |

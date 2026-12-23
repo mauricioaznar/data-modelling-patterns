@@ -69,11 +69,12 @@ from requirement r
 left join work_requirement w on w.requirement_id = r.requirement_id
 where (r.requirement_kind = 'WORK') <> (w.requirement_id is not null);
 
--- name: 6.1 — Data-quality check: maintenance or repair needs that name no machine (should be empty; Ch 4's "Repair 14 PCs" shows why: NOTES, point 13)
+-- name: 6.1 — Data-quality check: maintenance or repair needs that name no machine and aren't split into parts (should be empty; Ch 4's "Repair 14 PCs" shows why: NOTES, point 13)
 select r.requirement_id, r.description, r.requirement_type_id
 from requirement r
 join work_requirement w on w.requirement_id = r.requirement_id
-where r.requirement_type_id in ('MAINTENANCE', 'REPAIR') and w.fixed_asset_id is null;
+where r.requirement_type_id in ('MAINTENANCE', 'REPAIR') and w.fixed_asset_id is null
+  and not exists (select 1 from requirement part where part.part_of_requirement_id = r.requirement_id);
 
 -- name: 6.1 — Data-quality check: production-run needs missing the product or the quantity (should be empty)
 select r.requirement_id, r.description, w.product_id, r.quantity
@@ -106,12 +107,12 @@ join party_display_name n on n.party_id = ro.party_id
 where ro.requirement_id = 50985 and ro.requirement_role_type_id = 'RESPONSIBLE_FOR'
   and ro.from_date <= date '2001-01-10' and (ro.thru_date is null or ro.thru_date > date '2001-01-10');
 
--- name: 6.2 — Each work requirement's people today: whose need, who keyed it, who answers for it, who authorised it
+-- name: 6.2 — Each work requirement's people today: whose need, who keyed it, who answers for it, who approved it
 select r.requirement_id, r.description,
        string_agg(distinct case when ro.requirement_role_type_id = 'CREATED_FOR'     then n.name end, ', ') as created_for,
        string_agg(distinct case when ro.requirement_role_type_id = 'CREATED_BY'      then n.name end, ', ') as created_by,
        string_agg(distinct case when ro.requirement_role_type_id = 'RESPONSIBLE_FOR' then n.name end, ', ') as responsible,
-       string_agg(distinct case when ro.requirement_role_type_id = 'AUTHORIZED_BY'   then n.name end, ', ') as authorized_by
+       string_agg(distinct case when ro.requirement_role_type_id = 'APPROVER'        then n.name end, ', ') as approved_by
 from requirement r
 join requirement_role ro  on ro.requirement_id = r.requirement_id
                          and ro.from_date <= current_date and (ro.thru_date is null or ro.thru_date > current_date)
@@ -134,14 +135,8 @@ from requirement_role
 group by requirement_id, party_id, requirement_role_type_id, from_date
 having count(*) > 1;
 
--- name: 6.2 — Data-quality check: two responsible parties at once on one requirement (should be empty)
-select a.requirement_id, a.party_id as one, b.party_id as other,
-       greatest(a.from_date, b.from_date) as overlap_from
-from requirement_role a
-join requirement_role b on b.requirement_id = a.requirement_id
-                       and b.requirement_role_id > a.requirement_role_id
-where a.requirement_role_type_id = 'RESPONSIBLE_FOR' and b.requirement_role_type_id = 'RESPONSIBLE_FOR'
-  and a.from_date < coalesce(b.thru_date, 'infinity') and b.from_date < coalesce(a.thru_date, 'infinity');
+-- Two responsible parties at once is Ch 4's check (4.9), over every requirement:
+-- it catches Sam Bossman's period inside Dick Jones's.
 
 -- ============================================================
 -- Fig 6.3a — Work effort generation

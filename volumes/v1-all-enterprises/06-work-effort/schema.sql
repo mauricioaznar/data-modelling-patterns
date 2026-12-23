@@ -58,7 +58,8 @@ create table work_requirement (
 -- Ch 4's REQUIREMENT ROLE, redrawn with a comment. The book's identifier
 -- (requirement, party, role type, from date) is a data-quality query beside
 -- the surrogate key; so is one responsible party at a time (our reading of
--- Table 6.3). The new role types are rows of Ch 4's requirement_role_type.
+-- Table 6.3), Ch 4's check. The new role types are rows of Ch 4's
+-- requirement_role_type.
 alter table requirement_role
   add column comment text;
 

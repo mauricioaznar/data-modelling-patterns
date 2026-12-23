@@ -14,14 +14,23 @@ and any decisions made.
   (planned to leave or already gone) and D48 (a return or its replacement); Traps of D41, D43
   and cards 17 and 18 extended; Anki export regenerated, re-import it.
 - Ch 6 overview started: reading doc for card 22, work requirements and roles (https://claude.ai/artifact/5Jzw83eNm4Fe4idiPnEeUb),
-  with its PDF in docs/reading/.
+  with its PDF in docs/reading/ (written before the points were settled).
+- Card 22's overview closed: seven points settled, seed, queries, NOTES and doc entry
+  refactored, card 22 redone and moved to Settled, five tracker rows at 0. Cards 13 and D29
+  renamed with it; Anki export regenerated, re-import it.
 
 **Decisions**
 - Ch 5 only and no maintenance (the user's call). Submodel 5 sits out, graded twice the day
   before.
+- Ch 6 points 1, 2, 4 and 5 kept. 3 changed: the plan is for 2002, not the printed 2001.
+  13 kept, one machine per need, and the no-machine check skips a need split into parts
+  (seed: the two trucks). 14 changed: OWNER and RESPONSIBLE_FOR merge into
+  RESPONSIBLE_FOR, AUTHORIZED_BY into Ch 4's APPROVER, five role types left; the
+  one-responsible check lives in Ch 4.
+- Card 22 settled without the concepts walk-through (the user's call).
 
 **Next**
-- Card 22's seven points (1–5, 13, 14), starting from the user's calls in the reading doc.
+- Which of card 22's type names count in grading; then the reading doc for card 23.
 - The next round: the checks on a receipt and what was counted are the lowest rows (2).
 
 ## 2026-12-22

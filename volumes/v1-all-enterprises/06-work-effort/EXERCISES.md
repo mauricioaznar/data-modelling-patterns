@@ -27,7 +27,12 @@ it's understood.
 
 | Concept | Fig | Tables | Level | Next | Evidence |
 |---|---|---|---|---|---|
-|  |  |  | 0 | — |  |
+| **Submodel 1: work requirements and roles** (practice started 2026-12-23, after its overview) | | | | | |
+| A need for work is not the job that fills it: a subtype of Ch 4's requirement that can exist before any work starts | 6.1 | `work_requirement`, Ch 4's `requirement` (read) | 0 | — | |
+| The requirement type is a tree under two groups; it must agree with the kind, may stay blank for goods, never for work | 6.1 (points 1, 2) | `requirement_type` | 0 | — | |
+| The type picks one target: product, machine or deliverable, optional lines with the rule in a check; a project hands over a deliverable | 6.1 (points 3, 5) | `work_requirement`, `deliverable`, `deliverable_type` | 0 | — | |
+| One machine per need: several machines are child needs, the parent blank on purpose; the machine is a fixed asset | 6.1 (point 13) | `work_requirement`, `fixed_asset` | 0 | — | |
+| Dated roles: who answers for it, approved, asked, whose need, who typed it in; one responsible at a time, a stand-in as a new row | 6.2 (points 4, 14) | `requirement_role`, `requirement_role_type` | 0 | — | |
 
 ### Open threads
 -

@@ -35,7 +35,7 @@ insert into deliverable_type (deliverable_type_id, description) values
   ('PLAN',              'Plan');
 
 insert into deliverable (deliverable_id, deliverable_type_id, name, description) values
-  (1, 'PLAN', '2001 Sales/Marketing Plan', null);   -- as printed in Table 6.2 (NOTES, point 3)
+  (1, 'PLAN', '2002 Sales/Marketing Plan', null);   -- Table 6.2 prints 2001 (NOTES, point 3)
 
 select setval(pg_get_serial_sequence('deliverable', 'deliverable_id'), (select max(deliverable_id) from deliverable));
 
@@ -95,6 +95,19 @@ insert into work_requirement (requirement_id, product_id, fixed_asset_id, delive
 insert into product_requirement (requirement_id, product_id) values
   (70504, null);
 
+-- Ours, no mistake: one need for two trucks, split into a child per truck
+-- (NOTES, point 13). The parent names no machine on purpose.
+insert into requirement (requirement_id, requirement_origin, requirement_kind, requirement_type_id, description,
+                         requirement_creation_date, required_by_date, quantity, part_of_requirement_id) values
+  (70507, 'INTERNAL', 'WORK', 'REPAIR', 'Repair the two trucks', '2000-09-01', '2000-09-30', 2,    null),
+  (70508, 'INTERNAL', 'WORK', 'REPAIR', 'Repair Truck #1',       '2000-09-01', '2000-09-15', null, 70507),
+  (70509, 'INTERNAL', 'WORK', 'REPAIR', 'Repair Truck #25',      '2000-09-01', '2000-09-30', null, 70507);
+
+insert into work_requirement (requirement_id, product_id, fixed_asset_id, deliverable_id) values
+  (70507, null, null, null),
+  (70508, null, 1,    null),
+  (70509, null, 2,    null);
+
 -- ============================================================
 -- Fig 6.2 — Work requirement roles
 -- ============================================================
@@ -119,12 +132,11 @@ insert into person_name (party_id, person_name_type_id, from_date, thru_date, na
   (56, 'FIRST', '1995-01-01', null, 'Dick'),
   (56, 'LAST',  '1995-01-01', null, 'Jones');
 
--- Table 6.3's role types, beside Ch 4's OWNER, REQUESTER and APPROVER (NOTES, point 14).
+-- Table 6.3's role types that Ch 4 doesn't have: its RESPONSIBLE_FOR and APPROVER
+-- ("authorized by") are already there (NOTES, point 14).
 insert into requirement_role_type (requirement_role_type_id, description) values
   ('CREATED_FOR',     'Created for: whose need it is'),
-  ('CREATED_BY',      'Created by: who recorded it'),
-  ('RESPONSIBLE_FOR', 'Responsible for seeing it filled'),
-  ('AUTHORIZED_BY',   'Authorized it');
+  ('CREATED_BY',      'Created by: who recorded it');
 
 -- Table 6.3, thru dates +1 day (exclusive). Dick Jones's dates read as Dec 16,
 -- 2000 and John Smith's return as Feb 21, 2001 (NOTES, point 4). 60102's
@@ -133,7 +145,7 @@ insert into requirement_role (requirement_id, party_id, requirement_role_type_id
   (50985, 53, 'CREATED_FOR',     '2000-07-05', null,         null),
   (50985, 54, 'CREATED_BY',      '2000-07-05', null,         null),
   (50985, 54, 'RESPONSIBLE_FOR', '2000-07-05', '2000-12-16', null),
-  (50985, 55, 'AUTHORIZED_BY',   '2000-07-08', null,         null),
+  (50985, 55, 'APPROVER',        '2000-07-08', null,         null),
   (50985, 56, 'RESPONSIBLE_FOR', '2000-12-16', '2001-02-21', 'Covers while John Smith is on leave'),   -- the comment is ours
   (50985, 54, 'RESPONSIBLE_FOR', '2001-02-21', null,         null),
   (60102, 55, 'CREATED_FOR',     '2000-06-10', null,         null),

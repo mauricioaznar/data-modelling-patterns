@@ -583,7 +583,7 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **Hook:** a shopping list in pencil
 - **Mantra:** A need answers the big 7: whose, what, where, whens, why, how many,
   and the budget. It wants features, must or nice, not a product; people hold it through
-  dated roles, **ORA** (Owner, Requester, Approver), and it moves through dated statuses; order lines commit
+  dated roles, **RAR** (Responsible, Approver, Requester), and it moves through dated statuses; order lines commit
   up to what's left.
 
 <details><summary>Key</summary>
@@ -595,14 +595,14 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   independent sets; part of another requirement; needed at a facility) ·
   `product_requirement` (an optional product) + `desired_feature` (a Ch 3 feature, must-have
   or optional) · `order_requirement_commitment` (an order line committed to a need, with a
-  quantity) · `requirement_role` + type (owner, requester, approver; dated) ·
+  quantity) · `requirement_role` + type (RESPONSIBLE_FOR, APPROVER, REQUESTER; dated) ·
   `requirement_status` (REQUIREMENT_STATUS group in Ch 2's `status_type`, dated).
 - **W:** jumping straight to a draft order loses the need itself (by when, for how much,
   why, who asked). One need often takes several orders, and a need is described before any
   product is chosen.
 - **T:** the place and the people as columns on the need (2026-11-13: the Laredo hotel and
   Congresos Mar as "party"; 11-14: Dr. Sanz and Residencia Olmo left out): the place is
-  `facility_id`, the people requirement role rows (OWNER, REQUESTER). The one-column design
+  `facility_id`, the people requirement role rows (RESPONSIBLE_FOR, REQUESTER). The one-column design
   pictured as a column per pair: it is one column with a value per pair (CUSTOMER_PRODUCT),
   so "every customer need" lists values, and a new kind edits every such filter. A line's
   whole 100 committed where only 80 of the need was left: commit up to what's left. The
@@ -951,33 +951,38 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 ---
 
 ### Card 22 · V1 Ch 6 · Work requirements and roles (Figs 6.1–6.2)
-- **Cue:** "What work is needed, of which type, to make which product, fix which machine or hand over which deliverable; and who asked, for whom, who answers for it and when?"
-- **Hook:** a workshop job board: each card says "make 2,000 pens", "fix engraving machine
-  #12" or "write the 2002 plan", with a row of dated name tags pinned beneath it
-
-- **Mantra:** The need for work is typed; the type picks its target: product, machine or
-  deliverable. People pin on in dated roles.
+- **Cue:** "What work is needed, of which type, on which product, machine or deliverable; whose need is it, and who answers for it, since when?"
+- **Hook:** a job board, nobody on the job yet
+- **Mantra:** A need for work, not the job. Its type picks one target: product, machine or
+  deliverable; many machines, many child needs. People hold it in dated roles, **RAR**
+  (Responsible, Approver, Requester) plus created for and created by; one responsible at a
+  time.
 
 <details><summary>Key</summary>
 
-- **S:** `requirement_type` (a hierarchy: PRODUCT_REQUIREMENT and WORK_REQUIREMENT over
-  PRODUCTION_RUN, INTERNAL_PROJECT, MAINTENANCE, REPAIR) on Ch 4's `requirement` ·
-  `work_requirement` (a subtype table: an optional `product`, `fixed_asset` or
-  `deliverable`) · `deliverable` + type · `fixed_asset` gains acquired, last and next
-  service, capacity · Ch 4's `requirement_role` gains a comment, with CREATED_FOR,
-  CREATED_BY, RESPONSIBLE_FOR and AUTHORIZED_BY.
-- **W:** a `job` table with `product_id`, `machine_id`, `report_name` and
-  `responsible_party_id` columns: the need welded to the job that fills it, and only the
-  latest person responsible kept.
-- **T:** *(the naive-model trap until practice gives yours)* one fixed asset per need, so
-  "Repair 14 PCs" can't name its machines (split it into children); a type that says WORK
-  while the kind says PRODUCT.
-- **D:** requirement → requirement_type (→ parent); work_requirement (is a requirement) →
-  product (Ch 3) | fixed_asset (Ch 5) | deliverable → deliverable_type (all optional);
-  requirement_role → requirement, → party (Ch 2), → requirement_role_type (Ch 4). Checks: a
-  leaf type; type agrees with kind; work requirements typed and with their row; maintenance
-  or repair names a machine; a production run names a product and a quantity; assets dated;
-  a role row once; one responsible at a time.
+- **S:** `work_requirement` (shares Ch 4's `requirement` key; an optional `product`,
+  `fixed_asset` or `deliverable`) · `requirement_type` (a tree: PRODUCT_REQUIREMENT, and
+  WORK_REQUIREMENT over PRODUCTION_RUN, INTERNAL_PROJECT, MAINTENANCE and REPAIR; blank is
+  fine for goods, never for work) · `deliverable` + type (what a project hands over: the 2002
+  plan) · `fixed_asset` (gains acquired, last and next service, capacity) ·
+  `requirement_role` (Ch 4's, dated, with a comment: RESPONSIBLE_FOR answers for it,
+  APPROVER gave the OK, REQUESTER asked, CREATED_FOR whose need, CREATED_BY typed it in).
+- **W:** one `job` table with `product_id`, `machine_id`, `report_name` and
+  `responsible_party_id`: the need welded to the job that fills it, so a need nobody has
+  started can't exist, and a stand-in for the responsible person overwrites them.
+- **T:** *(the naive-model trap until practice gives yours)* a second machine column, or a
+  list of machines, for "Repair 14 PCs": once they're known, one child need per PC, and the
+  parent's machine stays blank on purpose.
+  Yours: the need and the job swapped: `work_requirement` is the need, `work_effort` the job
+  that fills it. And the kind and type check taken for one on the job: it looks only at
+  `requirement`, a WORK kind with a type under WORK_REQUIREMENT.
+- **D:** requirement (Ch 4) → requirement_type (→ its parent); requirement → requirement
+  (part of); work_requirement (is a requirement) → product (Ch 3) | fixed_asset (Ch 5) |
+  deliverable → deliverable_type, all optional; requirement ← requirement_role → party
+  (Ch 2), → requirement_role_type (Ch 4). Checks: a leaf type that agrees with the kind;
+  work needs typed and with their row; maintenance or repair names a machine unless it's
+  split into parts; a production run names a product and a quantity; assets dated; a role
+  row once; one responsible at a time.
 </details>
 
 ---
@@ -2464,9 +2469,9 @@ options; one that misses a fact goes to its submodel card instead.
 - **Test:** Which document is the role on? The need (a requirement, before anyone is
   asked), or the request we send out to suppliers?
 - **Answer:**
-  - Dr León: REQUESTER (or OWNER) on the requirement, a `requirement_role` row.
+  - Dr León: REQUESTER (or RESPONSIBLE_FOR) on the requirement, a `requirement_role` row.
   - Ana: ORIGINATOR on the request, a `request_role` row.
-- **Sides:** A requirement role says who raised or answers for a need (REQUESTER, OWNER),
+- **Sides:** A requirement role says who raised or answers for a need (REQUESTER, RESPONSIBLE_FOR),
   dated. A request role says who sent the request out or handles it (ORIGINATOR,
   CONTACT). Two documents, two role sets; one person may hold both.
 - **Mnemonic:** The need has a requester, the request has an originator.

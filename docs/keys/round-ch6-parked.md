@@ -13,8 +13,8 @@ types, purposes, association types, effort role types, rate types. Statuses are 
 already. A shape error always fails.
 
 **Don't grade (open points in NOTES):** the level a production run is typed at (10, 15),
-requirement role names that overlap Ch 4's (OWNER for RESPONSIBLE_FOR, 14), maintenance
-against repair (9), the missing quantity on what was produced (38).
+an old requirement role name (OWNER for RESPONSIBLE_FOR, AUTHORIZED_BY for APPROVER: merged
+2026-12-23, 14), maintenance against repair (9), the missing quantity on what was produced (38).
 
 ## Tables the keys need
 
@@ -23,7 +23,7 @@ against repair (9), the missing quantity on what was produced (38).
 - `work_requirement` (shares the requirement's key): product_id, fixed_asset_id,
   deliverable_id, all optional.
 - `requirement_role`: requirement_id, party_id, requirement_role_type_id, from_date,
-  thru_date, comment. Types: CREATED_FOR, CREATED_BY, RESPONSIBLE_FOR, AUTHORIZED_BY.
+  thru_date, comment. Types: CREATED_FOR, CREATED_BY, RESPONSIBLE_FOR, REQUESTER, APPROVER.
 - `work_effort`: work_effort_type_id, work_effort_purpose_type_id, name, scheduled and actual
   dates, estimated and actual hours, facility_id, version_of_work_effort_id,
   repaired_fixed_asset_id.

@@ -897,14 +897,14 @@ where s.status_type_id = 'ORDER_BACKORDERED'
 -- Fig 4.9 — Requirements
 -- ============================================================
 
--- name: 4.9 — Every requirement, Table 4.11's first: owner on the creation date, parent, quantity, product and desired features
+-- name: 4.9 — Every requirement, Table 4.11's first: who answers for it (the book's owner) on the creation date, parent, quantity, product and desired features
 select r.requirement_id, r.requirement_creation_date as created,
        (select string_agg(n.name, ' + ')
         from requirement_role o
         join party_display_name n on n.party_id = o.party_id
-        where o.requirement_id = r.requirement_id and o.requirement_role_type_id = 'OWNER'
+        where o.requirement_id = r.requirement_id and o.requirement_role_type_id = 'RESPONSIBLE_FOR'
           and o.from_date <= r.requirement_creation_date
-          and (o.thru_date is null or o.thru_date > r.requirement_creation_date)) as owner,
+          and (o.thru_date is null or o.thru_date > r.requirement_creation_date)) as responsible,
        r.description, r.part_of_requirement_id as part_of, r.quantity, p.name as product,
        string_agg(f.description || coalesce(' ' || f.number_specified || ' ' || f.uom_id, '')
                   || case when d.optional_ind then ' (optional)' else '' end,
@@ -1024,14 +1024,14 @@ from requirement_status s
 join status_type t on t.status_type_id = s.status_type_id
 where t.parent_type_id is distinct from 'REQUIREMENT_STATUS';
 
--- name: 4.9 — Data-quality check: two owners of one requirement at the same time (should be empty)
-select a.requirement_id, na.name as owner, nb.name as other_owner, greatest(a.from_date, b.from_date) as overlap_from
+-- name: 4.9 — Data-quality check: two parties responsible for one requirement at the same time (should be empty; Ch 6's work requirements included)
+select a.requirement_id, na.name as responsible, nb.name as other_responsible, greatest(a.from_date, b.from_date) as overlap_from
 from requirement_role a
 join requirement_role b         on b.requirement_id = a.requirement_id
                                and b.requirement_role_id > a.requirement_role_id
 join party_display_name na      on na.party_id = a.party_id
 join party_display_name nb      on nb.party_id = b.party_id
-where a.requirement_role_type_id = 'OWNER' and b.requirement_role_type_id = 'OWNER'
+where a.requirement_role_type_id = 'RESPONSIBLE_FOR' and b.requirement_role_type_id = 'RESPONSIBLE_FOR'
   and a.from_date < coalesce(b.thru_date, 'infinity'::date)
   and b.from_date < coalesce(a.thru_date, 'infinity'::date);
 

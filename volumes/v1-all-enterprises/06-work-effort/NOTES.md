@@ -966,18 +966,49 @@ the literal drawing.
    4's requirements have none. Built nullable. Ch 4's three work requirements get a type in
    Ch 6's seed, and a check catches work requirements with none. Product requirements stay
    untyped until the overview says what their types would be.
+   - **Outcome (2026-12-23): kept, the type may be blank** (the user's call). The type earns
+     its place on work, where it says which target to expect; on goods the target is always
+     the product, so GOODS or SERVICE would only repeat it. The check on untyped work stays;
+     it catches a missing type afterwards, not on entry. Required for all wins when needs for
+     goods come in kinds that behave differently (a restock, a one-off that needs approval).
+     No SQL change. **Cards:** none.
 2. **6.1, REQUIREMENT TYPE beside the subtypes:** built as a hierarchy with
    PRODUCT_REQUIREMENT and WORK_REQUIREMENT as grouping rows, so the type also implies Ch
    4's `requirement_kind`. A check makes the two agree. Alternative: drop `requirement_kind`
    and keep only the type (one fact, one place).
+   - **Outcome (2026-12-23): kept, both with the check** (the user's call). With point 1's
+     blank types the kind can't always be worked out from the type (11 of 12 needs for goods
+     have none), so it's a fact of its own, and it says which subtype table holds the rest.
+     The check only catches a need that contradicts itself (70504: purchasing would buy the
+     ink, production would make it); it doesn't say which column is wrong. Dropping the kind
+     wins if every need must have a type. No SQL change.
+     Concepts cleared up: a work requirement is the need, a work effort the job that fills
+     it (a candidate Trap); the check reads `requirement` and its type only, never the
+     fulfillment; it's new here because the type is, Ch 4 had only the kind. **Cards:** 22
+     (Trap).
 3. **Tables 6.1–6.2, 2001 or 2002:** 60102 plans for 2002 in Tables 6.1 and 6.4, for 2001
    in Table 6.2, and its deliverable is the "2001 Sales/Marketing Plan". Seeded as printed:
    the description says 2002, the deliverable 2001.
+   - **Outcome (2026-12-23): changed, the plan is for 2002** (the user's call). The need and
+     its work effort both say 2002, and the team works on it from January to December 2001;
+     only Table 6.2 says 2001. The refactor renames deliverable 1 to "2002 Sales/Marketing
+     Plan" (seed, and Fig 6.1's design decisions). Left over: the need is due Dec 15, 2000,
+     a year before the work ends, kept as printed. As printed wins only if the rows must
+     match the book word for word. **Cards:** none.
 4. **Table 6.3, Dick Jones's dates:** a from of Dec 16, 2001 with a thru of Feb 20, 2001,
    then John Smith from Feb 21, 2000. Read as typos for Dec 16, 2000 and Feb 21, 2001, a
    clean hand-over.
+   - **Outcome (2026-12-23): kept, the corrected dates** (the user's call). Swapping the two
+     years fixes both rows at once and leaves no gap and no overlap. As printed, Dick's row
+     breaks the thru-after-from constraint and John's return overlaps his own first period.
+     No SQL change. **Cards:** none.
 5. **Table 6.3, roles before creation:** 60102's roles start Jun 10 and 15, 2000, four
    months before Table 6.1 creates it. Seeded as printed; a review query shows them.
+   - **Outcome (2026-12-23): kept, a review query** (the user's call). The dates can be true:
+     a need can exist, with people on it, before anyone records it (when it held against when
+     it was recorded). No single correction stands out, unlike point 4. An error wins if the
+     business says nobody works on a need before it's recorded. No SQL change. **Cards:**
+     none.
 6. **6.3a, purpose optional:** built nullable, because the efforts from Chs 2 and 4 and the
    marketing plan (39409) fit none of the four purposes. If the line is mandatory, the list
    needs a catch-all row.
@@ -1004,9 +1035,27 @@ the literal drawing.
     "Repair 15 PCs" (34988) can't name 14 machines. Typed REPAIR and left with no asset:
     the check lists them beside our own bad row. Splitting them into one child requirement
     per PC is the model's answer.
+    - **Outcome (2026-12-23): kept, one machine per need; the check changes** (the user's
+      call). Splitting is a convention the tables already allow: one need while only "14 are
+      broken" is known, then a child need per machine under it, each with its own dates,
+      people and job. The refactor makes the no-machine check skip a need that has children:
+      the parent's blank is on purpose, and today it stays flagged. The two PC repairs stay
+      unsplit, since the book never says which PCs. A link table (need to machine) wins when
+      the machines are always handled as one batch. Concept cleared up: the need names one
+      machine, a job can use many and fill many needs. **Cards:** 22 (Key's check).
 14. **Table 6.3, the role types:** created for, created by, responsible for, authorized by
     are added beside Ch 4's OWNER, REQUESTER and APPROVER, which overlap (APPROVER with
     authorized by, OWNER with responsible for). Merge at the overview?
+    - **Outcome (2026-12-23): changed, the doubles merge** (the user's call). Five role types
+      are left: RESPONSIBLE_FOR (was also OWNER, who answers for the need, Ch 4's point 20),
+      APPROVER (was also AUTHORIZED_BY), REQUESTER, CREATED_FOR and CREATED_BY. REQUESTER
+      stays apart from CREATED_FOR: Chloe asks for the paper, the need is Northwind's. Doubles
+      made "who answers for it?" look for two names, and neither one-at-a-time check saw an
+      OWNER beside a RESPONSIBLE_FOR. The refactor renames Ch 4's owner rows and its two
+      queries, drops AUTHORIZED_BY here, and leaves one one-at-a-time check; the names move
+      to the shared `role_type` table with Ch 4's point 5. Keeping all seven wins if an owner
+      and a responsible party are really two people. **Cards:** 22, and Ch 4's requirements
+      card if it names the owner.
 15. **Table 6.6, JOB:** 28045's subtype is "Job", not one of the five drawn. Built as a
     sixth level row, and every production run retyped JOB (this settles point 10 for runs).
 16. **Table 6.6, standard hours per effort:** the attribute is on WORK EFFORT TYPE, yet each
@@ -1111,7 +1160,7 @@ the literal drawing.
   check: a `work_requirement` row exactly when `requirement_kind` is WORK (Ch 4's check
   covered the product side).
 - **What each type needs** (data-quality queries): maintenance or repair names a fixed
-  asset (point 13), a production run names a product and a quantity.
+  asset unless it's split into parts (point 13), a production run names a product and a quantity.
 - **`deliverable`** and **`deliverable_type`**, as drawn.
 - **`fixed_asset`** gains `date_acquired`, `date_last_serviced`, `date_next_service` and
   `production_capacity`. `date_acquired` is drawn mandatory but stays nullable: Ch 5's three
@@ -1121,7 +1170,8 @@ the literal drawing.
   manufacturer whose demand it is: an internal organization, so the production runs are
   INTERNAL needs. 51245 and 51285 have no dates in the book; ours. Product 22, the engraved
   black pen with gold trim; fixed asset 5025, engraving machine #12; deliverable 1, the
-  "2001 Sales/Marketing Plan". Bad rows: 70501, a maintenance need naming no machine;
+  "2002 Sales/Marketing Plan" (Table 6.2 prints 2001, point 3); 70507, repair the two
+  trucks, split into a child per truck (point 13). Bad rows: 70501, a maintenance need naming no machine;
   70502, a production run with no product; 70503, a work requirement typed with the group
   row; 70504, a product requirement typed as a production run; 70505, a work requirement
   with no type; 70506, a work requirement with no `work_requirement` row. Fixed asset 3,
@@ -1131,10 +1181,12 @@ the literal drawing.
 ### Fig 6.2
 - **`requirement_role`** gains `comment`. The book's identifier (requirement, party, type,
   from date) stays a data-quality query beside the surrogate key.
-- **Role types:** CREATED_FOR, CREATED_BY, RESPONSIBLE_FOR, AUTHORIZED_BY added to Ch 4's
-  `requirement_role_type` (point 14).
+- **Role types:** CREATED_FOR and CREATED_BY added to Ch 4's `requirement_role_type`, which
+  already has RESPONSIBLE_FOR (its owner, renamed), APPROVER ("authorized by") and REQUESTER
+  (point 14).
 - **One responsible party at a time** (our reading of Table 6.3): overlapping
-  RESPONSIBLE_FOR periods on one requirement are a data-quality query.
+  RESPONSIBLE_FOR periods on one requirement are Ch 4's data-quality query (4.9), over goods
+  and work alike.
 - **Seed:** Table 6.3 with point 4's dates, thru dates +1 day (exclusive). John Smith (54),
   Sam Bossman (55) and Dick Jones (56), new people at ABC Manufacturing. Bad rows: Sam
   Bossman responsible for 50985 from Jan 15, 2001, inside Dick's period; and Table 6.3's
