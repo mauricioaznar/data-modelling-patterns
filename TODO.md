@@ -170,6 +170,22 @@ chapters. Vol 2's industry types are extra documentation on top.
 
 - [ ] Add chapter list once started
 
+## Question round 2026-12-23 (short)
+
+Scope: shipments only (Ch 5), seven gaps, no maintenance (the user's call). All seven are in
+[docs/round-2026-12-23.md](docs/round-2026-12-23.md), short versions first, with no keys. The
+keys are in [docs/keys/round-2026-12-23.md](docs/keys/round-2026-12-23.md): **don't open it
+before grading**. Grade, log and update the trackers, then tick here.
+
+- [ ] Q1 · Ch 5 · the shipment line (0) · the optional good; which types may answer which (Acuarios Coral)
+- [ ] Q2 · Ch 5 · a shipment is its own thing (2) · retest: one truck for two orders, and a truck with none (Botas Sendero)
+- [ ] Q3 · Ch 5 · its two ends (2), and the type is a direction (3) · retests: party and postal address; ours or not, from the roles (Cometas Alisio)
+- [ ] Q4 · Ch 5 · derived, not stored (3), and the checks on a pair (3) · retests: the sum; address, good and kind (Violines Cremona)
+- [ ] Q5 · Ch 5 · the checks on a receipt (2) · retest: the return written whole; what catches a wrong count (Tablas Marea)
+- [ ] Q6 · Ch 5 · what was counted (3), and what is still owed (3) · retests: who signed; the copied column drifts (Mochilas Cumbrera)
+- [ ] Q7 · Ch 5 · an issuance needs a stock (3), and on hand (3) · retests: the stock, not the good; the missing opening count (Cascos Halcón)
+- [ ] Distinctions for the round (practice.md)
+
 ## Open decisions
 
 - [ ] Should Vol 3 extend Vol 1's tables (current loader behaviour) or load into a clean slate?
