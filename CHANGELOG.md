@@ -13,12 +13,15 @@ and any decisions made.
 - Distinctions D45 (packed or counted), D46 (does this receipt settle an order line), D47
   (planned to leave or already gone) and D48 (a return or its replacement); Traps of D41, D43
   and cards 17 and 18 extended; Anki export regenerated, re-import it.
+- Ch 6 overview started: reading doc for card 22, work requirements and roles (https://claude.ai/artifact/5Jzw83eNm4Fe4idiPnEeUb),
+  with its PDF in docs/reading/.
 
 **Decisions**
 - Ch 5 only and no maintenance (the user's call). Submodel 5 sits out, graded twice the day
   before.
 
 **Next**
+- Card 22's seven points (1–5, 13, 14), starting from the user's calls in the reading doc.
 - The next round: the checks on a receipt and what was counted are the lowest rows (2).
 
 ## 2026-12-22
