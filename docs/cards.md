@@ -783,6 +783,7 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   yet, can't exist.
   Yours: a drop ship explained by "no facility of ours" (the ends are parties); and
   checking the flags without saying against what: each party's INTERNAL_ORGANIZATION role.
+  And one truck's cost given to "both orders": it goes once, on the shipment.
 - **D:** shipment → shipment_type (→ its group); shipment → party ×2 (sender, receiver;
   Ch 2), → postal_address ×2 (source, destination), → contact_mechanism (inquiry), →
   telecommunications_number (receiving); shipment ← shipment_item → good (Ch 3), →
@@ -814,7 +815,9 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **T:** *(the naive-model trap until practice gives yours)* linking ORDER to SHIPMENT: which
   line, and how much of it, is lost. And storing "shipped in full" instead of adding up the
   quantities.
-  Yours: the shipped colour written as a second shipment line, copying the order.
+  Yours: the shipped colour written as a second shipment line, copying the order. And a
+  supplier's delivery tied to a sales line because the shipment looked fine on its own:
+  check that the two fit together.
 - **D:** order_item (Ch 4) ← order_shipment → shipment_item (a quantity); shipment_item ←
   shipment_item_feature → product_feature (Ch 3); the order line's own features: its
   feature lines (ordered for). Checks: the same good; the line's ship-to is the shipment's
@@ -2683,7 +2686,9 @@ options; one that misses a fact goes to its submodel card instead.
 - **Mnemonic:** A new fact gets a new row where it happened.
 - **Trap:** the count on shipment 55's box, one issuance from Sevilla's stock, every paper
   on shipment 90, the shared leg read as a duplicate (round 2026-12-22 Q3, Q4, Q5, Q7); a
-  return with its box and receipt but no shipment, line or packing row (round 2026-12-22b Q1).
+  return with its box and receipt but no shipment, line or packing row (round 2026-12-22b Q1);
+  the old box called wrong for its contents, which fit: it's wrong because its shipment
+  ended at the shop.
 
 ### Distinction D42 · Late leg or late shipment? (V1 Ch 5)
 - **Cue:** "Leg 1 arrives an hour late; the shipment reaches the depot 20 minutes early.
@@ -2718,7 +2723,7 @@ options; one that misses a fact goes to its submodel card instead.
   customer's.
 - **Mnemonic:** The shipment says who and what address; the leg says which building.
 - **Trap:** "the to facility is required" once shipped, for the postal address (round
-  2026-12-22b Q6).
+  2026-12-22b Q6); the ends right, but the known facility left with no place at all.
 
 ### Distinction D44 · A copy or a fact of its own? (V1 Ch 5)
 - **Cue:** "One colleague writes the shipment on every paper, box slips included. Another
@@ -2734,6 +2739,64 @@ options; one that misses a fact goes to its submodel card instead.
 - **Mnemonic:** Always derivable, a copy; not always, a fact.
 - **Trap:** the statuses kept as "a separate fact", but "the leg already says so", with no
   reason why they're separate (round 2026-12-22b Q4).
+
+### Distinction D45 · Packed or counted? (V1 Ch 5)
+- **Cue:** "A shop sends 3 boards back in one box. We open it: 2 are fine, 1 is cracked. Which
+  row says 3, and which says 2 and 1?"
+- **Test:** Is it what the sender put in the box, or what we found when we opened it?
+- **Answer:**
+  - 3: a `packaging_content` row, today's box and the return's shipment line.
+  - 2 and 1: a `shipment_receipt` row on the same box, 2 accepted into a stock, 1 rejected
+    with a reason.
+- **Sides:** Packing ties a shipment line to a box and exists before anyone opens it. The
+  receipt is our count, with a time and who signed. Two rows, so they can disagree: 4 counted
+  against 3 packed is what the check looks for.
+- **Mnemonic:** Packed is their word; counted is ours.
+- **Trap:** accepted and rejected written on the packing row: nothing says how many were
+  packed, and the check has nothing to compare with.
+
+### Distinction D46 · Does this receipt settle an order line? (V1 Ch 5)
+- **Cue:** "Three boxes are opened: zips we bought on order 35, boards a shop sends back, and
+  crates from our other warehouse. Which receipts name an order line?"
+- **Test:** Did we order these goods from a supplier?
+- **Answer:**
+  - The zips: yes, order 35's line. What's still owed is ordered less accepted, so the
+    rejected ones are still owed.
+  - The boards: blank. A return settles nothing.
+  - The crates: blank. A transfer has no order behind it.
+- **Sides:** The receipt's order line says what we accepted for our own purchase. A client's
+  order never gets one: those goods go out, and `order_shipment` says what was sent for it.
+- **Mnemonic:** We bought it, it settles; it came back or moved over, blank.
+- **Trap:** the order line left blank for zips we had ordered, so what's still owed can't be
+  worked out; a client's order expected on a receipt.
+
+### Distinction D47 · Planned to leave or already gone? (V1 Ch 5)
+- **Cue:** "80 helmets came in. A picklist says take 25. An issuance says 40. How many should
+  be on the shelf?"
+- **Test:** Did someone take them, or were they only told to?
+- **Answer:**
+  - The picklist's 25: a plan. The shelf doesn't change.
+  - The issuance's 40: already gone. 80 - 40 = 40 on the shelf.
+- **Sides:** A picklist line asks for goods and never moves stock. An issuance is the taking
+  itself, whether or not the truck has left yet, so it always comes off the quantity on hand.
+- **Mnemonic:** The sheet asks; the issuance has taken.
+- **Trap:** 40 issued helmets added to the stock as "issued but not taken out yet".
+
+### Distinction D48 · A return or its replacement? (V1 Ch 5)
+- **Cue:** "A hotel sends a leaking aquarium back. We send a new one, and in the same truck
+  the hotel's own pump. What type is each shipment, and what does each line answer?"
+- **Test:** For the type: which way do the goods travel? For the line: which earlier line made
+  this one necessary?
+- **Answer:**
+  - The leaking aquarium: CUSTOMER_RETURN, the hotel to us. Its line answers the original
+    delivery's line.
+  - The new aquarium: CUSTOMER_SHIPMENT, us to the hotel. Its line answers the return's line.
+  - The pump: same shipment, a line of its own that answers nothing.
+- **Sides:** The type is only the direction. The reason lives on the line, in response to one
+  line or none, so one truck can carry a replacement and something unrelated.
+- **Mnemonic:** The truck says which way; the line says why.
+- **Trap:** the truck with the replacement typed CUSTOMER_RETURN; the pump also answering the
+  aquarium's return.
 
 ---
 

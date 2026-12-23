@@ -10,13 +10,16 @@ and any decisions made.
   docs/round-2026-12-23.md, keys in docs/keys/, the order in TODO.
 - All seven graded: Q1 0 → 3, Q2 2 → 3, Q3 2 → 3 and stays 3, Q4 3 → 4 (with Q6) and stays 3,
   Q5 stays 2, Q6 3 → 2 and stays 3, Q7 3 → 4 and stays 3.
+- Distinctions D45 (packed or counted), D46 (does this receipt settle an order line), D47
+  (planned to leave or already gone) and D48 (a return or its replacement); Traps of D41, D43
+  and cards 17 and 18 extended; Anki export regenerated, re-import it.
 
 **Decisions**
 - Ch 5 only and no maintenance (the user's call). Submodel 5 sits out, graded twice the day
   before.
 
 **Next**
-- The round's distinctions, then close and archive it.
+- The next round: the checks on a receipt and what was counted are the lowest rows (2).
 
 ## 2026-12-22
 
