@@ -180,10 +180,10 @@ before grading**. Grade, log and update the trackers, then tick here.
 - [x] Q1 · Ch 5 · the shipment line (0) → 3 · the optional good; which types may answer which (Acuarios Coral)
 - [x] Q2 · Ch 5 · a shipment is its own thing (2) → 3 · retest: one truck for two orders, and a truck with none (Botas Sendero)
 - [x] Q3 · Ch 5 · its two ends (2) → 3, and the type is a direction (3) → 3 · retests: party and postal address; ours or not, from the roles (Cometas Alisio)
-- [ ] Q4 · Ch 5 · derived, not stored (3), and the checks on a pair (3) · retests: the sum; address, good and kind (Violines Cremona)
-- [ ] Q5 · Ch 5 · the checks on a receipt (2) · retest: the return written whole; what catches a wrong count (Tablas Marea)
-- [ ] Q6 · Ch 5 · what was counted (3), and what is still owed (3) · retests: who signed; the copied column drifts (Mochilas Cumbrera)
-- [ ] Q7 · Ch 5 · an issuance needs a stock (3), and on hand (3) · retests: the stock, not the good; the missing opening count (Cascos Halcón)
+- [x] Q4 · Ch 5 · derived, not stored (3) → 4 (with Q6), and the checks on a pair (3) → 3 · retests: the sum; address, good and kind (Violines Cremona)
+- [x] Q5 · Ch 5 · the checks on a receipt (2) → 2 · retest: the return written whole; what catches a wrong count (Tablas Marea)
+- [x] Q6 · Ch 5 · what was counted (3) → 2, and what is still owed (3) → 3 · retests: who signed; the copied column drifts (Mochilas Cumbrera)
+- [x] Q7 · Ch 5 · an issuance needs a stock (3) → 4, and on hand (3) → 3 · retests: the stock, not the good; the missing opening count (Cascos Halcón)
 - [ ] Distinctions for the round (practice.md)
 
 ## Open decisions

@@ -65,6 +65,18 @@ Both trucks explained, the two missed on 2026-12-22, and the $90 on one order re
 ### 2026-12-23: round Q3, the two ends and the type, short (Cometas Alisio; key in docs/keys/round-2026-12-23.md)
 The shipment row right: parties, postal address, blank until past SCHEDULED, the query that flags it. Facility 2 left out, the second round running. (b) names the query and the roles against the flags, but never says which end fails. Ends 2 → 3, type stays 3.
 
+### 2026-12-23: round Q4, derived and the checks on a pair, short, cold (Violines Cremona; key in docs/keys/round-2026-12-23.md)
+The sum right, on the right line, with order 51's share left out. Address and good caught, and the foreign key's limit said. The purchase shipment was read on its own (goods coming in, fine) and not against the line it was tied to, a sale. "Delivered" used for shipped. Both stay 3; the first is settled with Q6, which tests its caching half.
+
+### 2026-12-23: round Q5, the checks on a receipt, short, a day after (Tablas Marea; key in docs/keys/round-2026-12-23.md)
+The return is its own shipment at last, third time asked. Left: the receipt's facts written on the packaging content row, so nothing says what was packed (the 4 against 3 check then has nothing to compare with); the return line answers nothing; the receipt on July's box explained by contents, though those agree, and not by where the box's shipment ended (said unprompted the day before). "The count" in (b) was vague and had to be cleared up. Stays 2.
+
+### 2026-12-23: round Q6, what was counted and what is still owed, short, cold (Mochilas Cumbrera; key in docs/keys/round-2026-12-23.md)
+Quantities, stock and reason right; roles, good and time missing again. The order line was left blank as on a return, though these zips were ordered, so 220 can't be worked out from the rows as written. The cost of the copy and when to allow it both right, which settles Q4's derived row. Counted 3 → 2, owed stays 3, derived 3 → 4.
+
+### 2026-12-23: round Q7, an issuance needs a stock, and on hand, short, cold (Cascos Halcón; key in docs/keys/round-2026-12-23.md)
+The issuance right: the stock, not the good, and both links blank. A header over it (issuance, then issuance item) isn't in the model. The check's formula right, then not followed: 80 + 40 - 10 = 110, the 40 read as issued but still on the shelf (that's a picklist line, not an issuance). The fixing row left out. Issuance 3 → 4, on hand stays 3.
+
 ## Warm walk-through (ungraded, cards 17–18, 2026-12-14)
 The user's call: a tracked questionnaire after the overview to speed comprehension. It
 doesn't count for the tracker; every row still starts at 0.

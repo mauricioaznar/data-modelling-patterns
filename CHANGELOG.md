@@ -8,13 +8,15 @@ and any decisions made.
 **Built**
 - Question round 2026-12-23 (short): seven shipment questions over eleven Ch 5 rows, wording in
   docs/round-2026-12-23.md, keys in docs/keys/, the order in TODO.
+- All seven graded: Q1 0 → 3, Q2 2 → 3, Q3 2 → 3 and stays 3, Q4 3 → 4 (with Q6) and stays 3,
+  Q5 stays 2, Q6 3 → 2 and stays 3, Q7 3 → 4 and stays 3.
 
 **Decisions**
 - Ch 5 only and no maintenance (the user's call). Submodel 5 sits out, graded twice the day
   before.
 
 **Next**
-- Q1–Q3 graded (0 → 3, 2 → 3, 2 → 3 and 3 → 3). Next Q4–Q7, then the distinctions.
+- The round's distinctions, then close and archive it.
 
 ## 2026-12-22
 
