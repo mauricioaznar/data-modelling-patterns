@@ -177,9 +177,9 @@ Scope: shipments only (Ch 5), seven gaps, no maintenance (the user's call). All 
 keys are in [docs/keys/round-2026-12-23.md](docs/keys/round-2026-12-23.md): **don't open it
 before grading**. Grade, log and update the trackers, then tick here.
 
-- [ ] Q1 · Ch 5 · the shipment line (0) · the optional good; which types may answer which (Acuarios Coral)
-- [ ] Q2 · Ch 5 · a shipment is its own thing (2) · retest: one truck for two orders, and a truck with none (Botas Sendero)
-- [ ] Q3 · Ch 5 · its two ends (2), and the type is a direction (3) · retests: party and postal address; ours or not, from the roles (Cometas Alisio)
+- [x] Q1 · Ch 5 · the shipment line (0) → 3 · the optional good; which types may answer which (Acuarios Coral)
+- [x] Q2 · Ch 5 · a shipment is its own thing (2) → 3 · retest: one truck for two orders, and a truck with none (Botas Sendero)
+- [x] Q3 · Ch 5 · its two ends (2) → 3, and the type is a direction (3) → 3 · retests: party and postal address; ours or not, from the roles (Cometas Alisio)
 - [ ] Q4 · Ch 5 · derived, not stored (3), and the checks on a pair (3) · retests: the sum; address, good and kind (Violines Cremona)
 - [ ] Q5 · Ch 5 · the checks on a receipt (2) · retest: the return written whole; what catches a wrong count (Tablas Marea)
 - [ ] Q6 · Ch 5 · what was counted (3), and what is still owed (3) · retests: who signed; the copied column drifts (Mochilas Cumbrera)

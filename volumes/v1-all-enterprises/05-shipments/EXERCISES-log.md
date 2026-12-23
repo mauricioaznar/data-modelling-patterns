@@ -56,6 +56,15 @@ Of the three trucks, only the split order was explained. Parties required and th
 ### 2026-12-22: round b Q7, the carrier and its methods, short, same day, scored as cold (Sartenes Forja; key in docs/keys/round-2026-12-22b.md)
 Role, the two method rows, the query and both causes with their fixes, all right. The pair table was called a subtype table, a loose term. 0 → 4.
 
+### 2026-12-23: round Q1, the shipment line, short, cold (Acuarios Coral; key in docs/keys/round-2026-12-23.md)
+Good or description right, and why a catch-all product is a trap explained unprompted. The type rule reasoned out (a return answers a customer delivery), but not as a stored rule with a query. Slips: the pump's line answers the aquarium's return; shipment 70, going out to the hotel, typed CUSTOMER_RETURN, which their own rule in (b) would reject; both lines numbered 1. The question never said how the pump reached us. 0 → 3.
+
+### 2026-12-23: round Q2, a shipment is its own thing, short, a day after (Botas Sendero; key in docs/keys/round-2026-12-23.md)
+Both trucks explained, the two missed on 2026-12-22, and the $90 on one order rejected for the right reason (the other looks free, someone has to remember). Left: asked where the $90 belongs, the answer was "both orders", not the shipment. Partly the question's fault: it said there was no shipment table and never asked what to add. 2 → 3.
+
+### 2026-12-23: round Q3, the two ends and the type, short (Cometas Alisio; key in docs/keys/round-2026-12-23.md)
+The shipment row right: parties, postal address, blank until past SCHEDULED, the query that flags it. Facility 2 left out, the second round running. (b) names the query and the roles against the flags, but never says which end fails. Ends 2 → 3, type stays 3.
+
 ## Warm walk-through (ungraded, cards 17–18, 2026-12-14)
 The user's call: a tracked questionnaire after the overview to speed comprehension. It
 doesn't count for the tracker; every row still starts at 0.
