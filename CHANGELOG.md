@@ -28,9 +28,11 @@ and any decisions made.
   RESPONSIBLE_FOR, AUTHORIZED_BY into Ch 4's APPROVER, five role types left; the
   one-responsible check lives in Ch 4.
 - Card 22 settled without the concepts walk-through (the user's call).
+- Requirement types and requirement role types count by name in grading; deliverable types
+  don't (the user's call).
 
 **Next**
-- Which of card 22's type names count in grading; then the reading doc for card 23.
+- The reading doc for card 23, work effort generation.
 - The next round: the checks on a receipt and what was counted are the lowest rows (2).
 
 ## 2026-12-22

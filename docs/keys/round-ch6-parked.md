@@ -7,9 +7,9 @@ evidence (from 0). **Ch 6 has no tracker rows yet** (its overview hasn't happene
 first grading, add the row named in each key to Ch 6's EXERCISES.md, with its level. The
 chapter's other rows wait for the overview. If the overview changes a reading, retest the row.
 
-**Type names:** none of Ch 6's lists has been ruled on. **Ask the user, list by list, before
-grading a name** (practice.md) and add the answer there: requirement types, requirement role
-types, purposes, association types, effort role types, rate types. Statuses are shape-only
+**Type names:** requirement types and requirement role types count, deliverable types don't
+(the user's call, 2026-12-23); the rest of Ch 6's lists haven't been ruled on. **Ask the user, list by list, before
+grading a name** (practice.md) and add the answer there: purposes, association types, effort role types, rate types. Statuses are shape-only
 already. A shape error always fails.
 
 **Don't grade (open points in NOTES):** the level a production run is typed at (10, 15),

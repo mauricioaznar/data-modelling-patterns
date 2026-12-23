@@ -112,7 +112,7 @@ of the chapter's `EXERCISES.md`.
   over PARTNERSHIP, DISTRIBUTION), the agreement role types (SUPPLIER, CUSTOMER, EMPLOYER,
   EMPLOYEE, PARTNER, DISTRIBUTOR, SIGNATORY) and the agreement item types (SECTION,
   PRICING_PROGRAM, EXHIBIT, SUB_AGREEMENT). The product feature interaction types count too (the
-  user's call, 2026-12-07): DEPENDENCY and INCOMPATIBILITY, not "needing" or "clashing". The product association types count too (the user's call, 2026-12-07): COMPONENT, SUBSTITUTE, OBSOLESCENCE, COMPLEMENT, INCOMPATIBILITY. The communication event role types count too (the user's call, 2026-12-13, to make rounds harder): CALLER, CALLEE, SENDER, RECIPIENT, CC, ORGANIZER, ATTENDEE; a role that names someone else's part (CALLER for the one who organizes a video call) fails. The shipment types count too (the user's call, 2026-12-14): CUSTOMER_SHIPMENT, PURCHASE_RETURN under OUTGOING; PURCHASE_SHIPMENT, CUSTOMER_RETURN under INCOMING; TRANSFER; DROP_SHIPMENT ("internal" for a transfer fails). The shipment receipt role types (RECEIVER, INSPECTOR) and the item issuance role types (ISSUER, APPROVER) count too (the user's call, 2026-12-18). A name that means something else is then a real mistake. Where the values
+  user's call, 2026-12-07): DEPENDENCY and INCOMPATIBILITY, not "needing" or "clashing". The product association types count too (the user's call, 2026-12-07): COMPONENT, SUBSTITUTE, OBSOLESCENCE, COMPLEMENT, INCOMPATIBILITY. The communication event role types count too (the user's call, 2026-12-13, to make rounds harder): CALLER, CALLEE, SENDER, RECIPIENT, CC, ORGANIZER, ATTENDEE; a role that names someone else's part (CALLER for the one who organizes a video call) fails. The shipment types count too (the user's call, 2026-12-14): CUSTOMER_SHIPMENT, PURCHASE_RETURN under OUTGOING; PURCHASE_SHIPMENT, CUSTOMER_RETURN under INCOMING; TRANSFER; DROP_SHIPMENT ("internal" for a transfer fails). The shipment receipt role types (RECEIVER, INSPECTOR) and the item issuance role types (ISSUER, APPROVER) count too (the user's call, 2026-12-18). The requirement types (PRODUCTION_RUN, INTERNAL_PROJECT, MAINTENANCE, REPAIR) and the requirement role types (RESPONSIBLE_FOR, APPROVER, REQUESTER, CREATED_FOR, CREATED_BY) count too (the user's call, 2026-12-23). A name that means something else is then a real mistake. Where the values
   are only a lookup list, the shape is graded and the name is not: so far the
   communication event purpose types (a purpose row pointing at a type passes, whatever it's
   called) and every status (the user's call, 2026-12-02: a status present, on the right
@@ -121,7 +121,8 @@ of the chapter's `EXERCISES.md`.
   or INFORMAL, passes whatever it's called; a grouping as the type, or a leaf under the wrong
   one, fails), and the rejection reasons (the user's call, 2026-12-18: "broken" for DAMAGED
   passes), and the shipment method types and the fixed asset type VEHICLE (the user's call,
-  2026-12-21: any sensible name passes). From the same call, the document types count
+  2026-12-21: any sensible name passes), and the deliverable types (the user's call,
+  2026-12-23). From the same call, the document types count
   (BILL_OF_LADING, PACKAGING_SLIP, EXPORT_DOCUMENTATION, MANIFEST, PORT_CHARGES_DOCUMENT,
   TAX_AND_TARIFF_DOCUMENT, HAZARDOUS_MATERIALS_DOCUMENT, OTHER_SHIPPING_DOCUMENT), and so does
   the CARRIER role. **For any other type, ask the user before grading the name**, and add the answer
