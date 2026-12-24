@@ -3,6 +3,19 @@
 One entry per working session, newest first. Each entry covers what was studied, what was built,
 and any decisions made.
 
+## 2026-12-24
+
+**Built**
+- Question round 2026-12-24 (short): seven shipment questions over ten Ch 5 rows, wording in
+  docs/round-2026-12-24.md, keys in docs/keys/, the order in TODO.
+
+**Decisions**
+- Ch 5 only and no maintenance (the user's call). Both rows at 2 and the six last tested on
+  2026-12-22 come first; five rows tested on 2026-12-23 sit out.
+
+**Next**
+- The user answers the round; then grade it one question at a time, and the distinctions.
+
 ## 2026-12-23
 
 **Built**

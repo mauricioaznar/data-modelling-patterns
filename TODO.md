@@ -170,6 +170,22 @@ chapters. Vol 2's industry types are extra documentation on top.
 
 - [ ] Add chapter list once started
 
+## Question round 2026-12-24 (short)
+
+Scope: shipments only (Ch 5), seven gaps, no maintenance (the user's call). All seven are in
+[docs/round-2026-12-24.md](docs/round-2026-12-24.md), short versions first, with no keys. The
+keys are in [docs/keys/round-2026-12-24.md](docs/keys/round-2026-12-24.md): **don't open it
+before grading**. Grade, log and update the trackers, then tick here.
+
+- [ ] Q1 · Ch 5 · plan beside the facts (3) · retest: both verdicts; what a second shipment doubles (Faroles Candil)
+- [ ] Q2 · Ch 5 · the checks on a receipt (2) · retest: the return whole, packed apart from counted; the old box (Zuecos Brea)
+- [ ] Q3 · Ch 5 · what was counted (2), and what is still owed (3, with Q2) · retests: who signed; the stored number checked (Telares Urdaibi)
+- [ ] Q4 · Ch 5 · the sheet plans (3), and on hand (3) · retests: the recount on the stock; the opening count (Cucharas Boj)
+- [ ] Q5 · Ch 5 · legs that chain (3), and the truck's trip (3) · retests: the CARRIER role; one run, two legs (Trineos Nival)
+- [ ] Q6 · Ch 5 · plan beside actual on the leg (3) · retest: why the status history is its own record (Campanas Bronce)
+- [ ] Q7 · Ch 5 · a paper names one thing (3) · retest: the two tables, and a paper that isn't for shipping (Acordeones Fuelle)
+- [ ] Distinctions for the round (practice.md)
+
 ## Open decisions
 
 - [ ] Should Vol 3 extend Vol 1's tables (current loader behaviour) or load into a clean slate?
