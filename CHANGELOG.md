@@ -8,13 +8,17 @@ and any decisions made.
 **Built**
 - Question round 2026-12-24 (short): seven shipment questions over ten Ch 5 rows, wording in
   docs/round-2026-12-24.md, keys in docs/keys/, the order in TODO.
+- All seven graded: Q1 stays 3, Q2 stays 2, Q3 2 → 3 and 3 → 4, Q4 3 → 4 and stays 3, Q5 both
+  stay 3, Q6 stays 3, Q7 3 → 2 (one table for every paper, the third time).
 
 **Decisions**
 - Ch 5 only and no maintenance (the user's call). Both rows at 2 and the six last tested on
   2026-12-22 come first; five rows tested on 2026-12-23 sit out.
+- A leg stays per shipment, though two shipments on one truck repeat its facts (the user's call,
+  for now).
 
 **Next**
-- The user answers the round; then grade it one question at a time, and the distinctions.
+- The round's distinctions, then archive it. Q7's follow-up (employment contracts) is unanswered.
 
 ## 2026-12-23
 

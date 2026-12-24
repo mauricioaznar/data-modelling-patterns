@@ -77,6 +77,34 @@ Quantities, stock and reason right; roles, good and time missing again. The orde
 ### 2026-12-23: round Q7, an issuance needs a stock, and on hand, short, cold (Cascos Halcón; key in docs/keys/round-2026-12-23.md)
 The issuance right: the stock, not the good, and both links blank. A header over it (issuance, then issuance item) isn't in the model. The check's formula right, then not followed: 80 + 40 - 10 = 110, the 40 read as issued but still on the shelf (that's a picklist line, not an issuance). The fixing row left out. Issuance 3 → 4, on hand stays 3.
 
+### 2026-12-24: round Q1, plan beside the facts, short, two days after (Faroles Candil; key in docs/keys/round-2026-12-24.md)
+- (a) Estimates 4 and 8 Jan on the shipment ✓; on time on arrival, status against estimate ✓; two legs with a run each, unasked, the right home for the second try ✓. Departed status dated 4 Jan, not 5 ✗; the leaving verdict not given ✗; the 8 Jan status written "departed", read as a slip for arrived; leg 2 written as leaving on the 8th, not the 7th, both legs numbered 1 ~; the order line on the shipment line instead of an order_shipment pair ~ (not asked). (b) Looks shipped twice, the data can't tell ✓; the number (40 of 20) not said ~. **Stays 3**.
+
+### 2026-12-24: round Q2, the checks on a receipt, short, a day after (Zuecos Brea; key in docs/keys/round-2026-12-24.md)
+- (a) Return shipment and line of 5 ✓, PURCHASE_RETURN for CUSTOMER_RETURN ✗, no link to 48/1 ✗. Receipt: 3 accepted into 27, 2 rejected with a reason, order line blank ✓; time left off ~ (not told to the user until Q3 is graded). First version had package, packing row and receipt apart ✓, on box 9; told that the returning box had no number and to pick one, the user removed box and packing: "a receipt can exist without a box" ✗ (the package is mandatory). Not counted: box 9 in (a), since the question never said the returning box had no number.
+- (b) "Count" was ambiguous, explained before the final answer. Box 9 wrong ✓, but caught by accepted + rejected ≠ the box's 12 ✗. The order line wrong, written only for goods we bought ✓; what a check compares not said ~: this half counts for the row graded in Q3. **Stays 2**.
+
+### 2026-12-24: round Q3, what was counted and what is still owed, short, a day after (Telares Urdaibi; key in docs/keys/round-2026-12-24.md)
+- (a) The receipt whole, with its good, stock, reason and order line 60/1 ✓; RECEIVER and INSPECTOR rows ✓; 9:15 left off ~. **What was counted 2 → 3**.
+- (b) 95 ✓, "the 15 do not count" read with the sum: they don't count as received, so they're still owed ✓; the stored 120 flagged by comparing it with the accepted sum ✓; "grouped by product" ~. **Still owed 3 → 4** (with Q2's blank order line).
+
+### 2026-12-24: round Q4, the sheet plans, and on hand, short (Cucharas Boj; key in docs/keys/round-2026-12-24.md)
+- (a) Sheet kept as the intention ✓; variance -9 on item 16, reason missing ✓; issuance on 16, 52/1, 8/1 ✓, its 61 in the text but not on the row ~; no dates ~. **The sheet plans 3 → 4**.
+- (b) 55 ✓, the sheet's 20 left out ✓; variance +85 on item 17, initial count ✓ (written as 55 - 140 = 85, sign slip); no date ✗. **On hand stays 3**. Dates are the round's pattern so far: Q1's wrong day, Q2's and Q3's receipt time, Q4's three rows.
+
+### 2026-12-24: round Q5, legs that chain, and the truck's trip, short, two days after (Trineos Nival; key in docs/keys/round-2026-12-24.md)
+- (a) Two legs plus a legs-shipment link table (leg 1 to 301 and 302, leg 2 to 301) instead of three legs ✗: holds the facts, but shares the trip twice (link and run), and a leg number belongs to one shipment. Carrier, method, facilities, run ✓; CARRIER role not named ~; actual times dropped, read as excused ~. Run: miles and gallons ✓, fixed asset 6 and the 8:00 start missing ✗.
+- (b) One carrier column loses 301's second carrier ✓. The train isn't ours ✓, but "we cannot know the mileage" is unknown, not doesn't apply ~. **Both stay 3**.
+- Discussion: the user objected that legs 301/1 and 302/1 repeat carrier, method, places and times. Right, and the link table is a legitimate design when shipments always travel as one block; the leg per shipment stays because places and times can differ on one truck. Kept as is for now (the user's call).
+
+### 2026-12-24: round Q6, plan beside actual on the leg, and the status history, short, two days after (Campanas Bronce; key in docs/keys/round-2026-12-24.md)
+- (a) Three verdicts right, each against its own plan ✓; leg 1's late start (40 min) not said ~; statuses dated 3 Feb with no time ✗; leg 2's planned arrival written 11:30 for 17:00, a slip.
+- (b) A customer return or a drop shipment ("dropoff"), where someone else moves the goods and we don't know the legs ✓: one situation, twice. Scheduled and cancelled not given ~. **Stays 3**.
+
+### 2026-12-24: round Q7, a paper names exactly one thing, short, two days after (Acordeones Fuelle; key in docs/keys/round-2026-12-24.md)
+- (a) Levels right: shipment 34, box 6 alone ✓; "tax" for TAX_AND_TARIFF_DOCUMENT ~; one shipment-documents table holding the insurance policy "on nothing" ✗.
+- (b) SHIPPING_DOCUMENT is the group, the type must be a leaf, a query checks it ✓. The policy isn't incomplete ✓, but the reason given, "one thing or nothing", would let a shipping paper cover nothing ✗. **3 → 2**.
+
 ## Warm walk-through (ungraded, cards 17–18, 2026-12-14)
 The user's call: a tracked questionnaire after the overview to speed comprehension. It
 doesn't count for the tracker; every row still starts at 0.
