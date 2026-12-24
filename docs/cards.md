@@ -851,7 +851,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   line and forgetting the package: 1149's three lines share one box, 1146's pencils fill two.
   And trusting the receipt's own order line without checking it against ORDER SHIPMENT.
   Yours: a transfer given neither receipt nor issuance because it's "us to us": each
-  warehouse has its own stock, so it needs both. The good made mandatory: a gadget outside
+  warehouse has its own stock, so it needs both. A receipt written with no box: the package
+  is the one link it can't do without. The good made mandatory: a gadget outside
   the catalogue has none. "The last order is filled last", used to say which order is short:
   only the receipt's own order line says it. And a receipt taken for an invoice or an order:
   it's the count of goods in.
@@ -928,6 +929,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   Mileage and fuel on each leg, as the book draws them: a shared trip counted twice.
 - **T:** *(the naive-model trap, then yours)* facilities on the shipment instead of its
   legs; a packing slip that also names its shipment, a copy that can only contradict.
+  Yours: a workshop's fire policy filed as a shipping document that covers nothing: it's a
+  document, with no shipping row. A run with no truck or start.
   Yours: every paper tied to the shipment, when the bill covers the load, the hazardous
   paper a line, the slip a box. Legs written with no carrier: each names who carried it,
   our own CARRIER role included. Two shipments on one trip read as bad data or a
@@ -2657,7 +2660,9 @@ options; one that misses a fact goes to its submodel card instead.
   the sum is shown slow, and then check it.
 - **Mnemonic:** A cache is a claim; the movements are the proof.
 - **Trap:** the cost read only as lost history when the receipts stay; "nothing catches a
-  missing opening count".
+  missing opening count"; the
+  opening count written with no date: it belongs on the day the system started, or every
+  stock figure in between is wrong.
 
 ### Distinction D40 · Unknown or doesn't apply? (V1 Ch 5)
 - **Cue:** "One leg has no to-facility; another has no vehicle, mileage or fuel. Which blank
@@ -2673,7 +2678,9 @@ options; one that misses a fact goes to its submodel card instead.
 - **Mnemonic:** One blank waits for an answer; the other has no question.
 - **Trap:** "optional, so maybe missing data" for the carrier's leg (round 2026-12-22 Q7);
   "a truck we don't know" for the same blank, though their truck would never go there
-  (round 2026-12-22b Q5).
+  (round 2026-12-22b Q5); "we
+  can't know its mileage" for a train that isn't ours: even if they told us, the run is
+  only for our own vehicles.
 
 ### Distinction D41 · Reuse a row or make a new one? (V1 Ch 5)
 - **Cue:** "Two cases come back from a shop; jars move between our warehouses; a slip sits
@@ -2693,7 +2700,9 @@ options; one that misses a fact goes to its submodel card instead.
   on shipment 90, the shared leg read as a duplicate (round 2026-12-22 Q3, Q4, Q5, Q7); a
   return with its box and receipt but no shipment, line or packing row (round 2026-12-22b Q1);
   the old box called wrong for its contents, which fit: it's wrong because its shipment
-  ended at the shop.
+  ended at the shop; the
+  old box caught by "counted isn't equal to packed": 5 out of 12 is allowed, the direction
+  isn't.
 
 ### Distinction D42 · Late leg or late shipment? (V1 Ch 5)
 - **Cue:** "Leg 1 arrives an hour late; the shipment reaches the depot 20 minutes early.
@@ -2709,7 +2718,9 @@ options; one that misses a fact goes to its submodel card instead.
 - **Mnemonic:** A late leg is news for the carrier; a late shipment is news for the
   customer.
 - **Trap:** leg 1's actuals left blank, so only the shipment's early arrival was seen
-  (round 2026-12-22 Q6).
+  (round 2026-12-22 Q6);
+  the departed status given the planned date, which hides a late start; the shipment's
+  estimate compared with the legs instead of its own statuses.
 
 ### Distinction D43 · Postal address or facility? (V1 Ch 5)
 - **Cue:** "A shipment to a school leaves from our warehouse, facility 2. The school hasn't
@@ -2743,7 +2754,9 @@ options; one that misses a fact goes to its submodel card instead.
   (shipped, and leg 1's start), check them against each other.
 - **Mnemonic:** Always derivable, a copy; not always, a fact.
 - **Trap:** the statuses kept as "a separate fact", but "the leg already says so", with no
-  reason why they're separate (round 2026-12-22b Q4).
+  reason why they're separate (round 2026-12-22b Q4); two
+  cases that were the same one (someone else moves the goods), with scheduled and cancelled
+  left out; the statuses given a day but no time, so they can't be checked against the legs.
 
 ### Distinction D45 · Packed or counted? (V1 Ch 5)
 - **Cue:** "A shop sends 3 boards back in one box. We open it: 2 are fine, 1 is cracked. Which
@@ -2758,7 +2771,9 @@ options; one that misses a fact goes to its submodel card instead.
   against 3 packed is what the check looks for.
 - **Mnemonic:** Packed is their word; counted is ours.
 - **Trap:** accepted and rejected written on the packing row: nothing says how many were
-  packed, and the check has nothing to compare with.
+  packed, and the check has nothing to compare with. Yours too: the
+  box and its packing row dropped because the box had no number yet: a receipt can't exist
+  without a box, so the new box comes first.
 
 ### Distinction D46 · Does this receipt settle an order line? (V1 Ch 5)
 - **Cue:** "Three boxes are opened: zips we bought on order 35, boards a shop sends back, and
@@ -2802,6 +2817,56 @@ options; one that misses a fact goes to its submodel card instead.
 - **Mnemonic:** The truck says which way; the line says why.
 - **Trap:** the truck with the replacement typed CUSTOMER_RETURN; the pump also answering the
   aquarium's return.
+
+### Distinction D49 · Customer return or purchase return? (V1 Ch 5)
+- **Cue:** "A shop sends 5 pairs of clogs back to us. The same day we send damp wool back to
+  our supplier. What type is each shipment, and which one can have a receipt of ours?"
+- **Test:** Who bought the goods in the first place: the customer or us?
+- **Answer:**
+  - The clogs: CUSTOMER_RETURN, the shop to us. We open the box and count, so it can have a
+    receipt.
+  - The wool: PURCHASE_RETURN, us to the supplier. It ends at their door, so no receipt.
+- **Sides:** The name says whose purchase is being undone, not who pays or who complains. A
+  customer return answers a line of a customer shipment, a purchase return a line of a
+  purchase shipment. The type's internal flags say whether the goods reach us, and a query
+  uses them to flag a receipt on a shipment that ends somewhere else.
+- **Mnemonic:** Their purchase comes back in; our purchase goes back out.
+- **Trap:** a shop's return typed PURCHASE_RETURN: the check would then flag our own good
+  receipt. Its line left without the line it answers.
+
+### Distinction D50 · On the leg or on the run? (V1 Ch 5)
+- **Cue:** "Our truck leaves with shipments A and B. B gets off at a shop halfway, A goes on
+  to the terminal. How many legs, how many runs, and where do the places, the times, the
+  truck and the miles go?"
+- **Test:** Could this fact differ between two shipments on the same truck?
+- **Answer:**
+  - Two legs, one per shipment: from, to and times can differ, so they go on the leg.
+  - One run: the truck, its start, its miles and its fuel are the same for both, so they go
+    there once, and both legs point at it.
+- **Sides:** A leg belongs to one shipment and is numbered within it; the run is what
+  shipments share. When both ride the whole way the legs repeat each other, and that's
+  accepted. One leg shared through a link table wins only when shipments always travel as
+  one block. Carrier and method stay on the leg because another company's leg has no run.
+- **Mnemonic:** The leg is the passenger's ticket; the run is the bus.
+- **Trap:** one leg linked to two shipments; a run with miles and fuel but no truck and no
+  start, so nothing adds up per truck; the actual times left off the legs.
+
+### Distinction D51 · A paper, or a shipping paper? (V1 Ch 5)
+- **Cue:** "We file a tariff paper for shipment 34, a packing slip in box 6 and the fire
+  policy of our workshop. Which tables get a row for each?"
+- **Test:** Does "which shipment, line or box is it about?" make sense for this paper?
+- **Answer:**
+  - All three: a `document` row, with a leaf type and a description.
+  - The tariff paper and the slip: also a `shipping_document` row sharing the document's
+    key, naming shipment 34 and box 6.
+  - The policy: no second row. Nothing is missing.
+- **Sides:** The first table says we have the paper; the second says what it covers in a
+  shipment. Keeping them apart keeps the rule strict: a shipping paper names exactly one
+  thing, never two and never none. In one table, a policy with three blanks looks just like
+  a shipping paper someone forgot to finish.
+- **Mnemonic:** Every paper gets filed; only shipping papers get a destination.
+- **Trap:** one table for all of them, with the policy "on nothing"; "one thing or nothing"
+  as the rule, which lets a broken shipping paper through.
 
 ---
 

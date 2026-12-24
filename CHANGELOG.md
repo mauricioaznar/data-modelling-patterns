@@ -10,6 +10,9 @@ and any decisions made.
   docs/round-2026-12-24.md, keys in docs/keys/, the order in TODO.
 - All seven graded: Q1 stays 3, Q2 stays 2, Q3 2 → 3 and 3 → 4, Q4 3 → 4 and stays 3, Q5 both
   stay 3, Q6 stays 3, Q7 3 → 2 (one table for every paper, the third time).
+- Distinctions D49 (customer or purchase return), D50 (on the leg or on the run) and D51 (a
+  paper or a shipping paper); Traps of D39, D40, D41, D42, D44, D45 and cards 19 and 21
+  extended; Anki export regenerated, re-import it. Round archived.
 
 **Decisions**
 - Ch 5 only and no maintenance (the user's call). Both rows at 2 and the six last tested on
@@ -18,7 +21,8 @@ and any decisions made.
   for now).
 
 **Next**
-- The round's distinctions, then archive it. Q7's follow-up (employment contracts) is unanswered.
+- Retests for the next round: the 13 Ch 5 rows below 4, the receipt checks and the papers (both
+  at 2) first.
 
 ## 2026-12-23
 
