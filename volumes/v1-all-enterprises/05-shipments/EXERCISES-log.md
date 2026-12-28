@@ -276,3 +276,24 @@ points had already covered most of the card.
   twice (100 miles and 5 gallons). Partly the question's fault: "what could be wrong in the
   data" invited a hunt over the whole table. A retry (three shipments on one trip) was left
   unanswered: test this one first.
+
+### 2026-12-28: round Q1, the checks on a receipt, short, four days after (Abanicos Brisuela; key in docs/keys/round-2026-12-28.md)
+- (a) CUSTOMER_RETURN, its line of 6 in response to 58/1 ✓; a new box and its own packing row ✓; one receipt, 4 into item 31, 2 rejected with a reason, no order line ✓. The receipt points at the packing row instead of the box, its good left to that row ~ (the good is what we found, the packing row what was promised). The shop and us as the two ends not written ~.
+- (b) Box 21 caught by the type of the shipment its contents lead to ✓ (transfers left out ~); 5 + 2 = 7 against 6 packed ✓; both as data-quality queries ✓. **2 → 4**.
+
+### 2026-12-28: round Q2, a paper names exactly one thing, short, four days after (Botijos Rambla; key in docs/keys/round-2026-12-28.md)
+- (a) The bill of lading on shipment 45, the hazardous materials paper on line 45/2 ✓, the manual with no link ✓. The links sit on the documents list itself; a second list, "package documents", has three rows of "package something", though no paper here is about a box and the manual is no shipping paper ✗ (the shape missed for the fourth time).
+- (b) Adding shipment 45 called wrong, but read as moving the link from the line to the shipment ("we wouldn't know which item is dangerous": true of that reading) ~; the copy that can disagree, and exactly one, not said. The slip with no link wrong, meaningless without its box ✓; why the manual is no precedent not said ~. **Stays 2**.
+- Discussion, ungraded: why not one table, first answered with several shipments per paper ✗; after the teaching, the subtype keeps columns that do not apply away from other papers ✓ (own words). Caught Claude overselling the split: finding a paper with no link reads the type in either design ✓ (Evaluate).
+
+### 2026-12-28: round Q3, a shipment is its own thing, short, five days after (Peonzas Giro; key in docs/keys/round-2026-12-28.md)
+- (a) Two shipments with $140 and $60, a line of 50 and one of 20, three order_shipment rows (30, 20, 20) ✓. The date as an "actual delivery date" on the shipment ~ (it was the ship date; what happened is a dated status); a truck number on the shipment ~; the type and the two ends not written ~.
+- (b) 70 and 70 wrong: a guess at each order's share, reads as the full cost of each, and the trip costs the whole ✓. Order 31's ship date (two dates, one slot) not answered ✗. **Stays 3**.
+
+### 2026-12-28: round Q4, the two ends, and the type is a direction, short, five days after (Escobas Retama; key in docs/keys/round-2026-12-28.md)
+- (a) From us, Calle Olmo 4, to Bazar Quintana, Plaza Mayor 2, CUSTOMER_SHIPMENT, estimated 9 February ✓. Facility 3 not placed ✗ (it goes on the first leg's from-facility). Ends **stay 3**.
+- (b) TRANSFER wrong, since the role is dated and read on the ship date ✓. The check looks for a CUSTOMER role ✗: the flags ask whether each end is ours (INTERNAL_ORGANIZATION), and a party can be a customer and ours at once, so the CUSTOMER role settles nothing. The from end not judged ✗. Type **stays 3**.
+
+### 2026-12-28: round Q5, the shipment line, short, five days after (Cojines Pluma; key in docs/keys/round-2026-12-28.md)
+- (a) CUSTOMER_SHIPMENT; 4 cushions answering 83/1, 10 answering nothing, the curtain as a description with no good ✓.
+- (b) The types are compared, not the goods ✓; customer shipment with customer return, purchase shipment with purchase return ✓. The query and the rule table not named ✗; the bad pair read as purchase shipment against customer return ✗ (it is CUSTOMER_SHIPMENT, 90, answering PURCHASE_SHIPMENT, 60). **Stays 3**.
