@@ -10,7 +10,8 @@ and any decisions made.
   docs/round-2026-12-29.md, keys in docs/keys/, the order in TODO.
 - Q1 graded: 2 → 4 (the two tables for papers, right after four misses). Q2 graded: 3 → 4 (the
   shipment line, the query and its rule table named). Q3 graded: both rows stay 3 (the facility
-  placed at last; no parties on the shipment, a CUSTOMER role still looked for).
+  placed at last; no parties on the shipment, a CUSTOMER role still looked for). Q4 graded: stays
+  3 (50 of 25 said; the early and late verdicts not).
 
 **Decisions**
 - Ch 5 only and no maintenance (the user's call). The row at 2, the four last tested on
