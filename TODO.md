@@ -170,21 +170,22 @@ chapters. Vol 2's industry types are extra documentation on top.
 
 - [ ] Add chapter list once started
 
-## Question round 2026-12-28 (short)
+## Question round 2026-12-29 (short)
 
 Scope: shipments only (Ch 5), seven gaps, no maintenance (the user's call). All seven are in
-[docs/round-2026-12-28.md](docs/round-2026-12-28.md), short versions first, with no keys. The
-keys are in [docs/keys/round-2026-12-28.md](docs/keys/round-2026-12-28.md): **don't open it
+[docs/round-2026-12-29.md](docs/round-2026-12-29.md), short versions first, with no keys. The
+keys are in [docs/keys/round-2026-12-29.md](docs/keys/round-2026-12-29.md): **don't open it
 before grading**. Grade, log and update the trackers, then tick here.
 
-- [x] Q1 · Ch 5 · the checks on a receipt (2 → 4) · retest: the return whole; the old box, with matching quantities (Abanicos Brisuela)
-- [x] Q2 · Ch 5 · a paper names one thing (stays 2) · retest: the two tables; a shipping paper that names nothing (Botijos Rambla)
-- [x] Q3 · Ch 5 · a shipment is its own thing (stays 3) · retest: where the truck's cost and date go (Peonzas Giro)
-- [x] Q4 · Ch 5 · the two ends (stays 3), and the type is a direction (stays 3) · retests: the facility placed; both verdicts, on the ship date (Escobas Retama)
-- [x] Q5 · Ch 5 · the shipment line (stays 3) · retest: lines that answer nothing; the rule table of type pairs (Cojines Pluma)
-- [x] Q6 · Ch 5 · the checks on a pair (stays 3) · retest: the right kind of shipment; a sum over rows (Percheros Fresno)
-- [x] Q7 · Ch 5 · legs that chain (stays 3), and the truck's trip (stays 3) · retests: a leg each on one run; a blank that doesn't apply (Regaderas Cinc)
-- [ ] Distinctions for the round (practice.md)
+- [x] Q1 · Ch 5 · a paper names one thing (2 → 4) · retest: the two tables; a second link is a copy (Tapices Lana)
+- [x] Q2 · Ch 5 · the shipment line (3 → 4) · retest: the query and its rule table named; the pair as recorded (Castañuelas Ébano)
+- [x] Q3 · Ch 5 · the two ends (stays 3), and the type is a direction (stays 3) · retests: the facility placed; the role that says ours, both verdicts (Abrigos Escarcha)
+- [x] Q4 · Ch 5 · plan beside the facts (stays 3) · retest: both verdicts; the double count as a number (Bufandas Merino)
+- [ ] Q5 · Ch 5 · what was counted (3) · retest: two counts of one box, with their hours (Dedales Costura)
+- [ ] Q6 · Ch 5 · on hand (3) · retest: the opening count's date (Sellos Lacre)
+- [ ] Q7 · Ch 5 · plan beside actual on the leg (3) · retest: the hours on the statuses; what only a status can tell (Marionetas Hilo)
+- [ ] Distinctions for this round and for round 2026-12-28 (practice.md)
+- [x] Round 2026-12-28's Q6 and Q7 were answered on the other computer, all three rows staying at 3 (the user's word): once pushed, merge their log entries and tracker evidence
 
 ## Open decisions
 

@@ -306,3 +306,19 @@ points had already covered most of the card.
 - (a) Legs: three, one per shipment, facilities chained, train and truck, the actual times with the estimates blank ✓. The carrier as a bare party, no CARRIER role ~ (Claude didn't repeat in the question that this name counts); 402's only leg numbered 2 ✗. Legs **stay 3**.
 - (a) Run: one, truck 11, 52,000 to 52,030, 3 gallons, both road legs on it ✓; its start time left off ✗ (third time). Both shipments typed TRANSFER ✗, not scored (not in the key): facility 9 is a shop's, so CUSTOMER_SHIPMENT; the question didn't say the shop is a customer.
 - (b) 60 wrong: the legs share one run, 30 ✓. "Unknown" wrong: miles and gallons are for our own assets, not a vendor's ✓ (doesn't apply, in own words). Run **stays 3**.
+
+### 2026-12-29: round Q1, a paper names exactly one thing, short, a day after (Tapices Lana; key in docs/keys/round-2026-12-29.md)
+- (a) Three rows in documents; two in shipping documents sharing their numbers, the export paper on shipment 64, the slip on box 12; none for the rental contract ✓ (the shape missed four times). The types not written ~.
+- (b) Wrong: a copy that disagrees once the box's shipment changes ✓; a data-quality query wants a single link among shipment, line and box ✓. The box read as having its own link to the shipment ~ (it goes through its contents). **2 → 4**.
+
+### 2026-12-29: round Q2, the shipment line, short, a day after (Castañuelas Ébano; key in docs/keys/round-2026-12-29.md)
+- (a) PURCHASE_SHIPMENT; 8 cords answering 99/1, 20 cords answering nothing, the tin of polish as a description with no good ✓.
+- (b) A data-quality query against a rule table of valid pairs ✓; purchase shipment answering purchase shipment isn't valid, purchase shipment answering purchase return is (103 against 99) ✓. Nothing missing. **3 → 4**.
+
+### 2026-12-29: round Q3, the two ends, and the type is a direction, short, a day after (Abrigos Escarcha; key in docs/keys/round-2026-12-29.md)
+- (a) TRANSFER, both addresses, 20 January ✓; facility 12 on the leg's from-facility ✓ (missed three times); Rutas Páramo as a CARRIER role on the leg, by road ✓. No from- or to-party on the shipment, though all the role rows were written ✗; the leg's to-facility says Tiendas Nevasca, a party, when that facility isn't known ✗. Ends **stay 3**.
+- (b) The type's two flags compared with the parties' roles on the ship date, by a data-quality query; Nevasca was INTERNAL_ORGANIZATION on 20 January, with dated roles to prove it ✓. For a flag that says not ours, it looks for a CUSTOMER or SUPPLIER role ✗ (as on 12-28). Our own end not judged; wrong, and TRANSFER, left for the reader ✗. Type **stays 3**.
+
+### 2026-12-29: round Q4, plan beside the facts, short, five days after (Bufandas Merino; key in docs/keys/round-2026-12-29.md)
+- (a) CUSTOMER_SHIPMENT with both estimates; departed 11 January, arrived 15 January as statuses ✓. The estimates compared with the statuses ✓; the verdicts left as "we can judge if they shipped earlier and/or arrived late" ✗. The shipment line without its quantity (it's on the order_shipment row) ~.
+- (b) 50 allocated against 25 ordered, two shipments ✓. "The data can tell us it is a mistake": only that something is off ~; called an overdraw, though each shipment line gives 25 of its 25 (it's the order line that is over-shipped) ~. **Stays 3**.
