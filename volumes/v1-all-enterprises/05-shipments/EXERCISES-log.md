@@ -305,3 +305,7 @@ points had already covered most of the card.
 ### 2026-12-29: round Q2, the shipment line, short, a day after (Castañuelas Ébano; key in docs/keys/round-2026-12-29.md)
 - (a) PURCHASE_SHIPMENT; 8 cords answering 99/1, 20 cords answering nothing, the tin of polish as a description with no good ✓.
 - (b) A data-quality query against a rule table of valid pairs ✓; purchase shipment answering purchase shipment isn't valid, purchase shipment answering purchase return is (103 against 99) ✓. Nothing missing. **3 → 4**.
+
+### 2026-12-29: round Q3, the two ends, and the type is a direction, short, a day after (Abrigos Escarcha; key in docs/keys/round-2026-12-29.md)
+- (a) TRANSFER, both addresses, 20 January ✓; facility 12 on the leg's from-facility ✓ (missed three times); Rutas Páramo as a CARRIER role on the leg, by road ✓. No from- or to-party on the shipment, though all the role rows were written ✗; the leg's to-facility says Tiendas Nevasca, a party, when that facility isn't known ✗. Ends **stay 3**.
+- (b) The type's two flags compared with the parties' roles on the ship date, by a data-quality query; Nevasca was INTERNAL_ORGANIZATION on 20 January, with dated roles to prove it ✓. For a flag that says not ours, it looks for a CUSTOMER or SUPPLIER role ✗ (as on 12-28). Our own end not judged; wrong, and TRANSFER, left for the reader ✗. Type **stays 3**.
