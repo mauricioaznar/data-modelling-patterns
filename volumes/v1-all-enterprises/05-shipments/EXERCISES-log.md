@@ -301,3 +301,7 @@ points had already covered most of the card.
 ### 2026-12-29: round Q1, a paper names exactly one thing, short, a day after (Tapices Lana; key in docs/keys/round-2026-12-29.md)
 - (a) Three rows in documents; two in shipping documents sharing their numbers, the export paper on shipment 64, the slip on box 12; none for the rental contract ✓ (the shape missed four times). The types not written ~.
 - (b) Wrong: a copy that disagrees once the box's shipment changes ✓; a data-quality query wants a single link among shipment, line and box ✓. The box read as having its own link to the shipment ~ (it goes through its contents). **2 → 4**.
+
+### 2026-12-29: round Q2, the shipment line, short, a day after (Castañuelas Ébano; key in docs/keys/round-2026-12-29.md)
+- (a) PURCHASE_SHIPMENT; 8 cords answering 99/1, 20 cords answering nothing, the tin of polish as a description with no good ✓.
+- (b) A data-quality query against a rule table of valid pairs ✓; purchase shipment answering purchase shipment isn't valid, purchase shipment answering purchase return is (103 against 99) ✓. Nothing missing. **3 → 4**.

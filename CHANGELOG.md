@@ -8,7 +8,8 @@ and any decisions made.
 **Built**
 - Question round 2026-12-29 (short): seven shipment questions over eight Ch 5 rows, wording in
   docs/round-2026-12-29.md, keys in docs/keys/, the order in TODO.
-- Q1 graded: 2 → 4 (the two tables for papers, right after four misses).
+- Q1 graded: 2 → 4 (the two tables for papers, right after four misses). Q2 graded: 3 → 4 (the
+  shipment line, the query and its rule table named).
 
 **Decisions**
 - Ch 5 only and no maintenance (the user's call). The row at 2, the four last tested on
