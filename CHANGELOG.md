@@ -3,6 +3,24 @@
 One entry per working session, newest first. Each entry covers what was studied, what was built,
 and any decisions made.
 
+## 2026-12-29
+
+**Built**
+- Question round 2026-12-29 (short): seven shipment questions over eight Ch 5 rows, wording in
+  docs/round-2026-12-29.md, keys in docs/keys/, the order in TODO.
+
+**Decisions**
+- Ch 5 only and no maintenance (the user's call). The row at 2, the four last tested on
+  2026-12-24, and three that stayed at 3 yesterday; a shipment is its own thing sits out.
+- Round 2026-12-28's Q6 and Q7 were answered yesterday on the other computer, 3 on all their rows
+  (the user's word), so they aren't retested here. That round is archived, and its distinctions
+  wait for this one's, so no card gives a retest away.
+
+**Next**
+- The user answers the round; then grade it one question at a time, and the distinctions of both
+  rounds.
+- Push yesterday's Q6 and Q7 grading from the other computer, and merge it.
+
 ## 2026-12-28
 
 **Built**
