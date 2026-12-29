@@ -297,3 +297,7 @@ points had already covered most of the card.
 ### 2026-12-28: round Q5, the shipment line, short, five days after (Cojines Pluma; key in docs/keys/round-2026-12-28.md)
 - (a) CUSTOMER_SHIPMENT; 4 cushions answering 83/1, 10 answering nothing, the curtain as a description with no good ✓.
 - (b) The types are compared, not the goods ✓; customer shipment with customer return, purchase shipment with purchase return ✓. The query and the rule table not named ✗; the bad pair read as purchase shipment against customer return ✗ (it is CUSTOMER_SHIPMENT, 90, answering PURCHASE_SHIPMENT, 60). **Stays 3**.
+
+### 2026-12-29: round Q1, a paper names exactly one thing, short, a day after (Tapices Lana; key in docs/keys/round-2026-12-29.md)
+- (a) Three rows in documents; two in shipping documents sharing their numbers, the export paper on shipment 64, the slip on box 12; none for the rental contract ✓ (the shape missed four times). The types not written ~.
+- (b) Wrong: a copy that disagrees once the box's shipment changes ✓; a data-quality query wants a single link among shipment, line and box ✓. The box read as having its own link to the shipment ~ (it goes through its contents). **2 → 4**.

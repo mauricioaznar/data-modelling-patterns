@@ -177,7 +177,7 @@ Scope: shipments only (Ch 5), seven gaps, no maintenance (the user's call). All 
 keys are in [docs/keys/round-2026-12-29.md](docs/keys/round-2026-12-29.md): **don't open it
 before grading**. Grade, log and update the trackers, then tick here.
 
-- [ ] Q1 · Ch 5 · a paper names one thing (2) · retest: the two tables; a second link is a copy (Tapices Lana)
+- [x] Q1 · Ch 5 · a paper names one thing (2 → 4) · retest: the two tables; a second link is a copy (Tapices Lana)
 - [ ] Q2 · Ch 5 · the shipment line (3) · retest: the query and its rule table named; the pair as recorded (Castañuelas Ébano)
 - [ ] Q3 · Ch 5 · the two ends (3), and the type is a direction (3) · retests: the facility placed; the role that says ours, both verdicts (Abrigos Escarcha)
 - [ ] Q4 · Ch 5 · plan beside the facts (3) · retest: both verdicts; the double count as a number (Bufandas Merino)
