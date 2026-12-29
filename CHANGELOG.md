@@ -25,10 +25,16 @@ and any decisions made.
 - Round 2026-12-28's Q6 and Q7 were answered yesterday on the other computer, 3 on all their rows
   (the user's word), so they aren't retested here. That round is archived, and its distinctions
   waited for this one's, so no card gave a retest away.
+- Ch 6 overview, card 23 (work effort generation), points 6 and 7 of 6–12 settled, recorded in
+  NOTES, refactor to come: a job's purpose may be blank, with no OTHER row and a review query
+  listing the blanks; Table 6.4's runs make pens, not pencils; mixed runs are allowed, split
+  into a child run per product, with a review query for the unsplit ones.
 
 **Next**
 - Re-import docs/cards-anki.txt into Anki (D52 is new).
 - A new round: the Ch 5 rows still at 3, or the five Ch 6 rows never tested.
+- Ch 6 overview: resume card 23 at point 8 (which need run 51298 fills), then 9–12, then the
+  refactor.
 
 ## 2026-12-28
 

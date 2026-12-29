@@ -1012,8 +1012,31 @@ the literal drawing.
 6. **6.3a, purpose optional:** built nullable, because the efforts from Chs 2 and 4 and the
    marketing plan (39409) fit none of the four purposes. If the line is mandatory, the list
    needs a catch-all row.
+   - **Outcome (2026-12-29): kept, the purpose may be blank, with no OTHER row** (the user's
+     call). OTHER looks answered, so nobody goes back to it, and a lazy user would hide there;
+     a blank still looks unfinished. A blank can mean "not filled in yet" or "none fits", and
+     the table can't say which, so the refactor adds a review query listing each effort with
+     no purpose (a list to look through, not an error check). Several of one kind on it mean
+     the lookup lacks a real purpose (e.g. PLANNING). A required purpose with an explicit
+     "none fits" value wins when the business must tell "looked at, none fits" from "nobody
+     looked". **Cards:** none.
 7. **Table 6.4, pencils:** the runs say "pencils", while the requirements they fill are for
    engraved black pens, and the quantities match. Seeded as printed; read as a slip.
+   - **Outcome (2026-12-29): changed, the runs make pens** (the user's call). As printed, the
+     description contradicts the need the run fills, which is noise. The refactor corrects the
+     descriptions of 28045, 51285 and 51298 (seed, and its comment); the transcription keeps
+     "pencils", and job 41000 stays a real pencil run. As printed wins only if the rows must
+     match the book word for word. **Cards:** none.
+   - **Outcome (2026-12-29), mixed runs: allowed, split into a child run per product** (the
+     user's call; runs are mixed where they work). A run has no product of its own: it comes
+     through the needs and order lines it fills. It already fills many needs, but unlike Ch 5's
+     order-shipment link it has no lines and the link has no quantity, so one total can't say
+     how many of each product. The split uses 6.4's breakdown: a parent job, then a child run
+     per product with its own quantity and its own needs. The refactor adds a review query (a
+     list, not an error check): runs whose needs and order lines lead to more than one product.
+     51298 will show on it, through its planted link to the bond paper line. Run lines (run,
+     product, quantity; ours, not the book's) win when the products really come out together
+     (one mould, one sheet). **Cards:** 23 (Key).
 8. **Table 6.4, 51298's blank:** read as "same as the row above", like 28045's second
    requirement row. 51285 and 51298 fill 51285 together (1,500 + 1,500 = 3,000). Note the
    effort 51285 shares its number with the requirement it fills.
