@@ -182,8 +182,8 @@ before grading**. Grade, log and update the trackers, then tick here.
 - [x] Q3 · Ch 5 · a shipment is its own thing (stays 3) · retest: where the truck's cost and date go (Peonzas Giro)
 - [x] Q4 · Ch 5 · the two ends (stays 3), and the type is a direction (stays 3) · retests: the facility placed; both verdicts, on the ship date (Escobas Retama)
 - [x] Q5 · Ch 5 · the shipment line (stays 3) · retest: lines that answer nothing; the rule table of type pairs (Cojines Pluma)
-- [ ] Q6 · Ch 5 · the checks on a pair (3) · retest: the right kind of shipment; a sum over rows (Percheros Fresno)
-- [ ] Q7 · Ch 5 · legs that chain (3), and the truck's trip (3) · retests: a leg each on one run; a blank that doesn't apply (Regaderas Cinc)
+- [x] Q6 · Ch 5 · the checks on a pair (stays 3) · retest: the right kind of shipment; a sum over rows (Percheros Fresno)
+- [x] Q7 · Ch 5 · legs that chain (stays 3), and the truck's trip (stays 3) · retests: a leg each on one run; a blank that doesn't apply (Regaderas Cinc)
 - [ ] Distinctions for the round (practice.md)
 
 ## Open decisions

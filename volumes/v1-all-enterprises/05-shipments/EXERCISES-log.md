@@ -297,3 +297,12 @@ points had already covered most of the card.
 ### 2026-12-28: round Q5, the shipment line, short, five days after (Cojines Pluma; key in docs/keys/round-2026-12-28.md)
 - (a) CUSTOMER_SHIPMENT; 4 cushions answering 83/1, 10 answering nothing, the curtain as a description with no good ✓.
 - (b) The types are compared, not the goods ✓; customer shipment with customer return, purchase shipment with purchase return ✓. The query and the rule table not named ✗; the bad pair read as purchase shipment against customer return ✗ (it is CUSTOMER_SHIPMENT, 90, answering PURCHASE_SHIPMENT, 60). **Stays 3**.
+
+### 2026-12-28: round Q6, the checks on a pair, short, five days after (Percheros Fresno; key in docs/keys/round-2026-12-28.md)
+- (a) 110 judged fine ✗: the ordered quantities, the address and the direction checked, but 20 + 15 = 35 is drawn from a line of 30. 112 wrong, its direction goes the other way ✓ (missed on 2026-12-23). 113 right, a drop shipment to the customer's address ✓; "10 were remaining" ~ (after 110's 20, order 70 has 20 left; 10 only if the rejected 112 counts).
+- (b) Wrong: a foreign key only checks that the row it points at exists ✓; the direction needs a data-quality query ✓. The sum over several rows not said ✗ (it follows from the missed overdraw). **Stays 3**.
+
+### 2026-12-28: round Q7, legs that chain, and the truck's trip, short, four days after (Regaderas Cinc; key in docs/keys/round-2026-12-28.md)
+- (a) Legs: three, one per shipment, facilities chained, train and truck, the actual times with the estimates blank ✓. The carrier as a bare party, no CARRIER role ~ (Claude didn't repeat in the question that this name counts); 402's only leg numbered 2 ✗. Legs **stay 3**.
+- (a) Run: one, truck 11, 52,000 to 52,030, 3 gallons, both road legs on it ✓; its start time left off ✗ (third time). Both shipments typed TRANSFER ✗, not scored (not in the key): facility 9 is a shop's, so CUSTOMER_SHIPMENT; the question didn't say the shop is a customer.
+- (b) 60 wrong: the legs share one run, 30 ✓. "Unknown" wrong: miles and gallons are for our own assets, not a vendor's ✓ (doesn't apply, in own words). Run **stays 3**.
