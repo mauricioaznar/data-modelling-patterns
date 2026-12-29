@@ -784,6 +784,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   Yours: a drop ship explained by "no facility of ours" (the ends are parties); and
   checking the flags without saying against what: each party's INTERNAL_ORGANIZATION role.
   And one truck's cost given to "both orders": it goes once, on the shipment.
+  The real date put on the shipment as a column: it's a dated status. And every role row
+  written, but no from- or to-party on the shipment itself.
 - **D:** shipment → shipment_type (→ its group); shipment → party ×2 (sender, receiver;
   Ch 2), → postal_address ×2 (source, destination), → contact_mechanism (inquiry), →
   telecommunications_number (receiving); shipment ← shipment_item → good (Ch 3), →
@@ -894,6 +896,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   Goods for our own office put on the customer's line: they leave the shelf, not on a truck.
   A transfer written as one issuance, from the wrong stock, with no receipt at the other
   end: it leaves one stock (an issuance) and reaches another (a receipt).
+  The opening count written with no date, twice: it belongs on the day the system started, or
+  the shelf reads below nothing until the count.
 - **D:** inventory_item (Ch 3) ← item_issuance → shipment_item (optional), → picklist_item
   (optional) → picklist; picklist_item → inventory_item; item_issuance ←
   item_issuance_role → party (Ch 2), → role type. Derived: a picklist's shipments, through
@@ -931,6 +935,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   legs; a packing slip that also names its shipment, a copy that can only contradict.
   Yours: a workshop's fire policy filed as a shipping document that covers nothing: it's a
   document, with no shipping row. A run with no truck or start.
+  A leg's carrier written as a bare party: it's a party in the CARRIER role. A shipment's
+  only leg numbered 2: the numbers restart in each shipment.
   Yours: every paper tied to the shipment, when the bill covers the load, the hazardous
   paper a line, the slip a box. Legs written with no carrier: each names who carried it,
   our own CARRIER role included. Two shipments on one trip read as bad data or a
@@ -2624,7 +2630,10 @@ options; one that misses a fact goes to its submodel card instead.
   what it carries. A foreign key sees one row and can't add, so a data-quality query does it.
 - **Mnemonic:** The order line fills up; the truck line runs out.
 - **Trap:** one order line called complete with another line's numbers; "one truck shipped in
-  full".
+  full". Only the order lines added up, so 20 + 15 out of a truck line of 30 passed as fine
+  (round 2026-12-28 Q6); and 50 shipped for an order line of 25 called an overdraw, when each
+  truck line gave only what it carried (round 2026-12-29 Q4): it's the order line that got too
+  much.
 
 ### Distinction D38 · The good or the stock? (V1 Ch 5)
 - **Cue:** "Iván takes 12 LED bulbs from the warehouse for our office. What does the issuance
@@ -2720,7 +2729,9 @@ options; one that misses a fact goes to its submodel card instead.
 - **Trap:** leg 1's actuals left blank, so only the shipment's early arrival was seen
   (round 2026-12-22 Q6);
   the departed status given the planned date, which hides a late start; the shipment's
-  estimate compared with the legs instead of its own statuses.
+  estimate compared with the legs instead of its own statuses. Only the first leaving and the
+  last arrival judged (round 2026-12-29 Q7): two legs have four verdicts, and the middle ones
+  say who lost the time.
 
 ### Distinction D43 · Postal address or facility? (V1 Ch 5)
 - **Cue:** "A shipment to a school leaves from our warehouse, facility 2. The school hasn't
@@ -2849,7 +2860,9 @@ options; one that misses a fact goes to its submodel card instead.
   one block. Carrier and method stay on the leg because another company's leg has no run.
 - **Mnemonic:** The leg is the passenger's ticket; the run is the bus.
 - **Trap:** one leg linked to two shipments; a run with miles and fuel but no truck and no
-  start, so nothing adds up per truck; the actual times left off the legs.
+  start, so nothing adds up per truck; the actual times left off the legs. The run's start left off
+  again (round 2026-12-28 Q7): without it the truck's runs have no order, and the odometer
+  can't be checked.
 
 ### Distinction D51 · A paper, or a shipping paper? (V1 Ch 5)
 - **Cue:** "We file a tariff paper for shipment 34, a packing slip in box 6 and the fire
@@ -2867,6 +2880,24 @@ options; one that misses a fact goes to its submodel card instead.
 - **Mnemonic:** Every paper gets filed; only shipping papers get a destination.
 - **Trap:** one table for all of them, with the policy "on nothing"; "one thing or nothing"
   as the rule, which lets a broken shipping paper through.
+
+### Distinction D52 · Not ours, or a customer? (V1 Ch 5)
+- **Cue:** "We ship lamps to a shop on 10 May. It has been our customer for years, and we bought
+  it on 1 May. A colleague types the shipment CUSTOMER_SHIPMENT, since the shop has a CUSTOMER
+  role. Right or wrong? And if we had bought it on 1 June?"
+- **Test:** Does this party hold the INTERNAL_ORGANIZATION role on the ship date? Yes or no, at
+  each end.
+- **Answer:**
+  - Bought on 1 May: wrong. Our end is ours, and so is the shop on 10 May: TRANSFER.
+  - Bought on 1 June: right. Our end is ours, the shop isn't yet: ours to theirs,
+    CUSTOMER_SHIPMENT.
+- **Sides:** The type's two flags ask one question per end: is it ours? "Not ours" is the
+  missing INTERNAL_ORGANIZATION role, never the presence of another one. A party can be a
+  customer and ours at once, so a CUSTOMER or SUPPLIER role settles nothing.
+- **Mnemonic:** Don't ask what they are to us; ask if they are us.
+- **Trap:** the check made to look for a CUSTOMER or SUPPLIER role (rounds 2026-12-28 Q4 and
+  2026-12-29 Q3); only the other end judged, and our own left out; a shop's warehouse typed
+  TRANSFER (round 2026-12-28 Q7).
 
 ---
 

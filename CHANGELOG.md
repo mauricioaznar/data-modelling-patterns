@@ -11,19 +11,24 @@ and any decisions made.
 - Q1 graded: 2 → 4 (the two tables for papers, right after four misses). Q2 graded: 3 → 4 (the
   shipment line, the query and its rule table named). Q3 graded: both rows stay 3 (the facility
   placed at last; no parties on the shipment, a CUSTOMER role still looked for). Q4 graded: stays
-  3 (50 of 25 said; the early and late verdicts not).
+  3 (50 of 25 said; the early and late verdicts not). Q5 graded: 3 → 4 (the hours now
+  written; first graded 3 for not splitting the 80, raised after the user's challenge). Q6
+  graded: stays 3 (the opening count of 125 written, again without its date). Q7 graded: stays 3 (the status
+  hours, scheduled and cancelled now right; two of the four leg verdicts skipped).
 - Merged round 2026-12-28's Q6 and Q7 grading from the other computer.
+- Distinction D52 (not ours, or a customer), from both rounds; Traps of D37, D42, D50 and cards
+  17, 20 and 21. The round is closed and archived.
 
 **Decisions**
 - Ch 5 only and no maintenance (the user's call). The row at 2, the four last tested on
   2026-12-24, and three that stayed at 3 yesterday; a shipment is its own thing sits out.
 - Round 2026-12-28's Q6 and Q7 were answered yesterday on the other computer, 3 on all their rows
   (the user's word), so they aren't retested here. That round is archived, and its distinctions
-  wait for this one's, so no card gives a retest away.
+  waited for this one's, so no card gave a retest away.
 
 **Next**
-- The user answers the round; then grade it one question at a time, and the distinctions of both
-  rounds.
+- Re-import docs/cards-anki.txt into Anki (D52 is new).
+- A new round: the Ch 5 rows still at 3, or the five Ch 6 rows never tested.
 
 ## 2026-12-28
 

@@ -3,6 +3,23 @@
 Archive, moved out of TODO.md. Nothing here is pending, whatever its box says: don't read it
 at session start. A round joins it once its last question is graded, newest first.
 
+## Question round 2026-12-29 (short)
+
+Scope: shipments only (Ch 5), seven gaps, no maintenance (the user's call). All seven are in
+[docs/round-2026-12-29.md](docs/round-2026-12-29.md), short versions first, with no keys. The
+keys are in [docs/keys/round-2026-12-29.md](docs/keys/round-2026-12-29.md): **don't open it
+before grading**. Grade, log and update the trackers, then tick here.
+
+- [x] Q1 · Ch 5 · a paper names one thing (2 → 4) · retest: the two tables; a second link is a copy (Tapices Lana)
+- [x] Q2 · Ch 5 · the shipment line (3 → 4) · retest: the query and its rule table named; the pair as recorded (Castañuelas Ébano)
+- [x] Q3 · Ch 5 · the two ends (stays 3), and the type is a direction (stays 3) · retests: the facility placed; the role that says ours, both verdicts (Abrigos Escarcha)
+- [x] Q4 · Ch 5 · plan beside the facts (stays 3) · retest: both verdicts; the double count as a number (Bufandas Merino)
+- [x] Q5 · Ch 5 · what was counted (3 → 4) · retest: two counts of one box, with their hours (Dedales Costura)
+- [x] Q6 · Ch 5 · on hand (stays 3) · retest: the opening count's date (Sellos Lacre)
+- [x] Q7 · Ch 5 · plan beside actual on the leg (stays 3) · retest: the hours on the statuses; what only a status can tell (Marionetas Hilo)
+- [x] Distinctions for this round and for round 2026-12-28 (practice.md): D52; Traps of D37, D42, D50, cards 17, 20 and 21
+- [x] Round 2026-12-28's Q6 and Q7 were answered on the other computer, all three rows staying at 3 (the user's word): once pushed, merge their log entries and tracker evidence
+
 ## Question round 2026-12-28 (short)
 
 Scope: shipments only (Ch 5), seven gaps, no maintenance (the user's call). All seven are in
@@ -17,7 +34,7 @@ before grading**. Grade, log and update the trackers, then tick here.
 - [x] Q5 · Ch 5 · the shipment line (stays 3) · retest: lines that answer nothing; the rule table of type pairs (Cojines Pluma)
 - [x] Q6 · Ch 5 · the checks on a pair (stays 3) · retest: the right kind of shipment; a sum over rows (Percheros Fresno)
 - [x] Q7 · Ch 5 · legs that chain (stays 3), and the truck's trip (stays 3) · retests: a leg each on one run; a blank that doesn't apply (Regaderas Cinc)
-- [x] Distinctions for the round: moved to round 2026-12-29's (TODO)
+- [x] Distinctions for the round: done with round 2026-12-29's
 
 ## Question round 2026-12-24 (short)
 

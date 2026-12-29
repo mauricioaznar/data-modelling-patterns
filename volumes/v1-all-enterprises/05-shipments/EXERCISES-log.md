@@ -322,3 +322,15 @@ points had already covered most of the card.
 ### 2026-12-29: round Q4, plan beside the facts, short, five days after (Bufandas Merino; key in docs/keys/round-2026-12-29.md)
 - (a) CUSTOMER_SHIPMENT with both estimates; departed 11 January, arrived 15 January as statuses ✓. The estimates compared with the statuses ✓; the verdicts left as "we can judge if they shipped earlier and/or arrived late" ✗. The shipment line without its quantity (it's on the order_shipment row) ~.
 - (b) 50 allocated against 25 ordered, two shipments ✓. "The data can tell us it is a mistake": only that something is off ~; called an overdraw, though each shipment line gives 25 of its 25 (it's the order line that is over-shipped) ~. **Stays 3**.
+
+### 2026-12-29: round Q5, what was counted, short, five days after (Dedales Costura; key in docs/keys/round-2026-12-29.md)
+- (a) Two receipts on box 22, the thimble, item 45, order line 63/1: 48 accepted and 2 rejected as bent at 9:20, 30 accepted at 16:45 ✓ (the hours missed on 12-24 now written); nothing for box 23 ✓. The day as 12 January, not 11 ~ (a slip).
+- (b) Wrong: only 80 counted, 50 + 30, and box 23's 20 are promised until someone opens it ✓. The key wanted 78 accepted and 2 refused said too, so first graded 3; the user objected that the claim was about what was received, and 80 answers it. Upheld: the question didn't ask for the split, and (a) already writes it. **3 → 4**.
+
+### 2026-12-29: round Q6, on hand, short, five days after (Sellos Lacre; key in docs/keys/round-2026-12-29.md)
+- (a) 60 - 45 = 15, the 5 refused left out ✓; 125 closes the gap, a variance row on item 28, reason initial inventory ✓. No date on the row ✗ (as on 12-24): it belongs on 1 October.
+- (b) 20 October given as -45, the stock without the row, though asked with it in ✗ (125 - 45 = 80). "Not needed" wrong, since the stock would go below nothing in October ✓; the check comparing 140 with 15 not said ~. **Stays 3**.
+
+### 2026-12-29: round Q7, plan beside actual on the leg, short, five days after (Marionetas Hilo; key in docs/keys/round-2026-12-29.md)
+- (a) Shipped 5 February 9:25, delivered 5 February 18:20 ✓. Leg 1 left 25 minutes late, leg 2 arrived 20 minutes late ✓; leg 1's arrival, 10 early, and leg 2's leaving, 40 late, not judged ✗, though each leg was asked for. The shipment not late: its plan is a day, with no hour ✓.
+- (b) Scheduled and cancelled, each as a dated status row ✓; the example rows sit on shipment 88 itself, which was delivered ~ (only an illustration). **Stays 3**.
