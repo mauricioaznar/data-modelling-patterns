@@ -917,8 +917,8 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 - **Mantra:** One paper, one thing: shipment, line or box. Eight kinds, all leaves: three for
   the load (**bill of lading, manifest, packaging slip**), three for the border (**export,
   port charges, tax and tariff**), one for danger (**hazardous materials**), one **other**.
-  Numbered legs, facility to facility, each with its carrier and a method it offers, plan
-  beside actual. Our truck's trip is one run: its miles count once.
+  Numbered legs, facility to facility, each with a party in its **CARRIER role** and a method
+  it offers, plan beside actual. Our truck's trip is one run: its miles count once.
 
 <details><summary>Key</summary>
 

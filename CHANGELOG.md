@@ -34,7 +34,7 @@ and any decisions made.
   need; the line's WORK or PRODUCT kind stays a column.
 - Card 23 rewritten (levels and purposes in the mantra, two of the user's own mix-ups in the
   Trap); card 22 loses the REPAIR type; the mantras of cards 17 and 21 now name the shipment
-  types and the eight shipping documents (the user's call).
+  types and the eight shipping documents, and card 21's the CARRIER role (the user's call).
 
 **Next**
 - Re-import docs/cards-anki.txt into Anki (D52 is new; cards 17, 21, 22 and 23 changed).
