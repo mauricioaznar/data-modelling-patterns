@@ -14,7 +14,7 @@ already. A shape error always fails.
 
 **Don't grade (open points in NOTES):** the level a production run is typed at (10, 15),
 an old requirement role name (OWNER for RESPONSIBLE_FOR, AUTHORIZED_BY for APPROVER: merged
-2026-12-23, 14), maintenance against repair (9), the missing quantity on what was produced (38).
+2026-12-23, 14), a need typed REPAIR (merged into MAINTENANCE 2026-12-29, 9), the missing quantity on what was produced (38).
 
 ## Tables the keys need
 
@@ -54,7 +54,7 @@ Thru dates are exclusive: "through 9 June" is stored as 10 June.
 
 - **Q1 key (Cuchillos Filo). Row: "The need for work is its own thing: typed, aimed at a
   product, a machine or a deliverable, with people in dated roles" (submodel 1).** (a)
-  `requirement`: WORK, INTERNAL, type REPAIR, created 2027-05-03, required by 2027-05-20.
+  `requirement`: WORK, INTERNAL, type MAINTENANCE, created 2027-05-03, required by 2027-05-20.
   `work_requirement`: fixed asset 12, no product, no deliverable. `requirement_role`: Lucía
   CREATED_BY from 05-03; Óscar RESPONSIBLE_FOR 05-03 to 05-10; Irene RESPONSIBLE_FOR from
   05-10, open. A CREATED_FOR row for Cuchillos Filo is welcome, not required. No

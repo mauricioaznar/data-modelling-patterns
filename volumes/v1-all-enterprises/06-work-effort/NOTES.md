@@ -1040,20 +1040,66 @@ the literal drawing.
 8. **Table 6.4, 51298's blank:** read as "same as the row above", like 28045's second
    requirement row. 51285 and 51298 fill 51285 together (1,500 + 1,500 = 3,000). Note the
    effort 51285 shares its number with the requirement it fills.
+   - **Outcome (2026-12-29): kept, the blank means "same as above"** (the user's call). The
+     quantities add up to exactly 3,000, on consecutive days, and it gives the book's example
+     of one need filled by two jobs. "No need" wins if the book's text says 51298 was started
+     on its own; then the link row goes. No SQL change.
+     Concepts cleared up: a run is itself a job, and two runs filling one need aren't a job
+     split into runs (that's 6.4's breakdown); the link is the stored fact and the printed
+     table a report of it, so a printed blank can hide a repeated value or a missing row; "no
+     need" is stored as no row; a need is filled by order lines or jobs, not by a request, and
+     may be filled by nothing yet. **Cards:** 23 (Trap: a job split into runs against one need
+     filled by several jobs).
 9. **Table 6.4, 32898's date:** the repair is scheduled half a year after the need was due.
    Seeded as printed; a review query shows late efforts. And Table 6.1 calls 70485
    maintenance while Table 6.4 and the effort call it a repair.
+   - **Outcome (2026-12-29), the date: kept, both dates as printed** (the user's call). Late
+     work is possible, and nothing in the tables says which date would be wrong, unlike the
+     pencils (point 7), where the need contradicted the word. The review query keeps listing
+     jobs scheduled after their need was due. Correcting it wins if the book's text gives
+     another date. No SQL change. **Cards:** none.
+   - **Outcome (2026-12-29), the type: changed, maintenance and repair are one need type**
+     (the user's call). A simplification of the book, whose text names repair beside
+     maintenance; its tables use only MAINTENANCE, even for "fix the engraving machine", and
+     so do its effort purposes. Both name a machine and pass the same check, so the second
+     type added no rule. 70485 stays as
+     printed. The refactor drops the REPAIR need type, retypes its needs (24905, 34988, 50003,
+     70506 to 70509) MAINTENANCE and shortens the no-machine check. Two types win when the
+     business counts breakdowns apart from planned upkeep. **Cards:** 22 (Key's types and
+     check), and its design reference entry.
 10. **Tables 6.4–6.5, no work effort type:** Ch 2 made the type mandatory. Production runs
     typed PROJECT, the repair a TASK, the plan a PROJECT. The overview may give a better
     level for a run.
+    - **Outcome (2026-12-29): kept, the level is required, with these levels** (the user's
+      call): runs JOB (whether JOB is a level of its own is point 15), the repair a TASK, the
+      plan a PROJECT. Whoever plans the work knows its size beforehand, and a required level
+      keeps filters complete. Unlike the purpose (point 6), where none of the four may fit,
+      the levels cover work of any size, so there's always an answer. A blank wins if work is
+      recorded as a draft before anyone has sized it. No SQL change. **Cards:** none.
 11. **6.3a or 6.3b:** 6.3a lets an order line reach its work directly (WORK ORDER ITEM
     FULFILLMENT) or through a requirement (ORDER REQUIREMENT COMMITMENT, then WORK
     REQUIREMENT FULFILLMENT). 6.3b keeps only the second. Built: 6.3a. The chapter's overall
     figure decides.
+    - **Outcome (2026-12-29): kept, 6.3a with both paths** (the user's call). Not every job
+      starts from a need: a sold job already says it all on the order line, so a need in
+      between would only repeat it. The overall figure (6.13) keeps the direct link too. The
+      price is that the work behind an order takes two paths to find. 6.3b wins when every
+      job must pass through one queue of needs (to be approved or planned) first. No SQL
+      change.
+      Concepts cleared up: the line says what was sold, the job what is done to deliver it;
+      the link is its own table, since a line can take several jobs and a job can serve
+      several lines; only the job (or an order line, for goods) fills, a need gets filled.
+      **Cards:** 23 (Trap: a need "fulfilling" an order line).
 12. **6.3a, WORK ORDER ITEM as a subtype set:** ORDER ITEM gets a second set (WORK or
     PRODUCT), built as an `order_item_kind` column defaulting to PRODUCT, so Ch 4's lines
     stay as they were. A sold job like Table 6.5's is a SALES ORDER ITEM and a WORK ORDER
     ITEM at once.
+    - **Outcome (2026-12-29): kept, the column stays** (the user's call). A line sold as work
+      with no job yet is still a WORK line; worked out from its links, it would look like a
+      product line until someone planned the job. The default has a price: a work line
+      somebody forgot to mark reads PRODUCT, and the check only sees it once a job is linked.
+      The refactor adds a review query: WORK lines with no job yet, by either path. Working it out wins if
+      a job is always opened together with its line. **Cards:** none.
 13. **6.1, one fixed asset per requirement:** Table 4.11's "Repair 14 PCs" (24905) and
     "Repair 15 PCs" (34988) can't name 14 machines. Typed REPAIR and left with no asset:
     the check lists them beside our own bad row. Splitting them into one child requirement
@@ -1172,9 +1218,9 @@ the literal drawing.
 
 ### Fig 6.1
 - **`requirement_type`: a text key and a parent** (points 1–2): PRODUCT_REQUIREMENT and
-  WORK_REQUIREMENT are grouping rows; under WORK, PRODUCTION_RUN, INTERNAL_PROJECT,
-  MAINTENANCE and REPAIR (the text names repair beside maintenance), and our OTHER_WORK for
-  Ch 4's office cleaning. `requirement` gains a
+  WORK_REQUIREMENT are grouping rows; under WORK, PRODUCTION_RUN, INTERNAL_PROJECT and
+  MAINTENANCE (repairs included, though the text names repair beside it: point 9), and our
+  OTHER_WORK for Ch 4's office cleaning. `requirement` gains a
   nullable `requirement_type_id`. Checks: a requirement typed with a grouping row, a type
   whose group contradicts `requirement_kind`, and a work requirement with no type.
 - **`work_requirement`**, a subtype table sharing the requirement's key (as Ch 4's
@@ -1182,7 +1228,7 @@ the literal drawing.
   `deliverable_id`. Ch 4's three work requirements get their row and type in Ch 6's seed. A
   check: a `work_requirement` row exactly when `requirement_kind` is WORK (Ch 4's check
   covered the product side).
-- **What each type needs** (data-quality queries): maintenance or repair names a fixed
+- **What each type needs** (data-quality queries): maintenance (repairs included) names a fixed
   asset unless it's split into parts (point 13), a production run names a product and a quantity.
 - **`deliverable`** and **`deliverable_type`**, as drawn.
 - **`fixed_asset`** gains `date_acquired`, `date_last_serviced`, `date_next_service` and
@@ -1226,17 +1272,23 @@ the literal drawing.
   PRODUCTION_RUN.
 - **`work_requirement_fulfillment`**: `work_effort_id` and a `requirement_id` that
   references `work_requirement`, so the FK itself keeps product requirements out.
+- **Review queries** (lists, not checks): efforts with no purpose, their parent's beside them
+  (point 6); unsplit runs whose needs and order lines lead to more than one product (point 7);
+  WORK lines with no job yet, by either path (point 12); work scheduled after its need was due
+  (point 9).
 - **`order_item_kind`** on `order_item`: PRODUCT (the default) or WORK (point 12).
   **`work_order_item_fulfillment`**: `work_effort_id` and `order_item_id`. A check: the
   item is a WORK item.
 - **Duplicate links** in either fulfilment table are a data-quality query.
-- **Seed:** Table 6.4's five efforts and Table 6.5's two, with their ids, at ABC
+- **Seed:** Table 6.4's five efforts (its runs make pens, not the printed pencils: point 7)
+  and Table 6.5's two, with their ids, at ABC
   Manufacturing's pen plant (facility 15) or its head office (16). Actuals ours for the
   runs already done. Requirement 52001, "need for customised pens" (a customer need), and
   sales order 23500 with its line for 2,500 customised engraved pens (product 23, a WORK
   item) committed to it; the order (ACME's, ours) also takes 500 plain engraved pens (line 2,
   a PRODUCT line) committed to the forecast 51285, so its work is reached through the need:
-  both paths on one order. Bad rows: effort 29900, a research job with a `production_run` row;
+  both paths on one order. Line 3, 200 pens in a second design, is WORK with no job yet (point
+  12's list). Bad rows: effort 29900, a research job with a `production_run` row;
   51298 also linked to Ch 4's order line 1 (a product line); 28045's link to 50985 twice.
 
 ### Fig 6.4

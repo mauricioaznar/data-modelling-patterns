@@ -25,16 +25,22 @@ and any decisions made.
 - Round 2026-12-28's Q6 and Q7 were answered yesterday on the other computer, 3 on all their rows
   (the user's word), so they aren't retested here. That round is archived, and its distinctions
   waited for this one's, so no card gave a retest away.
-- Ch 6 overview, card 23 (work effort generation), points 6 and 7 of 6–12 settled, recorded in
-  NOTES, refactor to come: a job's purpose may be blank, with no OTHER row and a review query
+- Ch 6 overview, card 23 (work effort generation), its seven points (6–12) settled and
+  refactored (seed, three review queries, NOTES, the design reference entries): a job's purpose may be blank, with no OTHER row and a review query
   listing the blanks; Table 6.4's runs make pens, not pencils; mixed runs are allowed, split
-  into a child run per product, with a review query for the unsplit ones.
+  into a child run per product, with a review query for the unsplit ones;
+  51298 fills need 51285; the late repair keeps its dates; maintenance and repair become one
+  need type; the level stays required; an order line reaches its work directly or through a
+  need; the line's WORK or PRODUCT kind stays a column.
+- Card 23 rewritten (levels and purposes in the mantra, two of the user's own mix-ups in the
+  Trap); card 22 loses the REPAIR type; the mantras of cards 17 and 21 now name the shipment
+  types and the eight shipping documents (the user's call).
 
 **Next**
-- Re-import docs/cards-anki.txt into Anki (D52 is new).
+- Re-import docs/cards-anki.txt into Anki (D52 is new; cards 17, 21, 22 and 23 changed).
 - A new round: the Ch 5 rows still at 3, or the five Ch 6 rows never tested.
-- Ch 6 overview: resume card 23 at point 8 (which need run 51298 fills), then 9–12, then the
-  refactor.
+- Ch 6 overview: card 23's concepts walk-through, which of its type names count, then its
+  tracker rows and STATUS tick.
 
 ## 2026-12-28
 

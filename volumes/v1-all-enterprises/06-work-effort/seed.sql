@@ -24,8 +24,7 @@ insert into requirement_type (requirement_type_id, parent_type_id, description) 
   ('WORK_REQUIREMENT',    null,               'Need for work'),
   ('PRODUCTION_RUN',      'WORK_REQUIREMENT', 'Production run'),
   ('INTERNAL_PROJECT',    'WORK_REQUIREMENT', 'Internal project'),
-  ('MAINTENANCE',         'WORK_REQUIREMENT', 'Maintenance'),
-  ('REPAIR',              'WORK_REQUIREMENT', 'Repair'),
+  ('MAINTENANCE',         'WORK_REQUIREMENT', 'Maintenance'),   -- repairs too (NOTES, point 9)
   ('OTHER_WORK',          'WORK_REQUIREMENT', 'Other work');   -- ours: Ch 4's office cleaning fits none of the book's types
 
 insert into deliverable_type (deliverable_type_id, description) values
@@ -70,12 +69,12 @@ insert into requirement (requirement_id, requirement_origin, requirement_kind, r
   (70503, 'INTERNAL', 'WORK',    'WORK_REQUIREMENT', 'Tidy the plant floor',                                                 '2000-09-01', null,         null),   -- DATA ERROR: typed with the grouping row
   (70504, 'INTERNAL', 'PRODUCT', 'PRODUCTION_RUN',   'Gold ink for the engraving line',                                      '2000-09-01', null,         20),     -- DATA ERROR: a product need typed as a production run
   (70505, 'INTERNAL', 'WORK',    null,               'Rewire the engraving bay',                                             '2000-09-01', null,         null),   -- DATA ERROR: a work need with no type
-  (70506, 'INTERNAL', 'WORK',    'REPAIR',           'Fix the gold-ink pump',                                                '2000-09-01', null,         null);   -- DATA ERROR: no work_requirement row below
+  (70506, 'INTERNAL', 'WORK',    'MAINTENANCE',      'Fix the gold-ink pump',                                                '2000-09-01', null,         null);   -- DATA ERROR: no work_requirement row below
 
 
 -- Ch 4's work requirements get their type (NOTES, point 13: no one asset is 14 PCs).
-update requirement set requirement_type_id = 'REPAIR'     where requirement_id in (24905, 34988, 50003);
-update requirement set requirement_type_id = 'OTHER_WORK' where requirement_id = 43005;
+update requirement set requirement_type_id = 'MAINTENANCE' where requirement_id in (24905, 34988, 50003);
+update requirement set requirement_type_id = 'OTHER_WORK'  where requirement_id = 43005;
 
 insert into work_requirement (requirement_id, product_id, fixed_asset_id, deliverable_id) values
   (50985, 22,   null, null),
@@ -99,9 +98,9 @@ insert into product_requirement (requirement_id, product_id) values
 -- (NOTES, point 13). The parent names no machine on purpose.
 insert into requirement (requirement_id, requirement_origin, requirement_kind, requirement_type_id, description,
                          requirement_creation_date, required_by_date, quantity, part_of_requirement_id) values
-  (70507, 'INTERNAL', 'WORK', 'REPAIR', 'Repair the two trucks', '2000-09-01', '2000-09-30', 2,    null),
-  (70508, 'INTERNAL', 'WORK', 'REPAIR', 'Repair Truck #1',       '2000-09-01', '2000-09-15', null, 70507),
-  (70509, 'INTERNAL', 'WORK', 'REPAIR', 'Repair Truck #25',      '2000-09-01', '2000-09-30', null, 70507);
+  (70507, 'INTERNAL', 'WORK', 'MAINTENANCE', 'Repair the two trucks', '2000-09-01', '2000-09-30', 2,    null),
+  (70508, 'INTERNAL', 'WORK', 'MAINTENANCE', 'Repair Truck #1',       '2000-09-01', '2000-09-15', null, 70507),
+  (70509, 'INTERNAL', 'WORK', 'MAINTENANCE', 'Repair Truck #25',      '2000-09-01', '2000-09-30', null, 70507);
 
 insert into work_requirement (requirement_id, product_id, fixed_asset_id, deliverable_id) values
   (70507, null, null, null),
@@ -198,28 +197,30 @@ insert into order_role (order_id, party_id, order_role_type_id, percent_contribu
 
 insert into order_item (order_item_id, order_id, order_item_seq_id, product_id, quantity, unit_price, estimated_delivery_date, order_item_kind) values
   (49, 23500, 1, 23, 2500, 2.40, '2001-04-30', 'WORK'),
-  (50, 23500, 2, 22, 500,  1.90, '2001-04-30', 'PRODUCT');   -- plain pens from stock, made against the forecast 51285
+  (50, 23500, 2, 22, 500,  1.90, '2001-04-30', 'PRODUCT'),   -- plain pens from stock, made against the forecast 51285
+  (54, 23500, 3, 23, 200,  2.60, '2001-06-30', 'WORK');      -- a second design, no job planned yet: on the review list (NOTES, point 12)
 
 select setval(pg_get_serial_sequence('order_item', 'order_item_id'), (select max(order_item_id) from order_item));
 
 insert into sales_order_item (order_item_id, corresponding_po_id) values
   (49, 'ACME-PO-7741'),
-  (50, 'ACME-PO-7741');
+  (50, 'ACME-PO-7741'),
+  (54, 'ACME-PO-7741');
 
 insert into order_requirement_commitment (order_item_id, requirement_id, quantity) values
   (49, 52001, 2500),
   (50, 51285, 500);    -- the order uses up 500 of the 3,000 forecast: work reached through the need
 
 -- Tables 6.4–6.5, with their ids. No types in the book (NOTES, point 10):
--- runs and the plan typed PROJECT, the repair a TASK. "Pencils" as printed
--- (point 7). Places, completion dates and actuals ours.
+-- runs and the plan typed PROJECT, the repair a TASK. The runs make
+-- pens; Table 6.4 prints "pencils" (point 7). Places, completion dates and actuals ours.
 insert into work_effort (work_effort_id, work_effort_type_id, work_effort_purpose_type_id, facility_id, name, description,
                          scheduled_start_date, scheduled_completion_date, actual_start_datetime, actual_completion_datetime, actual_hours) values
-  (28045, 'PROJECT', 'PRODUCTION_RUN', 15, 'Production run',                       'Production run of 3,500 pencils',
+  (28045, 'PROJECT', 'PRODUCTION_RUN', 15, 'Production run',                       'Production run of 3,500 pens',
           '2000-06-01', '2000-06-09', '2000-06-01 08:00', '2000-06-08 17:00', 62),
-  (51285, 'PROJECT', 'PRODUCTION_RUN', 15, 'Production run',                       'Production run of 1,500 pencils',
+  (51285, 'PROJECT', 'PRODUCTION_RUN', 15, 'Production run',                       'Production run of 1,500 pens',
           '2000-12-05', '2000-12-05', '2000-12-05 08:00', '2000-12-05 18:00', 10),
-  (51298, 'PROJECT', 'PRODUCTION_RUN', 15, 'Production run',                       'Production run of 1,500 pencils',
+  (51298, 'PROJECT', 'PRODUCTION_RUN', 15, 'Production run',                       'Production run of 1,500 pens',
           '2000-12-06', '2000-12-06', '2000-12-06 08:00', '2000-12-06 17:30', 9.5),
   (32898, 'TASK',    'MAINTENANCE',    15, 'Fix engraving machine',                'Repair engraving machine #12 because it may not be powered up',
           '2000-12-12', '2000-12-12', '2000-12-12 09:00', '2000-12-12 13:30', 4.5),

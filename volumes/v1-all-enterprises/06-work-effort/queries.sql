@@ -69,11 +69,11 @@ from requirement r
 left join work_requirement w on w.requirement_id = r.requirement_id
 where (r.requirement_kind = 'WORK') <> (w.requirement_id is not null);
 
--- name: 6.1 — Data-quality check: maintenance or repair needs that name no machine and aren't split into parts (should be empty; Ch 4's "Repair 14 PCs" shows why: NOTES, point 13)
+-- name: 6.1 — Data-quality check: maintenance needs (repairs too) that name no machine and aren't split into parts (should be empty; Ch 4's "Repair 14 PCs" shows why: NOTES, point 13)
 select r.requirement_id, r.description, r.requirement_type_id
 from requirement r
 join work_requirement w on w.requirement_id = r.requirement_id
-where r.requirement_type_id in ('MAINTENANCE', 'REPAIR') and w.fixed_asset_id is null
+where r.requirement_type_id = 'MAINTENANCE' and w.fixed_asset_id is null
   and not exists (select 1 from requirement part where part.part_of_requirement_id = r.requirement_id);
 
 -- name: 6.1 — Data-quality check: production-run needs missing the product or the quantity (should be empty)
@@ -237,6 +237,53 @@ join work_effort we on we.work_effort_id = f.work_effort_id
 join requirement r  on r.requirement_id = f.requirement_id
 where we.scheduled_start_date > r.required_by_date
 group by we.work_effort_id, we.name, we.scheduled_start_date, r.requirement_id, r.required_by_date;
+
+-- name: 6.3a — Review: work efforts with no purpose: not filled in yet, or none of the four fits (NOTES, point 6)
+-- (a part usually serves its parent's purpose, so the parent's is shown beside it)
+select we.work_effort_id, we.name, t.description as kind_of_work,
+       (select string_agg(distinct parent.work_effort_purpose_type_id, ', ')
+        from work_effort_association a
+        join work_effort parent on parent.work_effort_id = a.from_work_effort_id
+        where a.to_work_effort_id = we.work_effort_id and a.work_effort_association_type_id = 'BREAKDOWN') as parent_purpose
+from work_effort we
+join work_effort_type t on t.work_effort_type_id = we.work_effort_type_id
+where we.work_effort_purpose_type_id is null
+order by we.work_effort_id;
+
+-- name: 6.3a — Review: production runs whose needs and order lines lead to more than one product, not split into a child run per product (NOTES, point 7; 51298 is there through its bad link to Ch 4's line 1)
+with made as (
+  select f.work_effort_id, w.product_id
+  from work_requirement_fulfillment f
+  join work_requirement w on w.requirement_id = f.requirement_id
+  union
+  select f.work_effort_id, oi.product_id
+  from work_order_item_fulfillment f
+  join order_item oi on oi.order_item_id = f.order_item_id
+)
+select pr.work_effort_id, pr.quantity_to_produce, string_agg(p.name, '; ' order by p.name) as products
+from production_run pr
+join made m    on m.work_effort_id = pr.work_effort_id
+join product p on p.product_id = m.product_id
+where not exists (
+  select 1
+  from work_effort_association a
+  join production_run child on child.work_effort_id = a.to_work_effort_id
+  where a.from_work_effort_id = pr.work_effort_id and a.work_effort_association_type_id = 'BREAKDOWN')
+group by pr.work_effort_id, pr.quantity_to_produce
+having count(*) > 1;
+
+-- name: 6.3a — Review: WORK order lines with no job yet, by either path (NOTES, point 12)
+select oi.order_id, oi.order_item_seq_id, p.name as product, oi.quantity, oi.estimated_delivery_date
+from order_item oi
+left join product p on p.product_id = oi.product_id
+where oi.order_item_kind = 'WORK'
+  and not exists (select 1 from work_order_item_fulfillment f where f.order_item_id = oi.order_item_id)
+  and not exists (
+    select 1
+    from order_requirement_commitment c
+    join work_requirement_fulfillment f on f.requirement_id = c.requirement_id
+    where c.order_item_id = oi.order_item_id)
+order by oi.order_id, oi.order_item_seq_id;
 
 -- name: 6.3a — Data-quality check: production_run rows that disagree with the effort's purpose, either way (should be empty)
 select we.work_effort_id, we.name, we.work_effort_purpose_type_id,

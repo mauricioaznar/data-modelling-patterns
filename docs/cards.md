@@ -755,9 +755,11 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 ### Card 17 · V1 Ch 5 · Shipments, items and status (Figs 5.1–5.2)
 - **Cue:** "What is being shipped, from whom and where to whom and where, which way does it go, and did it leave and arrive as planned?"
 - **Hook:** a van with plans in marker and a stamped log
-- **Mantra:** Party and address to party and address; the type is the direction, its flags
-  match the parties; a line is a good or a description, and may answer another; estimates
-  on the header, one milestone per status.
+- **Mantra:** Party and address to party and address. The type is the direction: out, a
+  **customer shipment** or **purchase return**; in, a **purchase shipment** or **customer
+  return**; ours to ours, a **transfer**; theirs to theirs, a **drop shipment**. Its flags
+  match the parties. A line is a good or a description, and may answer another; estimates on
+  the header, one milestone per status.
 
 <details><summary>Key</summary>
 
@@ -912,14 +914,17 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 ### Card 21 · V1 Ch 5 · Shipping documents and route segments (Figs 5.6–5.7)
 - **Cue:** "Which papers cover a shipment, one of its lines or one of its boxes, and by which legs, carriers, methods and trucks does it travel, planned against actual?"
 - **Hook:** a bill of lading clipped to a truck's logbook
-- **Mantra:** One paper, one thing: shipment, line or box, its kind a leaf. Numbered legs,
-  facility to facility, each with its carrier and a method it offers, plan beside actual.
-  Our truck's trip is one run: its miles count once.
+- **Mantra:** One paper, one thing: shipment, line or box. Eight kinds, all leaves: three for
+  the load (**bill of lading, manifest, packaging slip**), three for the border (**export,
+  port charges, tax and tariff**), one for danger (**hazardous materials**), one **other**.
+  Numbered legs, facility to facility, each with its carrier and a method it offers, plan
+  beside actual. Our truck's trip is one run: its miles count once.
 
 <details><summary>Key</summary>
 
 - **S:** `document` (a type, a description) + `document_type` (a tree: the
-  SHIPPING_DOCUMENT row over eight kinds as rows) · `shipping_document` (shares the
+  SHIPPING_DOCUMENT row over eight kinds as rows; the mantra's load, border and danger
+  groups are only a memory aid, not rows, and don't say which level a paper covers) · `shipping_document` (shares the
   document's key; for a `shipment`, a `shipment_item` or a `shipment_package`, exactly
   one) · `shipment_route_segment` (numbered within its shipment; method and carrier role
   required; run, from and to facility optional; estimated and actual start and arrival) ·
@@ -971,7 +976,7 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 
 - **S:** `work_requirement` (shares Ch 4's `requirement` key; an optional `product`,
   `fixed_asset` or `deliverable`) · `requirement_type` (a tree: PRODUCT_REQUIREMENT, and
-  WORK_REQUIREMENT over PRODUCTION_RUN, INTERNAL_PROJECT, MAINTENANCE and REPAIR; blank is
+  WORK_REQUIREMENT over PRODUCTION_RUN, INTERNAL_PROJECT and MAINTENANCE, repairs included; blank is
   fine for goods, never for work) · `deliverable` + type (what a project hands over: the 2002
   plan) · `fixed_asset` (gains acquired, last and next service, capacity) ·
   `requirement_role` (Ch 4's, dated, with a comment: RESPONSIBLE_FOR answers for it,
@@ -989,7 +994,7 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
   (part of); work_requirement (is a requirement) → product (Ch 3) | fixed_asset (Ch 5) |
   deliverable → deliverable_type, all optional; requirement ← requirement_role → party
   (Ch 2), → requirement_role_type (Ch 4). Checks: a leaf type that agrees with the kind;
-  work needs typed and with their row; maintenance or repair names a machine unless it's
+  work needs typed and with their row; maintenance names a machine unless it's
   split into parts; a production run names a product and a quantity; assets dated; a role
   row once; one responsible at a time.
 </details>
@@ -998,31 +1003,39 @@ hook and mantra when the figures land: rewrite any that don't explode, in your o
 
 ### Card 23 · V1 Ch 6 · Work effort generation (Fig 6.3a)
 - **Cue:** "What work is planned and done, at what level and for what purpose, where, which needs and order lines does it fill, and how many did a production run make and reject?"
-- **Hook:** a factory foreman holding two clipboards, "needs" and "orders", with strings
-  running from both to the same machines on the floor
-- **Mantra:** Effort fills needs many to many, or order lines direct. Level and purpose are
-  two lookups; only a production run counts.
+- **Hook:** a foreman with two clipboards: needs and orders
+- **Mantra:** The job fills; needs and work lines get filled, many to many. How big, always:
+  **program, project, phase, task, activity**. What for, if one fits: **production run,
+  maintenance, work flow, research**. Only a run counts, made and rejected; its product comes
+  through its links, so a mixed run splits.
 
 <details><summary>Key</summary>
 
-- **S:** Ch 2's `work_effort` gains actual start, completion and hours, special terms, a
-  `facility` and a `work_effort_purpose_type` (PRODUCTION_RUN, MAINTENANCE, WORK_FLOW,
-  RESEARCH) beside its `work_effort_type` (PROGRAM to ACTIVITY, with standard hours) ·
-  `production_run` (to produce, produced, rejected) · `work_requirement_fulfillment` (effort
-  ↔ work requirement, nothing on it) · `order_item_kind` (PRODUCT or WORK) ·
-  `work_order_item_fulfillment` (effort ↔ WORK order line) · Ch 4's
-  `order_requirement_commitment`, the other path.
+- **S:** Ch 2's `work_effort` gains actual start, completion and hours, special terms, an
+  optional `facility` and an optional `work_effort_purpose_type` (PRODUCTION_RUN,
+  MAINTENANCE, WORK_FLOW, RESEARCH) beside its required `work_effort_type` (the level:
+  PROGRAM, PROJECT, PHASE, TASK, ACTIVITY, and JOB for the runs, from 6.4) ·
+  `production_run` (shares the effort's key: to produce, produced, rejected; no product) ·
+  `work_requirement_fulfillment` (effort ↔ work requirement, no quantity) ·
+  `order_item_kind` (PRODUCT unless marked WORK) · `work_order_item_fulfillment` (effort ↔
+  WORK order line, no quantity) · Ch 4's `order_requirement_commitment`, the other path:
+  line, need, job.
 - **W:** a job with one `requirement_id` and one `order_item_id`: 28045 fills two needs, and
   ACME's line takes two runs.
 - **T:** *(the naive-model trap until practice gives yours)* looking for the product on the
   production run (it comes through the need or the line); summing a shared run against each
   need it fills.
+  Yours: two runs filling one need read as a job split into runs: each run is a job of its
+  own, and a split is 6.4's breakdown. And a need said to fulfill an order line: only the
+  job fulfills; the need is a stop on the way.
 - **D:** work_effort → work_effort_type (Ch 2), → work_effort_purpose_type (optional), →
   facility (Ch 2, optional); production_run (is a work_effort); work_requirement_fulfillment
   → work_effort, → work_requirement; work_order_item_fulfillment → work_effort, →
   order_item (Ch 4, WORK); order_requirement_commitment (Ch 4) → order_item, → requirement.
-  6.3b drops the direct path. Checks: production_run row matches the purpose; direct links
-  only to WORK lines; no link twice.
+  6.3b drops the direct path. Checks: a production_run row exactly when the purpose says so;
+  direct links only to WORK lines; no link twice. Lists to look through, not errors: jobs
+  with no purpose (no OTHER row to hide in); unsplit runs leading to two products; WORK
+  lines with no job yet; jobs scheduled after their need was due.
 </details>
 
 ---
